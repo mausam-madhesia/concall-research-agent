@@ -30,7 +30,7 @@ def main():
                             topMargin=11 * mm, bottomMargin=10 * mm)
     s = []
     s.append(Paragraph("Earnings-call research agent, with an eval harness", H))
-    s.append(Paragraph("Mausam Madhesia · IIT Bombay · github.com/mausam-madhesia/concall-research-agent", SUB))
+    s.append(Paragraph("Mausam Madhesia · IIT Bombay · github.com/mausam-madhesia/concall-research-agent · demo: concall-agent.streamlit.app", SUB))
     s.append(Spacer(1, 4))
     s.append(Paragraph("<b>What it is.</b> An agent that reads real earnings-call transcripts and results filings of six "
                        "Indian listed companies (Infosys, TCS, HDFC Bank, Kotak Mahindra Bank, Hindustan Unilever, Asian Paints; "

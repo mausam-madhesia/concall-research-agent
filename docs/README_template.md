@@ -5,6 +5,8 @@ structured research note (headline, guidance, margins, quarter-on-quarter change
 where **every claim cites the exact passage it came from**. It comes with an **eval harness** that checks every
 claim and every number against its source and reports a hallucination rate, numeric accuracy and coverage.
 
+**Live demo:** https://concall-agent.streamlit.app/ (browse every note next to its claim-by-claim checks).
+
 The most important part is not the agent but the loop: **build → measure → find real failures → fix → re-measure.**
 
 ![architecture](docs/architecture.png)
