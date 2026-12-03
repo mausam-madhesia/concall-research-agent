@@ -1,0 +1,243 @@
+{
+  "note": {
+    "company": "Hindustan Unilever",
+    "quarter": "Q1FY27",
+    "headline": {
+      "text": "Hindustan Unilever reported a strong revenue growth of 10% for Q1FY27, underpinned by an underlying volume growth of 5% and an absolute EBITDA growth of 8% year-on-year to INR3,947 crores.",
+      "numbers": [
+        {
+          "metric": "Revenue Growth",
+          "value": 10.0,
+          "unit": "%",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "Underlying Volume Growth",
+          "value": 5.0,
+          "unit": "%",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "EBITDA Growth",
+          "value": 8.0,
+          "unit": "%",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "EBITDA",
+          "value": 3947.0,
+          "unit": "INR cr.",
+          "period": "Q1FY27"
+        }
+      ],
+      "source_ids": [
+        "HUL-Q1FY27-R-p24-1",
+        "HUL-Q1FY27-T-009"
+      ]
+    },
+    "guidance": [
+      {
+        "text": "Management retains its guidance that full year FY27 will be better than full year FY26, and expects EBITDA margin to remain around the current guided range.",
+        "numbers": [],
+        "source_ids": [
+          "HUL-Q1FY27-T-025",
+          "HUL-Q1FY27-T-013"
+        ]
+      },
+      {
+        "text": "Management expects to maintain EBITDA margins within the guided range amid operating economics and disciplined cost leveraging.",
+        "numbers": [],
+        "source_ids": [
+          "HUL-Q1FY27-T-074",
+          "HUL-Q1FY27-T-028"
+        ]
+      }
+    ],
+    "margins": [
+      {
+        "text": "The company delivered an EBITDA margin of 23.0% for the quarter, reflecting a change YoY of -40 bps.",
+        "numbers": [
+          {
+            "metric": "EBITDA Margin",
+            "value": 23.0,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "EBITDA Margin Change YoY",
+            "value": -40.0,
+            "unit": "bps",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "HUL-Q1FY27-R-p24-1",
+          "HUL-Q1FY27-T-009"
+        ]
+      }
+    ],
+    "qoq_changes": [
+      {
+        "text": "Profit After Tax before exceptional items grew 9% year-on-year to INR2,731 crores, while adjusted PAT grew 11% year-on-year.",
+        "numbers": [
+          {
+            "metric": "PAT (bei) Growth YoY",
+            "value": 9.0,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "PAT (bei)",
+            "value": 2731.0,
+            "unit": "INR cr.",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Adjusted PAT Growth YoY",
+            "value": 11.0,
+            "unit": "%",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "HUL-Q1FY27-R-p24-1",
+          "HUL-Q1FY27-T-009",
+          "HUL-Q1FY27-T-095"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "text": "Management noted that global external environments remain somewhat uncertain with elevated commodities and currencies, alongside continuing volatility in crude prices.",
+        "numbers": [],
+        "source_ids": [
+          "HUL-Q1FY27-T-013",
+          "HUL-Q1FY27-T-088"
+        ]
+      },
+      {
+        "text": "The company continues to monitor the progress of monsoon and navigate broader macroeconomic and portfolio risks carefully.",
+        "numbers": [],
+        "source_ids": [
+          "HUL-Q1FY27-T-060",
+          "HUL-Q1FY27-T-013"
+        ]
+      }
+    ],
+    "management_tone": {
+      "label": "cautiously positive",
+      "rationale": {
+        "text": "Management expressed confidence in the resilience of the Indian economy and stability of FMCG demand, delivering double-digit growth while remaining cautious about ongoing macroeconomic and commodity volatility.",
+        "numbers": [],
+        "source_ids": [
+          "HUL-Q1FY27-T-050",
+          "HUL-Q1FY27-T-095",
+          "HUL-Q1FY27-T-013"
+        ]
+      }
+    }
+  },
+  "markdown": "# Hindustan Unilever — Q1FY27 research note\n\n**Headline.** Hindustan Unilever reported a strong revenue growth of 10% for Q1FY27, underpinned by an underlying volume growth of 5% and an absolute EBITDA growth of 8% year-on-year to INR3,947 crores.\n<sub>sources: HUL-Q1FY27-R-p24-1, HUL-Q1FY27-T-009</sub>\n\n## Guidance\n- Management retains its guidance that full year FY27 will be better than full year FY26, and expects EBITDA margin to remain around the current guided range.  \n  <sub>sources: HUL-Q1FY27-T-025, HUL-Q1FY27-T-013</sub>\n- Management expects to maintain EBITDA margins within the guided range amid operating economics and disciplined cost leveraging.  \n  <sub>sources: HUL-Q1FY27-T-074, HUL-Q1FY27-T-028</sub>\n\n## Margins\n- The company delivered an EBITDA margin of 23.0% for the quarter, reflecting a change YoY of -40 bps.  \n  <sub>sources: HUL-Q1FY27-R-p24-1, HUL-Q1FY27-T-009</sub>\n\n## Quarter-on-quarter changes\n- Profit After Tax before exceptional items grew 9% year-on-year to INR2,731 crores, while adjusted PAT grew 11% year-on-year.  \n  <sub>sources: HUL-Q1FY27-R-p24-1, HUL-Q1FY27-T-009, HUL-Q1FY27-T-095</sub>\n\n## Risks\n- Management noted that global external environments remain somewhat uncertain with elevated commodities and currencies, alongside continuing volatility in crude prices.  \n  <sub>sources: HUL-Q1FY27-T-013, HUL-Q1FY27-T-088</sub>\n- The company continues to monitor the progress of monsoon and navigate broader macroeconomic and portfolio risks carefully.  \n  <sub>sources: HUL-Q1FY27-T-060, HUL-Q1FY27-T-013</sub>\n\n## Management tone\n**cautiously positive** — Management expressed confidence in the resilience of the Indian economy and stability of FMCG demand, delivering double-digit growth while remaining cautious about ongoing macroeconomic and commodity volatility.\n<sub>sources: HUL-Q1FY27-T-050, HUL-Q1FY27-T-095, HUL-Q1FY27-T-013</sub>",
+  "trace": [
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q1FY27",
+        "metric_query": "revenue EBITDA PAT volume growth",
+        "company": "HUL"
+      },
+      "returned": [
+        "HUL-Q1FY27-R-p24-1",
+        "HUL-Q1FY27-P-p12-1",
+        "HUL-Q1FY27-R-p14-4",
+        "HUL-Q1FY27-P-p02-4"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "search_transcript",
+      "args": {
+        "speaker_role": "management",
+        "company": "HUL",
+        "query": "guidance outlook growth margins",
+        "quarter": "Q1FY27"
+      },
+      "returned": [
+        "HUL-Q1FY27-T-025",
+        "HUL-Q1FY27-T-061",
+        "HUL-Q1FY27-T-050",
+        "HUL-Q1FY27-T-060",
+        "HUL-Q1FY27-T-074",
+        "HUL-Q1FY27-T-058"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "search_transcript",
+      "args": {
+        "quarter": "Q1FY27",
+        "query": "risk challenge headwinds margin",
+        "company": "HUL",
+        "speaker_role": "management"
+      },
+      "returned": [
+        "HUL-Q1FY27-T-060",
+        "HUL-Q1FY27-T-095",
+        "HUL-Q1FY27-T-013",
+        "HUL-Q1FY27-T-028",
+        "HUL-Q1FY27-T-009",
+        "HUL-Q1FY27-T-002"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "search_transcript",
+      "args": {
+        "company": "HUL",
+        "quarter": "Q1FY27",
+        "query": "tone confident cautious optimistic",
+        "speaker_role": "management"
+      },
+      "returned": [
+        "HUL-Q1FY27-T-088",
+        "HUL-Q1FY27-T-045",
+        "HUL-Q1FY27-T-017",
+        "HUL-Q1FY27-T-095",
+        "HUL-Q1FY27-T-013",
+        "HUL-Q1FY27-T-011"
+      ]
+    }
+  ],
+  "evidence_ids": [
+    "HUL-Q1FY27-R-p24-1",
+    "HUL-Q1FY27-P-p12-1",
+    "HUL-Q1FY27-R-p14-4",
+    "HUL-Q1FY27-P-p02-4",
+    "HUL-Q1FY27-T-025",
+    "HUL-Q1FY27-T-061",
+    "HUL-Q1FY27-T-050",
+    "HUL-Q1FY27-T-060",
+    "HUL-Q1FY27-T-074",
+    "HUL-Q1FY27-T-058",
+    "HUL-Q1FY27-T-095",
+    "HUL-Q1FY27-T-013",
+    "HUL-Q1FY27-T-028",
+    "HUL-Q1FY27-T-009",
+    "HUL-Q1FY27-T-002",
+    "HUL-Q1FY27-T-088",
+    "HUL-Q1FY27-T-045",
+    "HUL-Q1FY27-T-017",
+    "HUL-Q1FY27-T-011"
+  ],
+  "usage": {
+    "calls": 3,
+    "input_tokens": 7766,
+    "output_tokens": 1495,
+    "llm_seconds": 17.2,
+    "list_price_usd": 0.00607
+  },
+  "wall_seconds": 17.2,
+  "model": "gemini-3.5-flash-lite",
+  "agent_version": "v1"
+}

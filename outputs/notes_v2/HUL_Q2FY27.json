@@ -1,0 +1,678 @@
+{
+  "note": {
+    "company": "Hindustan Unilever (HUL)",
+    "quarter": "Q2FY27",
+    "headline": {
+      "text": "For the September quarter (SQ'26), HUL delivered a turnover of Rs. 18,071 crores with an Underlying Sales Growth (USG) of 15% and an Underlying Volume Growth (UVG) of 7%. Profit after tax before exceptional items (PAT bei) grew 9% year-on-year to Rs. 2,795 crores, while reported profit after tax stood at Rs. 2,796 crores.",
+      "numbers": [
+        {
+          "metric": "turnover",
+          "value": 18071.0,
+          "unit": "INR cr",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "underlying sales growth",
+          "value": 15.0,
+          "unit": "%",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "underlying volume growth",
+          "value": 7.0,
+          "unit": "%",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "profit after tax before exceptional items",
+          "value": 2795.0,
+          "unit": "INR cr",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "reported profit after tax",
+          "value": 2796.0,
+          "unit": "INR cr",
+          "period": "Q2FY27"
+        }
+      ],
+      "source_ids": [
+        "HUL-Q2FY27-R-p03-1",
+        "HUL-Q2FY27-R-p11-1"
+      ]
+    },
+    "guidance": [
+      {
+        "text": "Management expects consolidated EBITDA margin to be within the current guided range of 22-24% and anticipates commodity inflation to continue in the short-term.",
+        "numbers": [
+          {
+            "metric": "consolidated EBITDA margin guidance",
+            "value": 22.0,
+            "unit": "%",
+            "period": "mid-term"
+          },
+          {
+            "metric": "consolidated EBITDA margin guidance",
+            "value": 24.0,
+            "unit": "%",
+            "period": "mid-term"
+          }
+        ],
+        "source_ids": [
+          "HUL-Q2FY27-R-p34-1"
+        ]
+      }
+    ],
+    "margins": [
+      {
+        "text": "HUL reported an EBITDA of Rs. 4,089 crores, representing an 8% growth year-on-year, and an EBITDA margin of 22.6% which declined by 140 bps year-on-year.",
+        "numbers": [
+          {
+            "metric": "EBITDA",
+            "value": 4089.0,
+            "unit": "INR cr",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "EBITDA margin",
+            "value": 22.6,
+            "unit": "%",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "HUL-Q2FY27-R-p28-1"
+        ]
+      },
+      {
+        "text": "Profit after tax before exceptional items grew 9% year-on-year to Rs. 2,795 crores, and reported profit after tax was Rs. 2,796 crores.",
+        "numbers": [
+          {
+            "metric": "profit after tax before exceptional items",
+            "value": 2795.0,
+            "unit": "INR cr",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "reported profit after tax",
+            "value": 2796.0,
+            "unit": "INR cr",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "HUL-Q2FY27-R-p03-1",
+          "HUL-Q2FY27-R-p11-1"
+        ]
+      }
+    ],
+    "qoq_changes": [
+      {
+        "text": "Sequentially from the June quarter to the September quarter, turnover increased from Rs. 17,184 crores to Rs. 18,071 crores (a 5.16% increase). Underlying Sales Growth moved from 10% to 15%, and Underlying Volume Growth increased from 5% to 7%.",
+        "numbers": [
+          {
+            "metric": "turnover",
+            "value": 18071.0,
+            "unit": "INR cr",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "underlying sales growth",
+            "value": 15.0,
+            "unit": "%",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "underlying volume growth",
+            "value": 7.0,
+            "unit": "%",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "HUL-Q1FY27-R-p19-1",
+          "HUL-Q2FY27-R-p28-1",
+          "HUL-Q2FY27-T-003"
+        ]
+      },
+      {
+        "text": "Sequentially, EBITDA increased from Rs. 3,947 crores to Rs. 4,089 crores (a 3.6% increase), while EBITDA margin adjusted slightly from 23.0% to 22.6% (a decrease of 40 basis points). Profit after tax before exceptional items changed from Rs. 2,731 crores to Rs. 2,795 crores (a 2.34% increase), and reported PAT changed from Rs. 2,680 crores to Rs. 2,796 crores.",
+        "numbers": [
+          {
+            "metric": "EBITDA",
+            "value": 4089.0,
+            "unit": "INR cr",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "EBITDA margin",
+            "value": 22.6,
+            "unit": "%",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "profit after tax before exceptional items",
+            "value": 2795.0,
+            "unit": "INR cr",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "reported profit after tax",
+            "value": 2796.0,
+            "unit": "INR cr",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "HUL-Q1FY27-R-p08-1",
+          "HUL-Q1FY27-R-p24-1",
+          "HUL-Q2FY27-R-p03-1",
+          "HUL-Q2FY27-R-p28-1"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "text": "Management noted that commodity prices remained elevated and commodity inflation is expected to continue in the short-term.",
+        "numbers": [],
+        "source_ids": [
+          "HUL-Q2FY27-R-p34-1",
+          "HUL-Q2FY27-T-003"
+        ]
+      }
+    ],
+    "management_tone": {
+      "label": "cautiously positive",
+      "rationale": {
+        "text": "Management expressed a cautiously positive tone, highlighting that the underlying demand environment remains resilient supported by healthy macro indicators, and noting sequential improvements in volume momentum despite elevated commodity prices and short-term inflation.",
+        "numbers": [
+          {
+            "metric": "GDP growth",
+            "value": 7.8,
+            "unit": "%",
+            "period": "first quarter"
+          }
+        ],
+        "source_ids": [
+          "HUL-Q2FY27-T-003",
+          "HUL-Q2FY27-T-012",
+          "HUL-Q2FY27-T-017"
+        ]
+      },
+      "evidence_quotes": [
+        {
+          "chunk_id": "HUL-Q2FY27-T-003",
+          "quote": "The Indian economy continued to demonstrate resilience with GDP growth of 7.8% in the first quarter."
+        },
+        {
+          "chunk_id": "HUL-Q2FY27-T-017",
+          "quote": "we have actually seen a sequential improvement in volume momentum"
+        },
+        {
+          "chunk_id": "HUL-Q2FY27-T-012",
+          "quote": "The underlying demand environment remains resilient, supported by healthy macro indicators."
+        }
+      ]
+    }
+  },
+  "markdown": "# Hindustan Unilever (HUL) — Q2FY27 research note\n\n**Headline.** For the September quarter (SQ'26), HUL delivered a turnover of Rs. 18,071 crores with an Underlying Sales Growth (USG) of 15% and an Underlying Volume Growth (UVG) of 7%. Profit after tax before exceptional items (PAT bei) grew 9% year-on-year to Rs. 2,795 crores, while reported profit after tax stood at Rs. 2,796 crores.\n<sub>sources: HUL-Q2FY27-R-p03-1, HUL-Q2FY27-R-p11-1</sub>\n\n## Guidance\n- Management expects consolidated EBITDA margin to be within the current guided range of 22-24% and anticipates commodity inflation to continue in the short-term.  \n  <sub>sources: HUL-Q2FY27-R-p34-1</sub>\n\n## Margins\n- HUL reported an EBITDA of Rs. 4,089 crores, representing an 8% growth year-on-year, and an EBITDA margin of 22.6% which declined by 140 bps year-on-year.  \n  <sub>sources: HUL-Q2FY27-R-p28-1</sub>\n- Profit after tax before exceptional items grew 9% year-on-year to Rs. 2,795 crores, and reported profit after tax was Rs. 2,796 crores.  \n  <sub>sources: HUL-Q2FY27-R-p03-1, HUL-Q2FY27-R-p11-1</sub>\n\n## Quarter-on-quarter changes\n- Sequentially from the June quarter to the September quarter, turnover increased from Rs. 17,184 crores to Rs. 18,071 crores (a 5.16% increase). Underlying Sales Growth moved from 10% to 15%, and Underlying Volume Growth increased from 5% to 7%.  \n  <sub>sources: HUL-Q1FY27-R-p19-1, HUL-Q2FY27-R-p28-1, HUL-Q2FY27-T-003</sub>\n- Sequentially, EBITDA increased from Rs. 3,947 crores to Rs. 4,089 crores (a 3.6% increase), while EBITDA margin adjusted slightly from 23.0% to 22.6% (a decrease of 40 basis points). Profit after tax before exceptional items changed from Rs. 2,731 crores to Rs. 2,795 crores (a 2.34% increase), and reported PAT changed from Rs. 2,680 crores to Rs. 2,796 crores.  \n  <sub>sources: HUL-Q1FY27-R-p08-1, HUL-Q1FY27-R-p24-1, HUL-Q2FY27-R-p03-1, HUL-Q2FY27-R-p28-1</sub>\n\n## Risks\n- Management noted that commodity prices remained elevated and commodity inflation is expected to continue in the short-term.  \n  <sub>sources: HUL-Q2FY27-R-p34-1, HUL-Q2FY27-T-003</sub>\n\n## Management tone\n**cautiously positive** — Management expressed a cautiously positive tone, highlighting that the underlying demand environment remains resilient supported by healthy macro indicators, and noting sequential improvements in volume momentum despite elevated commodity prices and short-term inflation.\n<sub>sources: HUL-Q2FY27-T-003, HUL-Q2FY27-T-012, HUL-Q2FY27-T-017</sub>\n> \"The Indian economy continued to demonstrate resilience with GDP growth of 7.8% in the first quarter.\" <sub>(HUL-Q2FY27-T-003)</sub>\n> \"we have actually seen a sequential improvement in volume momentum\" <sub>(HUL-Q2FY27-T-017)</sub>\n> \"The underlying demand environment remains resilient, supported by healthy macro indicators.\" <sub>(HUL-Q2FY27-T-012)</sub>",
+  "trace": [
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q2FY27",
+        "company": "HUL",
+        "metric_query": "turnover revenue sales"
+      },
+      "returned": [
+        "HUL-Q2FY27-R-p29-1",
+        "HUL-Q2FY27-P-p13-1",
+        "HUL-Q2FY27-R-p32-1",
+        "HUL-Q2FY27-P-p16-1"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "company": "HUL",
+        "quarter": "Q2FY27",
+        "metric_query": "underlying sales growth USG underlying volume growth UVG"
+      },
+      "returned": [
+        "HUL-Q2FY27-R-p23-1",
+        "HUL-Q2FY27-P-p07-1",
+        "HUL-Q2FY27-R-p28-1",
+        "HUL-Q2FY27-P-p12-1"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q2FY27",
+        "company": "HUL",
+        "metric_query": "EBITDA EBITDA margin"
+      },
+      "returned": [
+        "HUL-Q2FY27-R-p28-1",
+        "HUL-Q2FY27-P-p12-1",
+        "HUL-Q2FY27-R-p34-1",
+        "HUL-Q2FY27-P-p18-1"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q2FY27",
+        "company": "HUL",
+        "metric_query": "profit after tax PAT exceptional items"
+      },
+      "returned": [
+        "HUL-Q2FY27-R-p24-1",
+        "HUL-Q2FY27-P-p08-1",
+        "HUL-Q2FY27-R-p03-4",
+        "HUL-Q2FY27-P-p02-4"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q1FY27",
+        "company": "HUL",
+        "metric_query": "turnover revenue sales"
+      },
+      "returned": [
+        "HUL-Q1FY27-R-p14-4",
+        "HUL-Q1FY27-P-p02-4",
+        "HUL-Q1FY27-R-p19-1",
+        "HUL-Q1FY27-P-p07-1"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "company": "HUL",
+        "quarter": "Q1FY27",
+        "metric_query": "underlying sales growth USG underlying volume growth UVG"
+      },
+      "returned": [
+        "HUL-Q1FY27-R-p19-1",
+        "HUL-Q1FY27-P-p07-1",
+        "HUL-Q1FY27-R-p24-1",
+        "HUL-Q1FY27-P-p12-1"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "EBITDA EBITDA margin",
+        "company": "HUL",
+        "quarter": "Q1FY27"
+      },
+      "returned": [
+        "HUL-Q1FY27-R-p24-1",
+        "HUL-Q1FY27-P-p12-1",
+        "HUL-Q1FY27-R-p29-1",
+        "HUL-Q1FY27-P-p17-1"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "company": "HUL",
+        "quarter": "Q1FY27",
+        "metric_query": "profit after tax PAT exceptional items"
+      },
+      "returned": [
+        "HUL-Q1FY27-R-p24-1",
+        "HUL-Q1FY27-P-p12-1",
+        "HUL-Q1FY27-R-p08-1",
+        "HUL-Q1FY27-R-p13-1"
+      ]
+    },
+    {
+      "step": 2,
+      "tool": "get_metric",
+      "args": {
+        "company": "HUL",
+        "quarter": "Q2FY27",
+        "metric_query": "reported profit after tax PAT"
+      },
+      "returned": [
+        "HUL-Q2FY27-R-p03-1",
+        "HUL-Q2FY27-P-p02-1",
+        "HUL-Q2FY27-R-p24-1",
+        "HUL-Q2FY27-P-p08-1"
+      ]
+    },
+    {
+      "step": 2,
+      "tool": "get_metric",
+      "args": {
+        "company": "HUL",
+        "metric_query": "reported profit after tax PAT",
+        "quarter": "Q1FY27"
+      },
+      "returned": [
+        "HUL-Q1FY27-R-p24-1",
+        "HUL-Q1FY27-P-p12-1",
+        "HUL-Q1FY27-R-p14-1",
+        "HUL-Q1FY27-P-p02-1"
+      ]
+    },
+    {
+      "step": 2,
+      "tool": "search_transcript",
+      "args": {
+        "quarter": "Q2FY27",
+        "speaker_role": "management",
+        "company": "HUL",
+        "query": "guidance outlook demand margin inflation"
+      },
+      "returned": [
+        "HUL-Q2FY27-T-079",
+        "HUL-Q2FY27-T-024",
+        "HUL-Q2FY27-T-091",
+        "HUL-Q2FY27-T-012",
+        "HUL-Q2FY27-T-071",
+        "HUL-Q2FY27-T-017"
+      ]
+    },
+    {
+      "step": 2,
+      "tool": "search_transcript",
+      "args": {
+        "query": "risks headwinds commodity raw material competition",
+        "quarter": "Q2FY27",
+        "company": "HUL",
+        "speaker_role": "any"
+      },
+      "returned": [
+        "HUL-Q2FY27-T-023",
+        "HUL-Q2FY27-T-003",
+        "HUL-Q2FY27-T-012",
+        "HUL-Q2FY27-T-001",
+        "HUL-Q2FY27-T-002",
+        "HUL-Q2FY27-T-004"
+      ]
+    },
+    {
+      "step": 3,
+      "tool": "compare_quarters",
+      "args": {
+        "previous_source_id": "HUL-Q1FY27-R-p19-1",
+        "unit": "INR cr",
+        "current_source_id": "HUL-Q2FY27-R-p28-1",
+        "metric": "Turnover / Revenue",
+        "current_value": 18071,
+        "previous_value": 17184
+      },
+      "returned": {
+        "metric": "Turnover / Revenue",
+        "previous": 17184,
+        "current": 18071,
+        "unit": "INR cr",
+        "absolute_change": 887,
+        "source_ids": [
+          "HUL-Q1FY27-R-p19-1",
+          "HUL-Q2FY27-R-p28-1"
+        ],
+        "pct_change": 5.16,
+        "direction": "up"
+      }
+    },
+    {
+      "step": 3,
+      "tool": "compare_quarters",
+      "args": {
+        "unit": "%",
+        "previous_value": 10,
+        "current_value": 15,
+        "previous_source_id": "HUL-Q1FY27-R-p19-1",
+        "metric": "Underlying Sales Growth (USG)",
+        "current_source_id": "HUL-Q2FY27-R-p28-1"
+      },
+      "returned": {
+        "metric": "Underlying Sales Growth (USG)",
+        "previous": 10,
+        "current": 15,
+        "unit": "%",
+        "absolute_change": 5,
+        "source_ids": [
+          "HUL-Q1FY27-R-p19-1",
+          "HUL-Q2FY27-R-p28-1"
+        ],
+        "change_bps": 500,
+        "note": "For % metrics, change is in percentage points / basis points, not % growth.",
+        "direction": "up"
+      }
+    },
+    {
+      "step": 3,
+      "tool": "compare_quarters",
+      "args": {
+        "previous_value": 5,
+        "metric": "Underlying Volume Growth (UVG)",
+        "unit": "%",
+        "current_source_id": "HUL-Q2FY27-R-p28-1",
+        "current_value": 7,
+        "previous_source_id": "HUL-Q1FY27-R-p19-1"
+      },
+      "returned": {
+        "metric": "Underlying Volume Growth (UVG)",
+        "previous": 5,
+        "current": 7,
+        "unit": "%",
+        "absolute_change": 2,
+        "source_ids": [
+          "HUL-Q1FY27-R-p19-1",
+          "HUL-Q2FY27-R-p28-1"
+        ],
+        "change_bps": 200,
+        "note": "For % metrics, change is in percentage points / basis points, not % growth.",
+        "direction": "up"
+      }
+    },
+    {
+      "step": 3,
+      "tool": "compare_quarters",
+      "args": {
+        "unit": "%",
+        "current_source_id": "HUL-Q2FY27-R-p28-1",
+        "metric": "EBITDA Margin",
+        "previous_source_id": "HUL-Q1FY27-R-p24-1",
+        "previous_value": 23,
+        "current_value": 22.6
+      },
+      "returned": {
+        "metric": "EBITDA Margin",
+        "previous": 23,
+        "current": 22.6,
+        "unit": "%",
+        "absolute_change": -0.4,
+        "source_ids": [
+          "HUL-Q1FY27-R-p24-1",
+          "HUL-Q2FY27-R-p28-1"
+        ],
+        "change_bps": -40.0,
+        "note": "For % metrics, change is in percentage points / basis points, not % growth.",
+        "direction": "down"
+      }
+    },
+    {
+      "step": 4,
+      "tool": "compare_quarters",
+      "args": {
+        "current_value": 4089,
+        "previous_source_id": "HUL-Q1FY27-R-p24-1",
+        "metric": "EBITDA",
+        "previous_value": 3947,
+        "current_source_id": "HUL-Q2FY27-R-p28-1",
+        "unit": "INR cr"
+      },
+      "returned": {
+        "metric": "EBITDA",
+        "previous": 3947,
+        "current": 4089,
+        "unit": "INR cr",
+        "absolute_change": 142,
+        "source_ids": [
+          "HUL-Q1FY27-R-p24-1",
+          "HUL-Q2FY27-R-p28-1"
+        ],
+        "pct_change": 3.6,
+        "direction": "up"
+      }
+    },
+    {
+      "step": 4,
+      "tool": "compare_quarters",
+      "args": {
+        "metric": "PAT before exceptional items (PAT bei)",
+        "previous_source_id": "HUL-Q1FY27-R-p24-1",
+        "unit": "INR cr",
+        "current_value": 2795,
+        "previous_value": 2731,
+        "current_source_id": "HUL-Q2FY27-R-p28-1"
+      },
+      "returned": {
+        "metric": "PAT before exceptional items (PAT bei)",
+        "previous": 2731,
+        "current": 2795,
+        "unit": "INR cr",
+        "absolute_change": 64,
+        "source_ids": [
+          "HUL-Q1FY27-R-p24-1",
+          "HUL-Q2FY27-R-p28-1"
+        ],
+        "pct_change": 2.34,
+        "direction": "up"
+      }
+    },
+    {
+      "step": 4,
+      "tool": "compare_quarters",
+      "args": {
+        "metric": "Reported PAT",
+        "current_value": 2796,
+        "previous_source_id": "HUL-Q1FY27-R-p08-1",
+        "unit": "INR cr",
+        "previous_value": 2680,
+        "current_source_id": "HUL-Q2FY27-R-p03-1"
+      },
+      "returned": {
+        "metric": "Reported PAT",
+        "previous": 2680,
+        "current": 2796,
+        "unit": "INR cr",
+        "absolute_change": 116,
+        "source_ids": [
+          "HUL-Q1FY27-R-p08-1",
+          "HUL-Q2FY27-R-p03-1"
+        ],
+        "pct_change": 4.33,
+        "direction": "up"
+      }
+    },
+    {
+      "step": "checklist",
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "profit after tax before exceptional items"
+      },
+      "returned": [
+        "HUL-Q2FY27-R-p11-1"
+      ]
+    },
+    {
+      "step": "checklist",
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "profit after tax before exceptional items"
+      },
+      "returned": [
+        "HUL-Q2FY27-R-p18-1"
+      ]
+    }
+  ],
+  "evidence_ids": [
+    "HUL-Q2FY27-R-p29-1",
+    "HUL-Q2FY27-P-p13-1",
+    "HUL-Q2FY27-R-p32-1",
+    "HUL-Q2FY27-P-p16-1",
+    "HUL-Q2FY27-R-p23-1",
+    "HUL-Q2FY27-P-p07-1",
+    "HUL-Q2FY27-R-p28-1",
+    "HUL-Q2FY27-P-p12-1",
+    "HUL-Q2FY27-R-p34-1",
+    "HUL-Q2FY27-P-p18-1",
+    "HUL-Q2FY27-R-p24-1",
+    "HUL-Q2FY27-P-p08-1",
+    "HUL-Q2FY27-R-p03-4",
+    "HUL-Q2FY27-P-p02-4",
+    "HUL-Q1FY27-R-p14-4",
+    "HUL-Q1FY27-P-p02-4",
+    "HUL-Q1FY27-R-p19-1",
+    "HUL-Q1FY27-P-p07-1",
+    "HUL-Q1FY27-R-p24-1",
+    "HUL-Q1FY27-P-p12-1",
+    "HUL-Q1FY27-R-p29-1",
+    "HUL-Q1FY27-P-p17-1",
+    "HUL-Q1FY27-R-p08-1",
+    "HUL-Q1FY27-R-p13-1",
+    "HUL-Q2FY27-R-p03-1",
+    "HUL-Q2FY27-P-p02-1",
+    "HUL-Q1FY27-R-p14-1",
+    "HUL-Q1FY27-P-p02-1",
+    "HUL-Q2FY27-T-079",
+    "HUL-Q2FY27-T-024",
+    "HUL-Q2FY27-T-091",
+    "HUL-Q2FY27-T-012",
+    "HUL-Q2FY27-T-071",
+    "HUL-Q2FY27-T-017",
+    "HUL-Q2FY27-T-023",
+    "HUL-Q2FY27-T-003",
+    "HUL-Q2FY27-T-001",
+    "HUL-Q2FY27-T-002",
+    "HUL-Q2FY27-T-004",
+    "HUL-Q2FY27-R-p11-1",
+    "HUL-Q2FY27-R-p18-1"
+  ],
+  "repair_log": [
+    {
+      "fix": "F2_citation_added",
+      "section": "margins",
+      "number": 2795.0,
+      "added": "HUL-Q2FY27-R-p11-1"
+    },
+    {
+      "fix": "F2_citation_added",
+      "section": "qoq_changes",
+      "number": 18071.0,
+      "added": "HUL-Q2FY27-T-003"
+    },
+    {
+      "fix": "F2_citation_added",
+      "section": "headline",
+      "number": 2795.0,
+      "added": "HUL-Q2FY27-R-p11-1"
+    }
+  ],
+  "usage": {
+    "calls": 7,
+    "input_tokens": 64586,
+    "output_tokens": 3334,
+    "llm_seconds": 34.1,
+    "list_price_usd": 0.02771
+  },
+  "wall_seconds": 34.2,
+  "model": "gemini-3.5-flash-lite",
+  "agent_version": "v2"
+}

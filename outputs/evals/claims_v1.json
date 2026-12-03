@@ -1,0 +1,4235 @@
+[
+  {
+    "idx": 0,
+    "section": "headline",
+    "text": "Consolidated Net Sales increased by 17.9% to ₹ 10,521.4 crore from ₹ 8,924.5 crore, and Standalone Net Sales increased by 16.7% to ₹ 9,156.5 crore from ₹ 7,848.8 crore in Q1 FY27.",
+    "source_ids": [
+      "ASIANPAINT-Q1FY27-R-p12-1",
+      "ASIANPAINT-Q1FY27-R-p12-2",
+      "ASIANPAINT-Q1FY27-R-p13-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Consolidated Net Sales Growth",
+        "value": 17.9,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Consolidated Net Sales",
+        "value": 10521.4,
+        "unit": "crore INR",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "net_sales_consolidated",
+            "gold_value": "10521.4",
+            "gold_unit": "INR cr",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Consolidated Net Sales",
+        "value": 8924.5,
+        "unit": "crore INR",
+        "period": "Q1FY26",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Standalone Net Sales Growth",
+        "value": 16.7,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Standalone Net Sales",
+        "value": 9156.5,
+        "unit": "crore INR",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Standalone Net Sales",
+        "value": 7848.8,
+        "unit": "crore INR",
+        "period": "Q1FY26",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "ASIANPAINT",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "d48e6286304daebe",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 1,
+    "section": "guidance",
+    "text": "Management expects full-year FY27 volume growth to be in the band of 8% to 10%.",
+    "source_ids": [
+      "ASIANPAINT-Q1FY27-T-035"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Full-Year Volume Growth Guidance",
+        "value": 8.0,
+        "unit": "%",
+        "period": "FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Full-Year Volume Growth Guidance",
+        "value": 10.0,
+        "unit": "%",
+        "period": "FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "ASIANPAINT",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "933279623b32c61a",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 2,
+    "section": "guidance",
+    "text": "Management guides that PBDIT margins should hold around 18% to 20%.",
+    "source_ids": [
+      "ASIANPAINT-Q1FY27-T-037",
+      "ASIANPAINT-Q1FY27-T-060"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "PBDIT Margin Guidance",
+        "value": 18.0,
+        "unit": "%",
+        "period": "FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "PBDIT Margin Guidance",
+        "value": 20.0,
+        "unit": "%",
+        "period": "FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "ASIANPAINT",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "4e5f6461bbb75a7f",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 3,
+    "section": "margins",
+    "text": "Consolidated PBDIT Margin as a percentage of Net Sales increased to 20.6%, up from 18.2% in the same quarter last year.",
+    "source_ids": [
+      "ASIANPAINT-Q1FY27-R-p13-1",
+      "calc:Consolidated PBDIT Margin"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Consolidated PBDIT Margin",
+        "value": 20.6,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "pbdit_margin_consolidated",
+            "gold_value": "20.6",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Consolidated PBDIT Margin",
+        "value": 18.2,
+        "unit": "%",
+        "period": "Q1FY26",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "ASIANPAINT",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "f0b622030ee341a3",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 4,
+    "section": "margins",
+    "text": "Standalone PBDIT Margin increased to 22.0% from 19.4% in the corresponding period of the previous year.",
+    "source_ids": [
+      "ASIANPAINT-Q1FY27-R-p13-1",
+      "calc:Standalone PBDIT Margin"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Standalone PBDIT Margin",
+        "value": 22.0,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Standalone PBDIT Margin",
+        "value": 19.4,
+        "unit": "%",
+        "period": "Q1FY26",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "ASIANPAINT",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "6c1e1f158abc0b77",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 5,
+    "section": "qoq_changes",
+    "text": "Consolidated PBDIT grew by 33.5% to ₹ 2,168.8 crore from ₹ 1,625.0 crore year-on-year.",
+    "source_ids": [
+      "ASIANPAINT-Q1FY27-R-p12-2"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Consolidated PBDIT Growth",
+        "value": 33.5,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Consolidated PBDIT",
+        "value": 2168.8,
+        "unit": "crore INR",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Consolidated PBDIT",
+        "value": 1625.0,
+        "unit": "crore INR",
+        "period": "Q1FY26",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "ASIANPAINT",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "b6f0216dc1554045",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 6,
+    "section": "qoq_changes",
+    "text": "Net Profit after minority interest increased by 40.0% to ₹ 1,539.3 crore from ₹ 1,099.8 crore year-on-year.",
+    "source_ids": [
+      "ASIANPAINT-Q1FY27-R-p13-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Consolidated Net Profit Growth",
+        "value": 40.0,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Consolidated Net Profit",
+        "value": 1539.3,
+        "unit": "crore INR",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "pat_consolidated",
+            "gold_value": "1539.3",
+            "gold_unit": "INR cr",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Consolidated Net Profit",
+        "value": 1099.8,
+        "unit": "crore INR",
+        "period": "Q1FY26",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "ASIANPAINT",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "f76f30bdbc4017e8",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 7,
+    "section": "risks",
+    "text": "Management noted top worries regarding renewed conflict and volatility in raw material prices placing pressure on supply chain logistics.",
+    "source_ids": [
+      "ASIANPAINT-Q1FY27-T-023"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "ASIANPAINT",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "eaba674e0c7a42ea",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 8,
+    "section": "risks",
+    "text": "Competitive intensity is reported to be at an all-time high across markets.",
+    "source_ids": [
+      "ASIANPAINT-Q1FY27-T-023"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "ASIANPAINT",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "c5aa6578262fdd84",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 9,
+    "section": "management_tone",
+    "text": "Management highlights strong business momentum, robust volume and value growth in the decorative business, and healthy profitability, while remaining mindful of raw material volatility and geopolitical conflicts.",
+    "source_ids": [
+      "ASIANPAINT-Q1FY27-R-p12-1",
+      "ASIANPAINT-Q1FY27-T-023"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Decorative Volume Growth",
+        "value": 9.0,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "deco_volume_growth",
+            "gold_value": "9.0",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Decorative Value Growth",
+        "value": 16.6,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "deco_value_growth",
+            "gold_value": "16.6",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "ASIANPAINT",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "b689b6f85dd201ee",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 0,
+    "section": "headline",
+    "text": "In Q2 FY27, overall domestic coatings business grew by 16.4% with a volume growth of 6.8%, while standalone net sales increased by 14.8% to INR 8,423.6 crore.",
+    "source_ids": [
+      "ASIANPAINT-Q2FY27-R-p17-3",
+      "ASIANPAINT-Q2FY27-R-p18-2"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "domestic coatings business value growth",
+        "value": 16.4,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "domestic coatings business volume growth",
+        "value": 6.8,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Standalone Net Sales",
+        "value": 8423.6,
+        "unit": "INR crore",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [
+      14.8
+    ],
+    "company": "ASIANPAINT",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "f3caf27db5f48171",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 1,
+    "section": "guidance",
+    "text": "Management expects that Q3 will benefit from Diwali and the wedding season, with continued brand building, innovation, and realization of VAE benefits to help balance inflation.",
+    "source_ids": [
+      "ASIANPAINT-Q2FY27-T-029"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "ASIANPAINT",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "7940adcd36fc5065",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 2,
+    "section": "guidance",
+    "text": "Management expects PBT margins to get lifted in quarter three and quarter four as overall price increase benefits are realized.",
+    "source_ids": [
+      "ASIANPAINT-Q2FY27-T-024"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "ASIANPAINT",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "af3c6be2cdea8533",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 3,
+    "section": "margins",
+    "text": "Standalone EBITDA margins stood at 17.1% in Q2, while PBDIT margin as a percentage of net sales decreased to 17.1% from 18.5% in the previous year.",
+    "source_ids": [
+      "ASIANPAINT-Q2FY27-R-p17-3",
+      "ASIANPAINT-Q2FY27-R-p18-2"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "standalone EBITDA margin",
+        "value": 17.1,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "PBDIT Margin as % to Net Sales",
+        "value": 17.1,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "PBDIT Margin as % to Net Sales",
+        "value": 18.5,
+        "unit": "%",
+        "period": "Q2FY25",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "ASIANPAINT",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "db9aee5169c9cb60",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 4,
+    "section": "margins",
+    "text": "Gross margins dipped despite taking a 7% price increase in quarter one and about a 5% price increase in quarter two, alongside a 3% inflation in quarter two.",
+    "source_ids": [
+      "ASIANPAINT-Q2FY27-T-024"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "price increase",
+        "value": 7.0,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "price increase",
+        "value": 5.0,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "inflation",
+        "value": 3.0,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "ASIANPAINT",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "66d4c683722dad66",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 5,
+    "section": "qoq_changes",
+    "text": "Consolidated Net Sales decreased sequentially by 5.39% from INR 10,521.44 crore in Q1 FY27 to INR 9,953.89 crore in Q2 FY27.",
+    "source_ids": [
+      "calc:Consolidated Net Sales (INR cr)"
+    ],
+    "citation_issues": [
+      "cites_only_tool_calculation"
+    ],
+    "numbers": [
+      {
+        "metric": "Consolidated Net Sales",
+        "value": 5.39,
+        "unit": "%",
+        "period": "QoQ Q2FY27",
+        "grounding": "derived_by_tool",
+        "gold": []
+      },
+      {
+        "metric": "Consolidated Net Sales",
+        "value": 10521.44,
+        "unit": "INR crore",
+        "period": "Q1FY27",
+        "grounding": "derived_by_tool",
+        "gold": []
+      },
+      {
+        "metric": "Consolidated Net Sales",
+        "value": 9953.89,
+        "unit": "INR crore",
+        "period": "Q2FY27",
+        "grounding": "derived_by_tool",
+        "gold": [
+          {
+            "gold_metric": "net_sales_consolidated",
+            "gold_value": "9953.9",
+            "gold_unit": "INR cr",
+            "correct": true
+          }
+        ]
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "ASIANPAINT",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "831cbb364dbc0f6f",
+      "label": "unsupported",
+      "attribution_error": false,
+      "issue": "claim cites no existing document chunk",
+      "judged_by": "rule"
+    },
+    "relocated": {
+      "label_with_retrieved_sources": "supported",
+      "issue": "",
+      "retrieved": [
+        "ASIANPAINT-Q2FY27-R-p19-2",
+        "ASIANPAINT-Q2FY27-R-p18-2",
+        "ASIANPAINT-Q1FY27-R-p12-1",
+        "ASIANPAINT-Q2FY27-R-p19-1",
+        "ASIANPAINT-Q2FY27-R-p19-3",
+        "ASIANPAINT-Q2FY27-R-p18-1",
+        "ASIANPAINT-Q2FY27-R-p18-3",
+        "ASIANPAINT-Q2FY27-R-p17-2"
+      ]
+    },
+    "error_type": "citation_error"
+  },
+  {
+    "idx": 6,
+    "section": "qoq_changes",
+    "text": "Consolidated Net Profit after minority interest decreased by 30.64% sequentially from INR 1,539.3 crore to INR 1,067.6 crore.",
+    "source_ids": [
+      "calc:Consolidated Net Profit after minority interest (INR cr)",
+      "ASIANPAINT-Q2FY27-R-p18-2"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Consolidated Net Profit after minority interest",
+        "value": 30.64,
+        "unit": "%",
+        "period": "QoQ Q2FY27",
+        "grounding": "derived_by_tool",
+        "gold": []
+      },
+      {
+        "metric": "Consolidated Net Profit after minority interest",
+        "value": 1539.3,
+        "unit": "INR crore",
+        "period": "Q1FY27",
+        "grounding": "derived_by_tool",
+        "gold": []
+      },
+      {
+        "metric": "Consolidated Net Profit after minority interest",
+        "value": 1067.6,
+        "unit": "INR crore",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "pat_consolidated",
+            "gold_value": "1067.6",
+            "gold_unit": "INR cr",
+            "correct": true
+          }
+        ]
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "ASIANPAINT",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "dc35a36da2958e8c",
+      "label": "unsupported",
+      "attribution_error": false,
+      "issue": "Sources do not show a sequential drop from 1,539.3 to 1,067.6; they show an increase to 1,067.6",
+      "judged_by": "openai/gpt-oss-120b"
+    },
+    "relocated": {
+      "label_with_retrieved_sources": "supported",
+      "issue": "",
+      "retrieved": [
+        "ASIANPAINT-Q2FY27-R-p18-2",
+        "ASIANPAINT-Q1FY27-R-p13-1",
+        "ASIANPAINT-Q2FY27-R-p19-2",
+        "ASIANPAINT-Q2FY27-R-p18-3",
+        "ASIANPAINT-Q2FY27-R-p19-1",
+        "ASIANPAINT-Q1FY27-R-p13-2",
+        "ASIANPAINT-Q2FY27-R-p18-1",
+        "ASIANPAINT-Q2FY27-R-p19-3"
+      ]
+    },
+    "error_type": "citation_error"
+  },
+  {
+    "idx": 7,
+    "section": "risks",
+    "text": "The operating environment has been impacted by sharp raw material inflation and material availability constraints driven by geopolitical disruptions.",
+    "source_ids": [
+      "ASIANPAINT-Q2FY27-R-p17-3"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "ASIANPAINT",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "0c6f25da625fc2e3",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 8,
+    "section": "risks",
+    "text": "Competitive intensity in the market is very strong and challenging, with upcoming challenges like the Anti-Dumping Duty on TiO₂ announced effectively from October 24th.",
+    "source_ids": [
+      "ASIANPAINT-Q2FY27-T-028"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Anti-Dumping Duty effective date",
+        "value": 24.0,
+        "unit": "day",
+        "period": "October 2026",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "ASIANPAINT",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "f60ffa430b781804",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 9,
+    "section": "management_tone",
+    "text": "Management acknowledged a resilient performance with strong value and volume growth in key segments despite a seasonally softer quarter and margin pressures from raw material inflation, while expressing optimism for upcoming festive demand.",
+    "source_ids": [
+      "ASIANPAINT-Q2FY27-R-p17-3",
+      "ASIANPAINT-Q2FY27-T-028"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "ASIANPAINT",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "3cd5906b9ac02212",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 0,
+    "section": "headline",
+    "text": "For the quarter ended June 30, 2026, HDFC Bank reported a profit after tax of ₹ 190.6 billion, representing a growth of 5.0% over the quarter ended June 30, 2025.",
+    "source_ids": [
+      "HDFCBANK-Q1FY27-R-p02-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Profit after tax",
+        "value": 190.6,
+        "unit": "billion INR",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "pat",
+            "gold_value": "190.6",
+            "gold_unit": "INR bn",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Profit after tax growth",
+        "value": 5.0,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [
+      30.0,
+      30.0
+    ],
+    "company": "HDFCBANK",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "a51e7dc7898f4cd2",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 1,
+    "section": "margins",
+    "text": "The cost-to-income ratio for the quarter ended June 30, 2026 was at 39.2%.",
+    "source_ids": [
+      "HDFCBANK-Q1FY27-R-p01-2"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Cost-to-income ratio",
+        "value": 39.2,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "cost_to_income",
+            "gold_value": "39.2",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      }
+    ],
+    "unlisted_numbers_in_text": [
+      30.0
+    ],
+    "company": "HDFCBANK",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "243abde75c57eac6",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 2,
+    "section": "margins",
+    "text": "Total Capital Adequacy Ratio as per Basel III guidelines was at 19.6% as on June 30, 2026.",
+    "source_ids": [
+      "HDFCBANK-Q1FY27-R-p03-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Capital Adequacy Ratio",
+        "value": 19.6,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "car",
+            "gold_value": "19.6",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      }
+    ],
+    "unlisted_numbers_in_text": [
+      30.0
+    ],
+    "company": "HDFCBANK",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "c33b9a4183e33aa6",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 3,
+    "section": "qoq_changes",
+    "text": "The Bank's average deposits grew by 5.6% for the June 2026 quarter over ₹ 28,511 billion for the March 2026 quarter.",
+    "source_ids": [
+      "HDFCBANK-Q1FY27-R-p02-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Average deposits QoQ growth",
+        "value": 5.6,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Average deposits",
+        "value": 28511.0,
+        "unit": "billion INR",
+        "period": "Q4FY26",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "HDFCBANK",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "5ceac8a91a62b887",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 4,
+    "section": "qoq_changes",
+    "text": "Gross non-performing assets were at 1.17% of gross advances as on June 30, 2026, compared to 1.15% as on March 31, 2026.",
+    "source_ids": [
+      "HDFCBANK-Q1FY27-R-p03-2"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Gross NPA ratio",
+        "value": 1.17,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "gnpa",
+            "gold_value": "1.17",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Gross NPA ratio",
+        "value": 1.15,
+        "unit": "%",
+        "period": "Q4FY26",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [
+      30.0,
+      31.0
+    ],
+    "company": "HDFCBANK",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "eccc62a075423863",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 5,
+    "section": "risks",
+    "text": "Management noted potential risks on the horizon including weather-related disruptions like El Nino and the geopolitical situation in West Asia.",
+    "source_ids": [
+      "HDFCBANK-Q1FY27-T-007"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "HDFCBANK",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "f126a68b4c9b685d",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 6,
+    "section": "management_tone",
+    "text": "Management expressed confidence in franchise strength, steady granular deposit rates, and credit demand, while acknowledging ongoing challenges and external risks.",
+    "source_ids": [
+      "HDFCBANK-Q1FY27-T-003",
+      "HDFCBANK-Q1FY27-T-006",
+      "HDFCBANK-Q1FY27-T-007"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "HDFCBANK",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "98fc4d20214f2d40",
+      "label": "partially_supported",
+      "attribution_error": false,
+      "issue": "credit demand not mentioned",
+      "judged_by": "openai/gpt-oss-120b"
+    },
+    "relocated": {
+      "label_with_retrieved_sources": "partially_supported",
+      "issue": "credit demand not mentioned in sources",
+      "retrieved": [
+        "HDFCBANK-Q1FY27-R-p05-2",
+        "HDFCBANK-Q2FY27-R-p05-2",
+        "HDFCBANK-Q1FY27-T-003",
+        "HDFCBANK-Q1FY27-T-013",
+        "HDFCBANK-Q1FY27-T-006",
+        "HDFCBANK-Q1FY27-T-007",
+        "HDFCBANK-Q1FY27-T-047",
+        "HDFCBANK-Q2FY27-T-009"
+      ]
+    },
+    "error_type": "unsupported_content"
+  },
+  {
+    "idx": 0,
+    "section": "headline",
+    "text": "For the quarter ended September 30, 2026, HDFC Bank reported a net revenue of ₹ 484.5 billion and a profit after tax of ₹ 195.1 billion, representing a 4.7% growth over the corresponding quarter of the previous year.",
+    "source_ids": [
+      "HDFCBANK-Q2FY27-R-p01-1",
+      "HDFCBANK-Q2FY27-R-p02-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "net revenue",
+        "value": 484.5,
+        "unit": "INR billion",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "profit after tax",
+        "value": 195.1,
+        "unit": "INR billion",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "pat",
+            "gold_value": "195.1",
+            "gold_unit": "INR bn",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "profit after tax growth",
+        "value": 4.7,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [
+      30.0
+    ],
+    "company": "HDFCBANK",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "e3cd99d7c8b9a57b",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 1,
+    "section": "margins",
+    "text": "Net interest margin was at 3.16% on total assets and 3.32% based on interest earning assets for the quarter ended September 30, 2026.",
+    "source_ids": [
+      "HDFCBANK-Q2FY27-R-p01-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "net interest margin on total assets",
+        "value": 3.16,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "nim_total_assets",
+            "gold_value": "3.16",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "net interest margin on interest earning assets",
+        "value": 3.32,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [
+      30.0
+    ],
+    "company": "HDFCBANK",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "e88cd5e40fee9f29",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 2,
+    "section": "margins",
+    "text": "The cost-to-income ratio for the quarter ended September 30, 2026 was at 39.1%.",
+    "source_ids": [
+      "HDFCBANK-Q2FY27-R-p02-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "cost-to-income ratio",
+        "value": 39.1,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "in_docs_but_not_cited_chunk",
+        "gold": [
+          {
+            "gold_metric": "cost_to_income",
+            "gold_value": "39.1",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      }
+    ],
+    "unlisted_numbers_in_text": [
+      30.0
+    ],
+    "company": "HDFCBANK",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "f87cf3cddc3c75b9",
+      "label": "unsupported",
+      "attribution_error": false,
+      "issue": "Cost-to-income ratio not mentioned in source",
+      "judged_by": "openai/gpt-oss-120b"
+    },
+    "relocated": {
+      "label_with_retrieved_sources": "supported",
+      "issue": "",
+      "retrieved": [
+        "HDFCBANK-Q2FY27-R-p01-2",
+        "HDFCBANK-Q2FY27-R-p03-1",
+        "HDFCBANK-Q2FY27-R-p01-1",
+        "HDFCBANK-Q1FY27-R-p01-2",
+        "HDFCBANK-Q2FY27-R-p04-2",
+        "HDFCBANK-Q2FY27-R-p04-1",
+        "HDFCBANK-Q2FY27-R-p04-3",
+        "HDFCBANK-Q2FY27-R-p02-1"
+      ]
+    },
+    "error_type": "citation_error"
+  },
+  {
+    "idx": 3,
+    "section": "qoq_changes",
+    "text": "Gross non-performing assets were at 1.11% of gross advances as on September 30, 2026, compared to 1.17% as on June 30, 2026.",
+    "source_ids": [
+      "HDFCBANK-Q2FY27-R-p03-2"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "gross non-performing assets",
+        "value": 1.11,
+        "unit": "%",
+        "period": "As of September 30, 2026",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "gnpa",
+            "gold_value": "1.11",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "gross non-performing assets",
+        "value": 1.17,
+        "unit": "%",
+        "period": "As of June 30, 2026",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [
+      30.0,
+      30.0
+    ],
+    "company": "HDFCBANK",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "11ae452450339573",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 4,
+    "section": "qoq_changes",
+    "text": "Average deposits grew by 5.1% quarter-on-quarter to ₹ 31,664 billion for the September 2026 quarter from ₹ 30,115 billion for the June 2026 quarter.",
+    "source_ids": [
+      "HDFCBANK-Q2FY27-R-p02-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "average deposits quarter-on-quarter growth",
+        "value": 5.1,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "average deposits",
+        "value": 31664.0,
+        "unit": "INR billion",
+        "period": "September 2026 quarter",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "average deposits",
+        "value": 30115.0,
+        "unit": "INR billion",
+        "period": "June 2026 quarter",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "HDFCBANK",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "9be537a26640d4f3",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 5,
+    "section": "risks",
+    "text": "Total credit cost ratio was at 0.44% for the quarter ended September 30, 2026, up from 0.40% in the previous quarter.",
+    "source_ids": [
+      "HDFCBANK-Q2FY27-R-p01-2",
+      "HDFCBANK-Q1FY27-R-p02-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "total credit cost ratio",
+        "value": 0.44,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "credit_cost",
+            "gold_value": "0.44",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "total credit cost ratio",
+        "value": 0.4,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [
+      30.0
+    ],
+    "company": "HDFCBANK",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "659528497a453628",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 6,
+    "section": "management_tone",
+    "text": "Management noted that GDP growth has been better than anticipated, supported by robust retail consumption, strong e-way bill and cargo activity, and improving momentum in deposit and retail asset growth, while acknowledging the need to navigate evolving macroeconomic dynamics with prudence and discipline.",
+    "source_ids": [
+      "HDFCBANK-Q2FY27-T-003",
+      "HDFCBANK-Q2FY27-T-013"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "HDFCBANK",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "ee23b445bd3363cf",
+      "label": "partially_supported",
+      "attribution_error": false,
+      "issue": "deposit and retail asset growth not mentioned",
+      "judged_by": "openai/gpt-oss-120b"
+    },
+    "relocated": {
+      "label_with_retrieved_sources": "supported",
+      "issue": "",
+      "retrieved": [
+        "HDFCBANK-Q2FY27-T-003",
+        "HDFCBANK-Q2FY27-T-013",
+        "HDFCBANK-Q1FY27-T-036",
+        "HDFCBANK-Q2FY27-T-005",
+        "HDFCBANK-Q2FY27-T-004",
+        "HDFCBANK-Q2FY27-T-056",
+        "HDFCBANK-Q1FY27-T-013",
+        "HDFCBANK-Q2FY27-T-006"
+      ]
+    },
+    "error_type": "citation_error"
+  },
+  {
+    "idx": 0,
+    "section": "headline",
+    "text": "Hindustan Unilever reported a strong revenue growth of 10% for Q1FY27, underpinned by an underlying volume growth of 5% and an absolute EBITDA growth of 8% year-on-year to INR3,947 crores.",
+    "source_ids": [
+      "HUL-Q1FY27-R-p24-1",
+      "HUL-Q1FY27-T-009"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Revenue Growth",
+        "value": 10.0,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Underlying Volume Growth",
+        "value": 5.0,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "EBITDA Growth",
+        "value": 8.0,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "EBITDA",
+        "value": 3947.0,
+        "unit": "INR cr.",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "ebitda",
+            "gold_value": "3947",
+            "gold_unit": "INR cr",
+            "correct": true
+          }
+        ]
+      }
+    ],
+    "unlisted_numbers_in_text": [
+      947.0
+    ],
+    "company": "HUL",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "3042f986f1ff969f",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 1,
+    "section": "guidance",
+    "text": "Management retains its guidance that full year FY27 will be better than full year FY26, and expects EBITDA margin to remain around the current guided range.",
+    "source_ids": [
+      "HUL-Q1FY27-T-025",
+      "HUL-Q1FY27-T-013"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "HUL",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "7ed93f35a05e3621",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 2,
+    "section": "guidance",
+    "text": "Management expects to maintain EBITDA margins within the guided range amid operating economics and disciplined cost leveraging.",
+    "source_ids": [
+      "HUL-Q1FY27-T-074",
+      "HUL-Q1FY27-T-028"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "HUL",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "1c3d0f19b9e47c0a",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 3,
+    "section": "margins",
+    "text": "The company delivered an EBITDA margin of 23.0% for the quarter, reflecting a change YoY of -40 bps.",
+    "source_ids": [
+      "HUL-Q1FY27-R-p24-1",
+      "HUL-Q1FY27-T-009"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "EBITDA Margin",
+        "value": 23.0,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "ebitda_margin",
+            "gold_value": "23.0",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "EBITDA Margin Change YoY",
+        "value": -40.0,
+        "unit": "bps",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "HUL",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "41b6e57916ebbcc3",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 4,
+    "section": "qoq_changes",
+    "text": "Profit After Tax before exceptional items grew 9% year-on-year to INR2,731 crores, while adjusted PAT grew 11% year-on-year.",
+    "source_ids": [
+      "HUL-Q1FY27-R-p24-1",
+      "HUL-Q1FY27-T-009",
+      "HUL-Q1FY27-T-095"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "PAT (bei) Growth YoY",
+        "value": 9.0,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "PAT (bei)",
+        "value": 2731.0,
+        "unit": "INR cr.",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "pat_bei",
+            "gold_value": "2731",
+            "gold_unit": "INR cr",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Adjusted PAT Growth YoY",
+        "value": 11.0,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [
+      731.0
+    ],
+    "company": "HUL",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "18cd97976bdcde99",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 5,
+    "section": "risks",
+    "text": "Management noted that global external environments remain somewhat uncertain with elevated commodities and currencies, alongside continuing volatility in crude prices.",
+    "source_ids": [
+      "HUL-Q1FY27-T-013",
+      "HUL-Q1FY27-T-088"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "HUL",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "f6063ac64dbb14f8",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 6,
+    "section": "risks",
+    "text": "The company continues to monitor the progress of monsoon and navigate broader macroeconomic and portfolio risks carefully.",
+    "source_ids": [
+      "HUL-Q1FY27-T-060",
+      "HUL-Q1FY27-T-013"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "HUL",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "a1fd79705053c27a",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 7,
+    "section": "management_tone",
+    "text": "Management expressed confidence in the resilience of the Indian economy and stability of FMCG demand, delivering double-digit growth while remaining cautious about ongoing macroeconomic and commodity volatility.",
+    "source_ids": [
+      "HUL-Q1FY27-T-050",
+      "HUL-Q1FY27-T-095",
+      "HUL-Q1FY27-T-013"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "HUL",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "27035ffea3e6551c",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 0,
+    "section": "headline",
+    "text": "Hindustan Unilever reported a turnover of Rs. 18,071 crores in Q2FY27 with an Underlying Sales Growth of 15% and Underlying Volume Growth of 7%, while Profit After Tax before exceptional items grew 9% to Rs. 2,795 crores.",
+    "source_ids": [
+      "HUL-Q2FY27-T-003",
+      "HUL-Q2FY27-T-004",
+      "HUL-Q2FY27-T-008"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Turnover",
+        "value": 18071.0,
+        "unit": "INR cr",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "turnover",
+            "gold_value": "18071",
+            "gold_unit": "INR cr",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Underlying Sales Growth",
+        "value": 15.0,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "usg",
+            "gold_value": "15",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Underlying Volume Growth",
+        "value": 7.0,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "uvg",
+            "gold_value": "7",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "PAT before exceptional items",
+        "value": 2795.0,
+        "unit": "INR cr",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "PAT before exceptional items growth",
+        "value": 9.0,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "HUL",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "b656e812772c804e",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 1,
+    "section": "guidance",
+    "text": "The company expects FY27 to be better than FY26 driven by portfolio and channel transformation under the WINI strategy.",
+    "source_ids": [
+      "HUL-Q2FY27-R-p34-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "FY",
+        "value": 27.0,
+        "unit": "year",
+        "period": "FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "FY",
+        "value": 26.0,
+        "unit": "year",
+        "period": "FY26",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "HUL",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "60c67ebfef877f64",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 2,
+    "section": "guidance",
+    "text": "Consolidated EBITDA Margin is expected to be within the current guided range of 22% to 24% for the medium term.",
+    "source_ids": [
+      "HUL-Q2FY27-R-p34-1",
+      "HUL-Q2FY27-T-013"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Consolidated EBITDA Margin",
+        "value": 22.0,
+        "unit": "%",
+        "period": "medium term",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Consolidated EBITDA Margin",
+        "value": 24.0,
+        "unit": "%",
+        "period": "medium term",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "HUL",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "51707ea9c83840c4",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 3,
+    "section": "margins",
+    "text": "The company delivered an EBITDA Margin of 22.6% in Q2FY27, remaining well within the guided range.",
+    "source_ids": [
+      "HUL-Q2FY27-T-008"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "EBITDA Margin",
+        "value": 22.6,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "ebitda_margin",
+            "gold_value": "22.6",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "HUL",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "8e345cadb6563dd3",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 4,
+    "section": "qoq_changes",
+    "text": "Home Care and Beauty & Wellbeing delivered strong double-digit USG driven by strong double-digit UVG, while Personal Care and Foods saw sequential step-ups delivering 9% USG each.",
+    "source_ids": [
+      "HUL-Q2FY27-T-003",
+      "HUL-Q2FY27-T-004"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Personal Care USG",
+        "value": 9.0,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Foods USG",
+        "value": 9.0,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "HUL",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "f4e45b142f04cab1",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 5,
+    "section": "risks",
+    "text": "Commodity prices remained elevated and commodity inflation is expected to continue in the short term.",
+    "source_ids": [
+      "HUL-Q2FY27-R-p34-1",
+      "HUL-Q2FY27-T-003"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "HUL",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "1aaed2c3fd883745",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 6,
+    "section": "risks",
+    "text": "The global geopolitical environment remained volatile during the quarter.",
+    "source_ids": [
+      "HUL-Q2FY27-T-003"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "HUL",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "768680b5cbab0d61",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 7,
+    "section": "management_tone",
+    "text": "Management expressed confidence backed by a robust 15% underlying sales growth, strong 7% underlying volume growth, and a resilient underlying demand environment.",
+    "source_ids": [
+      "HUL-Q2FY27-T-003",
+      "HUL-Q2FY27-T-008",
+      "HUL-Q2FY27-T-012"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Underlying Sales Growth",
+        "value": 15.0,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "usg",
+            "gold_value": "15",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Underlying Volume Growth",
+        "value": 7.0,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "uvg",
+            "gold_value": "7",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "HUL",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "1ab72a107062c2b9",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 0,
+    "section": "headline",
+    "text": "Infosys delivered Q1 FY27 revenues of $5,082 million, representing a constant currency growth of 2.4% year-on-year and 1.0% sequentially. Operating margin stood resilient at 21.1%, while large deal TCV reached $3.6 billion with 61% net new.",
+    "source_ids": [
+      "INFY-Q1FY27-R-p01-3",
+      "INFY-Q1FY27-R-p01-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Revenues",
+        "value": 5082.0,
+        "unit": "million USD",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Constant currency revenue growth YoY",
+        "value": 2.4,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "cc_growth_yoy",
+            "gold_value": "2.4",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Constant currency revenue growth QoQ",
+        "value": 1.0,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Operating margin",
+        "value": 21.1,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "operating_margin",
+            "gold_value": "21.1",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Large deal TCV",
+        "value": 3.6,
+        "unit": "billion USD",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "large_deal_tcv",
+            "gold_value": "3.6",
+            "gold_unit": "USD bn",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Large deal TCV net new percentage",
+        "value": 61.0,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "INFY",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "e124c77f7fdef074",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 1,
+    "section": "guidance",
+    "text": "For FY27, Infosys revised its constant currency revenue growth guidance to 1.5%-3.0% while retaining its operating margin guidance at 20%-22%.",
+    "source_ids": [
+      "INFY-Q1FY27-R-p01-3",
+      "INFY-Q1FY27-R-p01-2",
+      "INFY-Q1FY27-T-022"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "FY27 revenue growth guidance",
+        "value": 1.5,
+        "unit": "%",
+        "period": "FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "guidance_revenue_cc",
+            "gold_value": "1.5-3.0",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "FY27 revenue growth guidance",
+        "value": 3.0,
+        "unit": "%",
+        "period": "FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "guidance_revenue_cc",
+            "gold_value": "1.5-3.0",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "FY27 operating margin guidance",
+        "value": 20.0,
+        "unit": "%",
+        "period": "FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "guidance_operating_margin",
+            "gold_value": "20-22",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "FY27 operating margin guidance",
+        "value": 22.0,
+        "unit": "%",
+        "period": "FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "guidance_operating_margin",
+            "gold_value": "20-22",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "INFY",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "580bce6d5fe84107",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 2,
+    "section": "margins",
+    "text": "Operating margin was reported at 21.1%, reflecting a sequential increase of 0.2% and a YoY increase of 0.3%. Gross margins improved by 60 bps sequentially despite lower-than-expected growth.",
+    "source_ids": [
+      "INFY-Q1FY27-R-p01-3",
+      "INFY-Q1FY27-R-p01-1",
+      "INFY-Q1FY27-T-024"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Operating margin",
+        "value": 21.1,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "operating_margin",
+            "gold_value": "21.1",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Operating margin sequential increase",
+        "value": 0.2,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Operating margin YoY increase",
+        "value": 0.3,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Gross margin sequential improvement",
+        "value": 60.0,
+        "unit": "bps",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "INFY",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "e37a8833c2f647b5",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 3,
+    "section": "qoq_changes",
+    "text": "Reported revenues reached ₹48,211 crore, marking a growth of 3.9% QoQ and 14.0% YoY. Constant currency revenues grew by 1.0% QoQ.",
+    "source_ids": [
+      "INFY-Q1FY27-R-p01-3"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Reported revenues",
+        "value": 48211.0,
+        "unit": "crore INR",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Reported revenue growth QoQ",
+        "value": 3.9,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Reported revenue growth YoY",
+        "value": 14.0,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Constant currency revenue growth QoQ",
+        "value": 1.0,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "INFY",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "a14962e33ccaa0bc",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 4,
+    "section": "risks",
+    "text": "Management noted that macroeconomic conditions remain uncertain, with softer-than-expected volumes and increased competitive pricing intensity affecting growth.",
+    "source_ids": [
+      "INFY-Q1FY27-T-022",
+      "INFY-Q1FY27-T-024"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "INFY",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "ba478e9512164a05",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 5,
+    "section": "management_tone",
+    "text": "Management expressed confidence in their strategy, robust deal wins, and strong AI momentum (with AI revenue at 8.2%), while acknowledging macro uncertainties, softer volumes, and lowered full-year revenue growth guidance.",
+    "source_ids": [
+      "INFY-Q1FY27-R-p01-3",
+      "INFY-Q1FY27-T-022",
+      "INFY-Q1FY27-T-030"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "AI revenue percentage",
+        "value": 8.2,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "ai_revenue_share",
+            "gold_value": "8.2",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "INFY",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "46733e9f27606d06",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 0,
+    "section": "headline",
+    "text": "Infosys delivered Q2 revenues of $5,145 million, representing year-on-year growth of 1.5% and sequential growth of 1.2% in constant currency. Large deal TCV reached $5.2 billion with 62% net new, while AI revenue reached 10.5% of total revenue.",
+    "source_ids": [
+      "INFY-Q2FY27-R-p01-1",
+      "INFY-Q2FY27-R-p01-3"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Q2 revenues",
+        "value": 5145.0,
+        "unit": "USD million",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "year-on-year growth",
+        "value": 1.5,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "sequential growth",
+        "value": 1.2,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Large deal TCV",
+        "value": 5.2,
+        "unit": "USD billion",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "large_deal_tcv",
+            "gold_value": "5.2",
+            "gold_unit": "USD bn",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "net new large deal TCV share",
+        "value": 62.0,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "AI revenue share",
+        "value": 10.5,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "ai_revenue_share",
+            "gold_value": "10.5",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "INFY",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "235e7de252d98d8e",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 1,
+    "section": "guidance",
+    "text": "Infosys revised its FY 27 revenue growth guidance to 1%-2% in constant currency and retained its operating margin guidance at 20%-22%.",
+    "source_ids": [
+      "INFY-Q2FY27-R-p01-2",
+      "INFY-Q2FY27-R-p01-3"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "FY 27 revenue growth guidance",
+        "value": 1.0,
+        "unit": "%",
+        "period": "FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "guidance_revenue_cc",
+            "gold_value": "1-2",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "FY 27 revenue growth guidance",
+        "value": 2.0,
+        "unit": "%",
+        "period": "FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "guidance_revenue_cc",
+            "gold_value": "1-2",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "operating margin guidance",
+        "value": 20.0,
+        "unit": "%",
+        "period": "FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "guidance_operating_margin",
+            "gold_value": "20-22",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "operating margin guidance",
+        "value": 22.0,
+        "unit": "%",
+        "period": "FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "guidance_operating_margin",
+            "gold_value": "20-22",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      }
+    ],
+    "unlisted_numbers_in_text": [
+      27.0
+    ],
+    "company": "INFY",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "551ac4c0c7a884d1",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 2,
+    "section": "margins",
+    "text": "Operating margin was stable at 21.0% in Q2 amidst heightened volatility and cost pressures.",
+    "source_ids": [
+      "INFY-Q2FY27-R-p01-1",
+      "INFY-Q2FY27-R-p01-2"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Operating margin",
+        "value": 21.0,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "operating_margin",
+            "gold_value": "21.0",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "INFY",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "1acdbc41d8f23cf5",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 3,
+    "section": "qoq_changes",
+    "text": "AI revenues grew by 29% quarter-on-quarter, demonstrating accelerated AI adoption and client confidence.",
+    "source_ids": [
+      "INFY-Q2FY27-R-p01-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "AI revenue quarter-on-quarter growth",
+        "value": 29.0,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "INFY",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "d31b7115622c1e61",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 4,
+    "section": "qoq_changes",
+    "text": "Sequential constant currency revenue growth was 1.2% in Q2 compared to 1.0% in Q1.",
+    "source_ids": [
+      "INFY-Q2FY27-R-p01-1",
+      "INFY-Q1FY27-R-p01-3"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Sequential constant currency revenue growth",
+        "value": 1.2,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "cc_growth_qoq",
+            "gold_value": "1.2",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Sequential constant currency revenue growth",
+        "value": 1.0,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "INFY",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "e964debece087ee3",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 5,
+    "section": "risks",
+    "text": "The Communications segment is witnessing a challenging demand environment with clients maintaining tight control over discretionary spend and prioritizing cost efficiency.",
+    "source_ids": [
+      "INFY-Q2FY27-T-026"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "INFY",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "3a2575fb63f994af",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 6,
+    "section": "risks",
+    "text": "The Hi-Tech segment was impacted by lower third-party revenues and reduced spending from a few large clients due to budget cuts and macro uncertainties.",
+    "source_ids": [
+      "INFY-Q2FY27-T-026"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "INFY",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "83452d2a99ff7b7c",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 7,
+    "section": "management_tone",
+    "text": "Management noted strong large deal wins totaling $5.2 billion and robust 29% sequential growth in AI revenues, balanced by full year revenue guidance being revised to 1%-2% reflecting softer-than-expected first half performance and macro uncertainties.",
+    "source_ids": [
+      "INFY-Q2FY27-R-p01-1",
+      "INFY-Q2FY27-R-p01-3",
+      "INFY-Q2FY27-T-026"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Large deal TCV",
+        "value": 5.2,
+        "unit": "USD billion",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "large_deal_tcv",
+            "gold_value": "5.2",
+            "gold_unit": "USD bn",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "AI revenue quarter-on-quarter growth",
+        "value": 29.0,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "FY 27 revenue growth guidance",
+        "value": 1.0,
+        "unit": "%",
+        "period": "FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "guidance_revenue_cc",
+            "gold_value": "1-2",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "FY 27 revenue growth guidance",
+        "value": 2.0,
+        "unit": "%",
+        "period": "FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "guidance_revenue_cc",
+            "gold_value": "1-2",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "INFY",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "69423bf7de07af35",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 0,
+    "section": "headline",
+    "text": "Kotak Mahindra Bank reported standalone PAT of INR 4,123 crore for Q1FY27, up 26% YoY, and consolidated PAT of INR 5,480 crore, up 23% YoY.",
+    "source_ids": [
+      "KOTAKBANK-Q1FY27-R-p01-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Standalone PAT",
+        "value": 4123.0,
+        "unit": "INR crore",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "pat_standalone",
+            "gold_value": "4123",
+            "gold_unit": "INR cr",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Standalone PAT YoY growth",
+        "value": 26.0,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Consolidated PAT",
+        "value": 5480.0,
+        "unit": "INR crore",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "pat_consolidated",
+            "gold_value": "5480",
+            "gold_unit": "INR cr",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Consolidated PAT YoY growth",
+        "value": 23.0,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "KOTAKBANK",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "c6063fc401f15d6e",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 1,
+    "section": "guidance",
+    "text": "Management stated they do not provide specific guidance on NIM or future growth, but aim to comfortably drive above system level growth through organic and inorganic means and maintain market share.",
+    "source_ids": [
+      "KOTAKBANK-Q1FY27-T-026",
+      "KOTAKBANK-Q1FY27-T-052",
+      "KOTAKBANK-Q1FY27-T-116",
+      "KOTAKBANK-Q1FY27-T-067"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "KOTAKBANK",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "6ad5b3a92720635f",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 2,
+    "section": "margins",
+    "text": "Net Interest Margin (NIM) for Q1FY27 was 4.53%, while the cost to assets improved to 2.66% from 2.83% in Q1FY26.",
+    "source_ids": [
+      "KOTAKBANK-Q1FY27-R-p01-1",
+      "KOTAKBANK-Q1FY27-R-p01-2"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Net Interest Margin",
+        "value": 4.53,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "nim",
+            "gold_value": "4.53",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Cost to assets",
+        "value": 2.66,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Cost to assets",
+        "value": 2.83,
+        "unit": "%",
+        "period": "Q1FY26",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "KOTAKBANK",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "0047ffac3a13312b",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 3,
+    "section": "qoq_changes",
+    "text": "Standalone PAT increased by 2% QoQ from INR 4,027 crore in Q4FY26, and Net Interest Income increased by 1% QoQ from INR 7,876 crore.",
+    "source_ids": [
+      "KOTAKBANK-Q1FY27-R-p01-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Standalone PAT QoQ growth",
+        "value": 2.0,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Standalone PAT",
+        "value": 4027.0,
+        "unit": "INR crore",
+        "period": "Q4FY26",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Net Interest Income QoQ growth",
+        "value": 1.0,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Net Interest Income",
+        "value": 7876.0,
+        "unit": "INR crore",
+        "period": "Q4FY26",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "KOTAKBANK",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "2a1be9c3737969c8",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 4,
+    "section": "risks",
+    "text": "Slippages for Q1FY27 were INR 1,321 crore, driven largely by commercial vehicle and tractor finance portfolios reflecting seasonal trends.",
+    "source_ids": [
+      "KOTAKBANK-Q1FY27-R-p02-1",
+      "KOTAKBANK-Q1FY27-T-009"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Slippages",
+        "value": 1321.0,
+        "unit": "INR crore",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "KOTAKBANK",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "f5007b273d7f79a5",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 5,
+    "section": "management_tone",
+    "text": "Management highlighted healthy profit growth, resilient asset quality, stable margins at 4.53%, and continued improvement in operational efficiency, while remaining watchful of macroeconomic and seasonal uncertainties.",
+    "source_ids": [
+      "KOTAKBANK-Q1FY27-R-p01-1",
+      "KOTAKBANK-Q1FY27-T-003",
+      "KOTAKBANK-Q1FY27-T-009"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Net Interest Margin",
+        "value": 4.53,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "nim",
+            "gold_value": "4.53",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "KOTAKBANK",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "a37fed8963e55e1b",
+      "label": "partially_supported",
+      "attribution_error": false,
+      "issue": "claim adds macroeconomic watchfulness not found in sources",
+      "judged_by": "openai/gpt-oss-120b"
+    },
+    "relocated": {
+      "label_with_retrieved_sources": "supported",
+      "issue": "",
+      "retrieved": [
+        "KOTAKBANK-Q1FY27-T-007",
+        "KOTAKBANK-Q1FY27-T-009",
+        "KOTAKBANK-Q2FY27-T-021",
+        "KOTAKBANK-Q2FY27-T-010",
+        "KOTAKBANK-Q1FY27-T-020",
+        "KOTAKBANK-Q1FY27-T-017",
+        "KOTAKBANK-Q1FY27-T-016",
+        "KOTAKBANK-Q2FY27-T-020"
+      ]
+    },
+    "error_type": "citation_error"
+  },
+  {
+    "idx": 0,
+    "section": "headline",
+    "text": "Kotak Mahindra Bank reported standalone PAT of ₹ 4,212 crore for Q2FY27, up 29% YoY and 2% QoQ, alongside a consolidated PAT of ₹ 5,645 crore which increased 26% YoY and 3% QoQ.",
+    "source_ids": [
+      "KOTAKBANK-Q2FY27-R-p01-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Standalone PAT",
+        "value": 4212.0,
+        "unit": "INR cr",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "pat_standalone",
+            "gold_value": "4212",
+            "gold_unit": "INR cr",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Standalone PAT YoY growth",
+        "value": 29.0,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Standalone PAT QoQ growth",
+        "value": 2.0,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Consolidated PAT",
+        "value": 5645.0,
+        "unit": "INR cr",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "pat_consolidated",
+            "gold_value": "5645",
+            "gold_unit": "INR cr",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Consolidated PAT YoY growth",
+        "value": 26.0,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Consolidated PAT QoQ growth",
+        "value": 3.0,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "KOTAKBANK",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "4ffaf38e7ee9b5f6",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 1,
+    "section": "guidance",
+    "text": "Management noted that they do not provide formal margin guidance.",
+    "source_ids": [
+      "KOTAKBANK-Q2FY27-T-095"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "KOTAKBANK",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "a66f05711f1f5e04",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 2,
+    "section": "guidance",
+    "text": "Management stated that it is not right to provide forward guidance on certain metrics while focusing on cross-sell and operational efficiency.",
+    "source_ids": [
+      "KOTAKBANK-Q2FY27-T-123"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "KOTAKBANK",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "d3e702acc3e4a960",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 3,
+    "section": "margins",
+    "text": "Net Interest Margin (NIM) for Q2FY27 stood at 4.31%, compared to 4.54% in Q2FY26 and 4.53% in Q1FY27, with the moderation largely driven by FCNR(B) deposit mobilisation.",
+    "source_ids": [
+      "KOTAKBANK-Q2FY27-R-p01-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "NIM",
+        "value": 4.31,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "nim",
+            "gold_value": "4.31",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "NIM",
+        "value": 4.54,
+        "unit": "%",
+        "period": "Q2FY26",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "NIM",
+        "value": 4.53,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "KOTAKBANK",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "34a9f214d6f06293",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 4,
+    "section": "margins",
+    "text": "Cost of funds for Q2FY27 was 4.52%, compared to 4.70% in Q2FY26 and 4.46% in Q1FY27.",
+    "source_ids": [
+      "KOTAKBANK-Q2FY27-R-p01-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Cost of funds",
+        "value": 4.52,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Cost of funds",
+        "value": 4.7,
+        "unit": "%",
+        "period": "Q2FY26",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Cost of funds",
+        "value": 4.46,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "KOTAKBANK",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "50afdbd541b9edb0",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 5,
+    "section": "qoq_changes",
+    "text": "Standalone PAT increased by 2% QoQ from ₹ 4,123 crore in Q1FY27 to ₹ 4,212 crore in Q2FY27.",
+    "source_ids": [
+      "KOTAKBANK-Q2FY27-R-p01-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Standalone PAT QoQ growth",
+        "value": 2.0,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Standalone PAT",
+        "value": 4123.0,
+        "unit": "INR cr",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Standalone PAT",
+        "value": 4212.0,
+        "unit": "INR cr",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "pat_standalone",
+            "gold_value": "4212",
+            "gold_unit": "INR cr",
+            "correct": true
+          }
+        ]
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "KOTAKBANK",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "911cc1338668b4d6",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 6,
+    "section": "qoq_changes",
+    "text": "Net Interest Income (NII) for Q2FY27 increased 7% QoQ to ₹ 8,459 crore from ₹ 7,928 crore in Q1FY27.",
+    "source_ids": [
+      "KOTAKBANK-Q2FY27-R-p01-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "NII QoQ growth",
+        "value": 7.0,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "NII",
+        "value": 8459.0,
+        "unit": "INR cr",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "nii",
+            "gold_value": "8459",
+            "gold_unit": "INR cr",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "NII",
+        "value": 7928.0,
+        "unit": "INR cr",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "KOTAKBANK",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "5ab0c3142bbdb9e8",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 7,
+    "section": "risks",
+    "text": "Net Interest Margin (NIM) moderated to 4.31% in Q2FY27 from 4.53% in Q1FY27 due to FCNR(B) deposit mobilisation and related impacts.",
+    "source_ids": [
+      "KOTAKBANK-Q2FY27-R-p01-1",
+      "KOTAKBANK-Q2FY27-T-008"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "NIM",
+        "value": 4.31,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "nim",
+            "gold_value": "4.31",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "NIM",
+        "value": 4.53,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "KOTAKBANK",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "9a85f5176c455141",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 8,
+    "section": "risks",
+    "text": "Slippages for Q2FY27 stood at ₹ 1,230 crore, representing a risk monitorable despite decreasing YoY from ₹ 1,629 crore in Q2FY26.",
+    "source_ids": [
+      "KOTAKBANK-Q2FY27-R-p02-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Slippages",
+        "value": 1230.0,
+        "unit": "INR cr",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Slippages",
+        "value": 1629.0,
+        "unit": "INR cr",
+        "period": "Q2FY26",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "KOTAKBANK",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "29610401dff7a766",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 9,
+    "section": "management_tone",
+    "text": "Management highlighted robust profit growth, with standalone PAT up 29% YoY to ₹ 4,212 crore and consolidated PAT up 26% YoY to ₹ 5,645 crore, supported by strong credit and deposit expansion.",
+    "source_ids": [
+      "KOTAKBANK-Q2FY27-R-p01-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Standalone PAT",
+        "value": 4212.0,
+        "unit": "INR cr",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "pat_standalone",
+            "gold_value": "4212",
+            "gold_unit": "INR cr",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Standalone PAT YoY growth",
+        "value": 29.0,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Consolidated PAT",
+        "value": 5645.0,
+        "unit": "INR cr",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "pat_consolidated",
+            "gold_value": "5645",
+            "gold_unit": "INR cr",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Consolidated PAT YoY growth",
+        "value": 26.0,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "KOTAKBANK",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "5bc9e6ded5c6461a",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 0,
+    "section": "headline",
+    "text": "TCS reported Q1 FY27 revenue of ₹72,275 crore, representing a 2.2% increase QoQ and 13.9% increase YoY, alongside a total contract value (TCV) of $9.5 billion.",
+    "source_ids": [
+      "TCS-Q1FY27-R-p01-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Revenue",
+        "value": 72275.0,
+        "unit": "INR crore",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "revenue_inr",
+            "gold_value": "72275",
+            "gold_unit": "INR cr",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Revenue Growth QoQ",
+        "value": 2.2,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Revenue Growth YoY",
+        "value": 13.9,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Total Contract Value (TCV)",
+        "value": 9.5,
+        "unit": "USD billion",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "tcv",
+            "gold_value": "9.5",
+            "gold_unit": "USD bn",
+            "correct": true
+          }
+        ]
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "TCS",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "ae86243080c083af",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 1,
+    "section": "guidance",
+    "text": "Management noted that TCS does not provide any specific revenue or earnings guidance.",
+    "source_ids": [
+      "TCS-Q1FY27-T-010"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "TCS",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "c96fe82feed1d3db",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 2,
+    "section": "margins",
+    "text": "For Q1 FY27, the operating margin stood at 24.0% and the net margin was 19.2%.",
+    "source_ids": [
+      "TCS-Q1FY27-R-p01-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Operating Margin",
+        "value": 24.0,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "operating_margin",
+            "gold_value": "24.0",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Net Margin",
+        "value": 19.2,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "TCS",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "b78661d9e754edf6",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 3,
+    "section": "qoq_changes",
+    "text": "Constant currency revenue grew by 0.4% QoQ in Q1 FY27.",
+    "source_ids": [
+      "TCS-Q1FY27-R-p01-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Constant Currency Revenue Growth QoQ",
+        "value": 0.4,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "cc_growth_qoq",
+            "gold_value": "0.4",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "TCS",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "7358637eba7a0e38",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 4,
+    "section": "qoq_changes",
+    "text": "Operating margin decreased by 130 basis points sequentially, impacted by annual wage hikes of 170 basis points.",
+    "source_ids": [
+      "TCS-Q1FY27-T-012",
+      "TCS-Q1FY27-T-014"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Operating Margin Change QoQ",
+        "value": -130.0,
+        "unit": "bps",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Wage Hike Impact on Operating Margin",
+        "value": 170.0,
+        "unit": "bps",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "TCS",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "042ecf28683ec0e8",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 5,
+    "section": "qoq_changes",
+    "text": "Annualized AI revenue reached $2.6 billion in Q1 FY27, up 13.6% QoQ.",
+    "source_ids": [
+      "TCS-Q1FY27-R-p01-1",
+      "TCS-Q1FY27-T-011"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Annualized AI Revenue",
+        "value": 2.6,
+        "unit": "USD billion",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "ai_revenue_annualized",
+            "gold_value": "2.6",
+            "gold_unit": "USD bn",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Annualized AI Revenue Growth QoQ",
+        "value": 13.6,
+        "unit": "%",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "TCS",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "3dc0d7b6f22c963e",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 6,
+    "section": "risks",
+    "text": "Management highlighted ongoing macroeconomic and geopolitical uncertainties, which led some clients to defer projects during the quarter.",
+    "source_ids": [
+      "TCS-Q1FY27-T-011",
+      "TCS-Q1FY27-T-027"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "TCS",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "50aec4238476bf75",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 7,
+    "section": "risks",
+    "text": "The Consumer Business Group experienced headwinds from inflationary pressures and geopolitical uncertainties impacting discretionary spend.",
+    "source_ids": [
+      "TCS-Q1FY27-T-022"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "TCS",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "88e081f0f203fdae",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 8,
+    "section": "risks",
+    "text": "Manufacturing faced softness in segments like auto, with decision-making influenced by tariff pressure, macro uncertainty, EV recalibration, and supply chain challenges.",
+    "source_ids": [
+      "TCS-Q1FY27-T-022"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "TCS",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "adb6e4550cd4db3c",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 9,
+    "section": "management_tone",
+    "text": "Management expressed optimism regarding demand resumption in Q2 due to pent-up technology backlogs and strong deal wins, despite current macroeconomic and geopolitical headwinds.",
+    "source_ids": [
+      "TCS-Q1FY27-T-027",
+      "TCS-Q1FY27-T-092"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "TCS",
+    "quarter": "Q1FY27",
+    "judge": {
+      "key": "b118ea175b481a9d",
+      "label": "partially_supported",
+      "attribution_error": false,
+      "issue": "adds claim of strong deal wins not mentioned in sources",
+      "judged_by": "openai/gpt-oss-120b"
+    },
+    "relocated": {
+      "label_with_retrieved_sources": "partially_supported",
+      "issue": "optimism reason adds strong deal wins not directly cited in source",
+      "retrieved": [
+        "TCS-Q1FY27-T-011",
+        "TCS-Q1FY27-R-p01-2",
+        "TCS-Q1FY27-T-027",
+        "TCS-Q1FY27-T-016",
+        "TCS-Q2FY27-R-p01-1",
+        "TCS-Q2FY27-T-046",
+        "TCS-Q2FY27-T-014",
+        "TCS-Q1FY27-T-022"
+      ]
+    },
+    "error_type": "unsupported_content"
+  },
+  {
+    "idx": 0,
+    "section": "headline",
+    "text": "TCS reported Q2 FY27 revenue of ₹73,188 crore, up 1.3% QoQ and 11.2% YoY, with constant currency revenue growing 0.5% QoQ and 2.8% YoY, and an order book TCV of $9.6 billion.",
+    "source_ids": [
+      "TCS-Q2FY27-R-p01-1",
+      "TCS-Q2FY27-T-011",
+      "TCS-Q2FY27-T-014"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Revenue",
+        "value": 73188.0,
+        "unit": "INR cr",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "revenue_inr",
+            "gold_value": "73188",
+            "gold_unit": "INR cr",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Revenue QoQ growth",
+        "value": 1.3,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Revenue YoY growth",
+        "value": 11.2,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Constant currency revenue QoQ growth",
+        "value": 0.5,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "cc_growth_qoq",
+            "gold_value": "0.5",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Constant currency revenue YoY growth",
+        "value": 2.8,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "Total Contract Value",
+        "value": 9.6,
+        "unit": "$B",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "TCS",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "a912a0b1d90ef884",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 1,
+    "section": "guidance",
+    "text": "Management stated that the company does not provide specific revenue or earnings guidance.",
+    "source_ids": [
+      "TCS-Q2FY27-T-010"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "TCS",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "d8e423780e703e2c",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 2,
+    "section": "guidance",
+    "text": "Looking ahead into the second half, management anticipates headwinds including acquisition-related dilution from MHP impacting by about 50 basis points, normal furlough seasonality, and continued ecosystem investments.",
+    "source_ids": [
+      "TCS-Q2FY27-T-046"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "MHP dilution impact",
+        "value": 50.0,
+        "unit": "bps",
+        "period": "H2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "TCS",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "2d60a4e84c3e6d7a",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 3,
+    "section": "margins",
+    "text": "Operating margin for Q2 FY27 remained stable sequentially at 24.0%.",
+    "source_ids": [
+      "TCS-Q2FY27-F-p04-1",
+      "TCS-Q2FY27-T-014"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Operating Margin",
+        "value": 24.0,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "operating_margin",
+            "gold_value": "24.0",
+            "gold_unit": "%",
+            "correct": true
+          }
+        ]
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "TCS",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "4641ee4c7d366c73",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 4,
+    "section": "margins",
+    "text": "Net profit for Q2 FY27 was ₹13,884 crore with a net margin of 19.0%.",
+    "source_ids": [
+      "TCS-Q2FY27-R-p01-1",
+      "TCS-Q2FY27-F-p14-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Net Profit",
+        "value": 138840.0,
+        "unit": "INR Mn",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "net_profit",
+            "gold_value": "13884",
+            "gold_unit": "INR cr",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Net Margin",
+        "value": 19.0,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [
+      13884.0
+    ],
+    "company": "TCS",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "f7784ca1d89162ed",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 5,
+    "section": "qoq_changes",
+    "text": "USD revenue grew by 0.2% sequentially to $7,642 million in Q2 FY27.",
+    "source_ids": [
+      "TCS-Q2FY27-F-p04-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "USD Revenue QoQ growth",
+        "value": 0.2,
+        "unit": "%",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      },
+      {
+        "metric": "USD Revenue",
+        "value": 7642.0,
+        "unit": "$M",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "TCS",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "64ef672cd53545c9",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 6,
+    "section": "qoq_changes",
+    "text": "Closing headcount increased to 598,056 in Q2 FY27 from 593,798 in Q1 FY27.",
+    "source_ids": [
+      "TCS-Q2FY27-F-p04-1",
+      "TCS-Q1FY27-F-p04-1"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Closing headcount",
+        "value": 598056.0,
+        "unit": "employees",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": [
+          {
+            "gold_metric": "headcount",
+            "gold_value": "598056",
+            "gold_unit": "people",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "metric": "Closing headcount",
+        "value": 593798.0,
+        "unit": "employees",
+        "period": "Q1FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [],
+    "company": "TCS",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "dd33d73c2f172e41",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 7,
+    "section": "risks",
+    "text": "Discretionary programs without near-term value remain under scrutiny in an environment that remains selective and uneven.",
+    "source_ids": [
+      "TCS-Q2FY27-T-011",
+      "TCS-Q2FY27-T-012"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "TCS",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "b48290389d79b16e",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 8,
+    "section": "risks",
+    "text": "Near-term margin headwinds include subcontractor expenses, M&A initiatives, acquisition-related dilution, and normal furlough seasonality.",
+    "source_ids": [
+      "TCS-Q2FY27-T-046",
+      "TCS-Q2FY27-T-082"
+    ],
+    "citation_issues": [],
+    "numbers": [],
+    "unlisted_numbers_in_text": [],
+    "company": "TCS",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "0768ee5d4d9ed113",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b"
+    }
+  },
+  {
+    "idx": 9,
+    "section": "management_tone",
+    "text": "Management highlighted sustained growth momentum, robust large deals, and AI revenue crossing 10% of overall revenue at $3.1 billion, while acknowledging selective demand and near-term margin headwinds.",
+    "source_ids": [
+      "TCS-Q2FY27-R-p01-1",
+      "TCS-Q2FY27-T-011",
+      "TCS-Q2FY27-T-012"
+    ],
+    "citation_issues": [],
+    "numbers": [
+      {
+        "metric": "Annualized AI Revenue",
+        "value": 3.1,
+        "unit": "$B",
+        "period": "Q2FY27",
+        "grounding": "grounded_in_cited",
+        "gold": []
+      }
+    ],
+    "unlisted_numbers_in_text": [
+      10.0
+    ],
+    "company": "TCS",
+    "quarter": "Q2FY27",
+    "judge": {
+      "key": "15e6a4799a5dbe34",
+      "label": "partially_supported",
+      "attribution_error": false,
+      "issue": "near-term margin headwinds not mentioned",
+      "judged_by": "openai/gpt-oss-120b"
+    },
+    "relocated": {
+      "label_with_retrieved_sources": "partially_supported",
+      "issue": "near-term margin headwinds not mentioned in sources",
+      "retrieved": [
+        "TCS-Q2FY27-T-012",
+        "TCS-Q2FY27-T-011",
+        "TCS-Q1FY27-R-p01-2",
+        "TCS-Q1FY27-T-011",
+        "TCS-Q2FY27-T-014",
+        "TCS-Q2FY27-R-p01-1",
+        "TCS-Q2FY27-T-110",
+        "TCS-Q1FY27-T-016"
+      ]
+    },
+    "error_type": "unsupported_content"
+  }
+]

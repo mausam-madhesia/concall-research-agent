@@ -1,0 +1,347 @@
+{
+  "note": {
+    "company": "Hindustan Unilever",
+    "quarter": "Q2FY27",
+    "headline": {
+      "text": "Hindustan Unilever delivered a Turnover of Rs. 18,071 crores in Q2FY27 with an Underlying Sales Growth of 15% and Underlying Volume Growth of 7%, representing its highest sales growth in the last 14 quarters.",
+      "numbers": [
+        {
+          "metric": "Turnover",
+          "value": 18071.0,
+          "unit": "crores INR",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "Underlying Sales Growth",
+          "value": 15.0,
+          "unit": "percent",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "Underlying Volume Growth",
+          "value": 7.0,
+          "unit": "percent",
+          "period": "Q2FY27"
+        }
+      ],
+      "source_ids": [
+        "HUL-Q2FY27-T-003",
+        "HUL-Q2FY27-R-p03-1"
+      ]
+    },
+    "guidance": [
+      {
+        "text": "The company expects medium-term consolidated EBITDA Margin to remain within the guided range of 22% to 24%.",
+        "numbers": [
+          {
+            "metric": "EBITDA Margin lower bound",
+            "value": 22.0,
+            "unit": "percent",
+            "period": "medium-term"
+          },
+          {
+            "metric": "EBITDA Margin upper bound",
+            "value": 24.0,
+            "unit": "percent",
+            "period": "medium-term"
+          }
+        ],
+        "source_ids": [
+          "HUL-Q2FY27-T-013",
+          "HUL-Q2FY27-R-p34-1"
+        ]
+      }
+    ],
+    "margins": [
+      {
+        "text": "In Q2FY27, the consolidated EBITDA Margin was 22.6%, down 140 basis points year-on-year, while absolute EBITDA grew 8% to Rs. 4,089 crores.",
+        "numbers": [
+          {
+            "metric": "EBITDA Margin",
+            "value": 22.6,
+            "unit": "percent",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "EBITDA Margin change",
+            "value": -140.0,
+            "unit": "basis points",
+            "period": "YoY"
+          },
+          {
+            "metric": "Absolute EBITDA growth",
+            "value": 8.0,
+            "unit": "percent",
+            "period": "YoY"
+          },
+          {
+            "metric": "Absolute EBITDA",
+            "value": 4089.0,
+            "unit": "crores INR",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "HUL-Q2FY27-T-008",
+          "HUL-Q2FY27-R-p03-1",
+          "HUL-Q2FY27-R-p28-1"
+        ]
+      }
+    ],
+    "qoq_changes": [
+      {
+        "text": "Home Care delivered robust sequential performance with 22% Underlying Sales Growth driven by double-digit Underlying Volume Growth.",
+        "numbers": [
+          {
+            "metric": "Home Care Underlying Sales Growth",
+            "value": 22.0,
+            "unit": "percent",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "HUL-Q2FY27-T-009",
+          "HUL-Q2FY27-R-p03-1"
+        ]
+      },
+      {
+        "text": "Beauty & Wellbeing recorded 16% Underlying Sales Growth driven by double-digit Underlying Volume Growth.",
+        "numbers": [
+          {
+            "metric": "Beauty & Wellbeing Underlying Sales Growth",
+            "value": 16.0,
+            "unit": "percent",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "HUL-Q2FY27-T-010",
+          "HUL-Q2FY27-R-p03-2"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "text": "Management noted that commodity prices remained elevated and inflation is expected to continue in the short-term.",
+        "numbers": [],
+        "source_ids": [
+          "HUL-Q2FY27-T-003",
+          "HUL-Q2FY27-T-012",
+          "HUL-Q2FY27-R-p34-1"
+        ]
+      }
+    ],
+    "management_tone": {
+      "label": "positive",
+      "rationale": {
+        "text": "Management expressed strong confidence driven by the highest underlying sales growth in 14 quarters (15%), robust volume growth (7%), and broad-based segment momentum backed by resilient macroeconomic indicators.",
+        "numbers": [
+          {
+            "metric": "Underlying Sales Growth",
+            "value": 15.0,
+            "unit": "percent",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "Underlying Volume Growth",
+            "value": 7.0,
+            "unit": "percent",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "HUL-Q2FY27-T-003",
+          "HUL-Q2FY27-T-012",
+          "HUL-Q2FY27-R-p03-1"
+        ]
+      }
+    }
+  },
+  "markdown": "# Hindustan Unilever — Q2FY27 research note\n\n**Headline.** Hindustan Unilever delivered a Turnover of Rs. 18,071 crores in Q2FY27 with an Underlying Sales Growth of 15% and Underlying Volume Growth of 7%, representing its highest sales growth in the last 14 quarters.\n<sub>sources: HUL-Q2FY27-T-003, HUL-Q2FY27-R-p03-1</sub>\n\n## Guidance\n- The company expects medium-term consolidated EBITDA Margin to remain within the guided range of 22% to 24%.  \n  <sub>sources: HUL-Q2FY27-T-013, HUL-Q2FY27-R-p34-1</sub>\n\n## Margins\n- In Q2FY27, the consolidated EBITDA Margin was 22.6%, down 140 basis points year-on-year, while absolute EBITDA grew 8% to Rs. 4,089 crores.  \n  <sub>sources: HUL-Q2FY27-T-008, HUL-Q2FY27-R-p03-1, HUL-Q2FY27-R-p28-1</sub>\n\n## Quarter-on-quarter changes\n- Home Care delivered robust sequential performance with 22% Underlying Sales Growth driven by double-digit Underlying Volume Growth.  \n  <sub>sources: HUL-Q2FY27-T-009, HUL-Q2FY27-R-p03-1</sub>\n- Beauty & Wellbeing recorded 16% Underlying Sales Growth driven by double-digit Underlying Volume Growth.  \n  <sub>sources: HUL-Q2FY27-T-010, HUL-Q2FY27-R-p03-2</sub>\n\n## Risks\n- Management noted that commodity prices remained elevated and inflation is expected to continue in the short-term.  \n  <sub>sources: HUL-Q2FY27-T-003, HUL-Q2FY27-T-012, HUL-Q2FY27-R-p34-1</sub>\n\n## Management tone\n**positive** — Management expressed strong confidence driven by the highest underlying sales growth in 14 quarters (15%), robust volume growth (7%), and broad-based segment momentum backed by resilient macroeconomic indicators.\n<sub>sources: HUL-Q2FY27-T-003, HUL-Q2FY27-T-012, HUL-Q2FY27-R-p03-1</sub>",
+  "trace": [],
+  "evidence_ids": [
+    "HUL-Q2FY27-T-001",
+    "HUL-Q2FY27-T-002",
+    "HUL-Q2FY27-T-003",
+    "HUL-Q2FY27-T-004",
+    "HUL-Q2FY27-T-005",
+    "HUL-Q2FY27-T-006",
+    "HUL-Q2FY27-T-007",
+    "HUL-Q2FY27-T-008",
+    "HUL-Q2FY27-T-009",
+    "HUL-Q2FY27-T-010",
+    "HUL-Q2FY27-T-011",
+    "HUL-Q2FY27-T-012",
+    "HUL-Q2FY27-T-013",
+    "HUL-Q2FY27-T-014",
+    "HUL-Q2FY27-T-015",
+    "HUL-Q2FY27-T-016",
+    "HUL-Q2FY27-T-017",
+    "HUL-Q2FY27-T-018",
+    "HUL-Q2FY27-T-019",
+    "HUL-Q2FY27-T-020",
+    "HUL-Q2FY27-T-021",
+    "HUL-Q2FY27-T-022",
+    "HUL-Q2FY27-T-023",
+    "HUL-Q2FY27-T-024",
+    "HUL-Q2FY27-T-025",
+    "HUL-Q2FY27-T-026",
+    "HUL-Q2FY27-T-027",
+    "HUL-Q2FY27-T-028",
+    "HUL-Q2FY27-T-029",
+    "HUL-Q2FY27-T-030",
+    "HUL-Q2FY27-T-031",
+    "HUL-Q2FY27-T-032",
+    "HUL-Q2FY27-T-033",
+    "HUL-Q2FY27-T-034",
+    "HUL-Q2FY27-T-035",
+    "HUL-Q2FY27-T-036",
+    "HUL-Q2FY27-T-037",
+    "HUL-Q2FY27-T-038",
+    "HUL-Q2FY27-T-039",
+    "HUL-Q2FY27-T-040",
+    "HUL-Q2FY27-T-041",
+    "HUL-Q2FY27-T-042",
+    "HUL-Q2FY27-T-043",
+    "HUL-Q2FY27-T-044",
+    "HUL-Q2FY27-T-045",
+    "HUL-Q2FY27-T-046",
+    "HUL-Q2FY27-T-047",
+    "HUL-Q2FY27-T-048",
+    "HUL-Q2FY27-T-049",
+    "HUL-Q2FY27-T-050",
+    "HUL-Q2FY27-T-051",
+    "HUL-Q2FY27-T-052",
+    "HUL-Q2FY27-T-053",
+    "HUL-Q2FY27-T-054",
+    "HUL-Q2FY27-T-055",
+    "HUL-Q2FY27-T-056",
+    "HUL-Q2FY27-T-057",
+    "HUL-Q2FY27-T-058",
+    "HUL-Q2FY27-T-059",
+    "HUL-Q2FY27-T-060",
+    "HUL-Q2FY27-T-061",
+    "HUL-Q2FY27-T-062",
+    "HUL-Q2FY27-T-063",
+    "HUL-Q2FY27-T-064",
+    "HUL-Q2FY27-T-065",
+    "HUL-Q2FY27-T-066",
+    "HUL-Q2FY27-T-067",
+    "HUL-Q2FY27-T-068",
+    "HUL-Q2FY27-T-069",
+    "HUL-Q2FY27-T-070",
+    "HUL-Q2FY27-T-071",
+    "HUL-Q2FY27-T-072",
+    "HUL-Q2FY27-T-073",
+    "HUL-Q2FY27-T-074",
+    "HUL-Q2FY27-T-075",
+    "HUL-Q2FY27-T-076",
+    "HUL-Q2FY27-T-077",
+    "HUL-Q2FY27-T-078",
+    "HUL-Q2FY27-T-079",
+    "HUL-Q2FY27-T-080",
+    "HUL-Q2FY27-T-081",
+    "HUL-Q2FY27-T-082",
+    "HUL-Q2FY27-T-083",
+    "HUL-Q2FY27-T-084",
+    "HUL-Q2FY27-T-085",
+    "HUL-Q2FY27-T-086",
+    "HUL-Q2FY27-T-087",
+    "HUL-Q2FY27-T-088",
+    "HUL-Q2FY27-T-089",
+    "HUL-Q2FY27-T-090",
+    "HUL-Q2FY27-T-091",
+    "HUL-Q2FY27-T-092",
+    "HUL-Q2FY27-T-093",
+    "HUL-Q2FY27-T-094",
+    "HUL-Q2FY27-T-095",
+    "HUL-Q2FY27-T-096",
+    "HUL-Q2FY27-T-097",
+    "HUL-Q2FY27-R-p01-1",
+    "HUL-Q2FY27-R-p01-2",
+    "HUL-Q2FY27-R-p02-1",
+    "HUL-Q2FY27-R-p03-1",
+    "HUL-Q2FY27-R-p03-2",
+    "HUL-Q2FY27-R-p03-3",
+    "HUL-Q2FY27-R-p03-4",
+    "HUL-Q2FY27-R-p04-1",
+    "HUL-Q2FY27-R-p04-2",
+    "HUL-Q2FY27-R-p04-3",
+    "HUL-Q2FY27-R-p05-1",
+    "HUL-Q2FY27-R-p05-2",
+    "HUL-Q2FY27-R-p05-3",
+    "HUL-Q2FY27-R-p06-1",
+    "HUL-Q2FY27-R-p06-2",
+    "HUL-Q2FY27-R-p07-1",
+    "HUL-Q2FY27-R-p07-2",
+    "HUL-Q2FY27-R-p08-1",
+    "HUL-Q2FY27-R-p08-2",
+    "HUL-Q2FY27-R-p09-1",
+    "HUL-Q2FY27-R-p10-1",
+    "HUL-Q2FY27-R-p10-2",
+    "HUL-Q2FY27-R-p11-1",
+    "HUL-Q2FY27-R-p11-2",
+    "HUL-Q2FY27-R-p12-1",
+    "HUL-Q2FY27-R-p12-2",
+    "HUL-Q2FY27-R-p13-1",
+    "HUL-Q2FY27-R-p14-1",
+    "HUL-Q2FY27-R-p14-2",
+    "HUL-Q2FY27-R-p15-1",
+    "HUL-Q2FY27-R-p15-2",
+    "HUL-Q2FY27-R-p16-1",
+    "HUL-Q2FY27-R-p17-1",
+    "HUL-Q2FY27-R-p18-1",
+    "HUL-Q2FY27-R-p18-2",
+    "HUL-Q2FY27-R-p19-1",
+    "HUL-Q2FY27-R-p20-1",
+    "HUL-Q2FY27-R-p20-2",
+    "HUL-Q2FY27-R-p21-1",
+    "HUL-Q2FY27-R-p22-1",
+    "HUL-Q2FY27-R-p23-1",
+    "HUL-Q2FY27-R-p24-1",
+    "HUL-Q2FY27-R-p25-1",
+    "HUL-Q2FY27-R-p26-1",
+    "HUL-Q2FY27-R-p27-1",
+    "HUL-Q2FY27-R-p28-1",
+    "HUL-Q2FY27-R-p29-1",
+    "HUL-Q2FY27-R-p30-1",
+    "HUL-Q2FY27-R-p31-1",
+    "HUL-Q2FY27-R-p32-1",
+    "HUL-Q2FY27-R-p33-1",
+    "HUL-Q2FY27-R-p34-1",
+    "HUL-Q2FY27-R-p35-1",
+    "HUL-Q2FY27-P-p01-1",
+    "HUL-Q2FY27-P-p02-1",
+    "HUL-Q2FY27-P-p02-2",
+    "HUL-Q2FY27-P-p02-3",
+    "HUL-Q2FY27-P-p02-4",
+    "HUL-Q2FY27-P-p03-1",
+    "HUL-Q2FY27-P-p04-1",
+    "HUL-Q2FY27-P-p04-2",
+    "HUL-Q2FY27-P-p05-1",
+    "HUL-Q2FY27-P-p06-1",
+    "HUL-Q2FY27-P-p07-1",
+    "HUL-Q2FY27-P-p08-1",
+    "HUL-Q2FY27-P-p09-1",
+    "HUL-Q2FY27-P-p10-1",
+    "HUL-Q2FY27-P-p11-1",
+    "HUL-Q2FY27-P-p12-1",
+    "HUL-Q2FY27-P-p13-1",
+    "HUL-Q2FY27-P-p14-1",
+    "HUL-Q2FY27-P-p15-1",
+    "HUL-Q2FY27-P-p16-1",
+    "HUL-Q2FY27-P-p17-1",
+    "HUL-Q2FY27-P-p18-1",
+    "HUL-Q2FY27-P-p19-1"
+  ],
+  "usage": {
+    "calls": 1,
+    "input_tokens": 40741,
+    "output_tokens": 1468,
+    "llm_seconds": 7.1,
+    "list_price_usd": 0.01589
+  },
+  "wall_seconds": 7.1,
+  "model": "gemini-3.5-flash-lite",
+  "agent_version": "v0"
+}

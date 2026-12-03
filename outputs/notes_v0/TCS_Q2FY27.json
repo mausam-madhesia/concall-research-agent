@@ -1,0 +1,305 @@
+{
+  "note": {
+    "company": "TCS",
+    "quarter": "Q2FY27",
+    "headline": {
+      "text": "TCS reported Q2FY27 revenue of ₹73,188 crore, reflecting a sequential growth of 1.3% in INR and 0.5% in constant currency, alongside a healthy order book TCV of US$9.6 billion.",
+      "numbers": [
+        {
+          "metric": "revenue",
+          "value": 73188.0,
+          "unit": "crore",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "qoq growth in INR",
+          "value": 1.3,
+          "unit": "percent",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "qoq growth in constant currency",
+          "value": 0.5,
+          "unit": "percent",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "TCV",
+          "value": 9.6,
+          "unit": "billion USD",
+          "period": "Q2FY27"
+        }
+      ],
+      "source_ids": [
+        "TCS-Q2FY27-R-p01-1",
+        "TCS-Q2FY27-T-011"
+      ]
+    },
+    "guidance": [
+      {
+        "text": "Management noted that the company does not provide specific revenue or earnings guidance, but remains confident about medium-term growth momentum supported by pipelines and TCV.",
+        "numbers": [],
+        "source_ids": [
+          "TCS-Q2FY27-T-010",
+          "TCS-Q2FY27-T-028"
+        ]
+      }
+    ],
+    "margins": [
+      {
+        "text": "Operating margins for Q2FY27 remained stable sequentially at 24.0%, while net margins stood at 19.0%.",
+        "numbers": [
+          {
+            "metric": "operating margin",
+            "value": 24.0,
+            "unit": "percent",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "net margin",
+            "value": 19.0,
+            "unit": "percent",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "TCS-Q2FY27-T-014",
+          "TCS-Q2FY27-R-p01-1"
+        ]
+      }
+    ],
+    "qoq_changes": [
+      {
+        "text": "International revenue grew 1.2% sequentially in constant currency, with BFSI growing 2.5% and Manufacturing growing 3.1% QoQ.",
+        "numbers": [
+          {
+            "metric": "international revenue qoq growth",
+            "value": 1.2,
+            "unit": "percent",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "BFSI qoq growth",
+            "value": 2.5,
+            "unit": "percent",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "Manufacturing qoq growth",
+            "value": 3.1,
+            "unit": "percent",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "TCS-Q2FY27-T-011",
+          "TCS-Q2FY27-R-p02-2"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "text": "Discretionary programs without near-term value remain under scrutiny, and potential acquisition dilution from MHP could impact margins by about 50 basis points.",
+        "numbers": [
+          {
+            "metric": "MHP dilution impact",
+            "value": 50.0,
+            "unit": "basis points",
+            "period": "H2FY27"
+          }
+        ],
+        "source_ids": [
+          "TCS-Q2FY27-T-012",
+          "TCS-Q2FY27-T-046"
+        ]
+      }
+    ],
+    "management_tone": {
+      "label": "cautiously positive",
+      "rationale": {
+        "text": "Management highlighted robust demand in AI, broad-based international growth, and healthy TCV wins, while acknowledging selective and uneven macroeconomic environments and ongoing investment headwinds.",
+        "numbers": [
+          {
+            "metric": "annualized AI revenue",
+            "value": 3.1,
+            "unit": "billion USD",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "TCS-Q2FY27-T-011",
+          "TCS-Q2FY27-T-012"
+        ]
+      }
+    }
+  },
+  "markdown": "# TCS — Q2FY27 research note\n\n**Headline.** TCS reported Q2FY27 revenue of ₹73,188 crore, reflecting a sequential growth of 1.3% in INR and 0.5% in constant currency, alongside a healthy order book TCV of US$9.6 billion.\n<sub>sources: TCS-Q2FY27-R-p01-1, TCS-Q2FY27-T-011</sub>\n\n## Guidance\n- Management noted that the company does not provide specific revenue or earnings guidance, but remains confident about medium-term growth momentum supported by pipelines and TCV.  \n  <sub>sources: TCS-Q2FY27-T-010, TCS-Q2FY27-T-028</sub>\n\n## Margins\n- Operating margins for Q2FY27 remained stable sequentially at 24.0%, while net margins stood at 19.0%.  \n  <sub>sources: TCS-Q2FY27-T-014, TCS-Q2FY27-R-p01-1</sub>\n\n## Quarter-on-quarter changes\n- International revenue grew 1.2% sequentially in constant currency, with BFSI growing 2.5% and Manufacturing growing 3.1% QoQ.  \n  <sub>sources: TCS-Q2FY27-T-011, TCS-Q2FY27-R-p02-2</sub>\n\n## Risks\n- Discretionary programs without near-term value remain under scrutiny, and potential acquisition dilution from MHP could impact margins by about 50 basis points.  \n  <sub>sources: TCS-Q2FY27-T-012, TCS-Q2FY27-T-046</sub>\n\n## Management tone\n**cautiously positive** — Management highlighted robust demand in AI, broad-based international growth, and healthy TCV wins, while acknowledging selective and uneven macroeconomic environments and ongoing investment headwinds.\n<sub>sources: TCS-Q2FY27-T-011, TCS-Q2FY27-T-012</sub>",
+  "trace": [],
+  "evidence_ids": [
+    "TCS-Q2FY27-T-001",
+    "TCS-Q2FY27-T-002",
+    "TCS-Q2FY27-T-003",
+    "TCS-Q2FY27-T-004",
+    "TCS-Q2FY27-T-005",
+    "TCS-Q2FY27-T-006",
+    "TCS-Q2FY27-T-007",
+    "TCS-Q2FY27-T-008",
+    "TCS-Q2FY27-T-009",
+    "TCS-Q2FY27-T-010",
+    "TCS-Q2FY27-T-011",
+    "TCS-Q2FY27-T-012",
+    "TCS-Q2FY27-T-013",
+    "TCS-Q2FY27-T-014",
+    "TCS-Q2FY27-T-015",
+    "TCS-Q2FY27-T-016",
+    "TCS-Q2FY27-T-017",
+    "TCS-Q2FY27-T-018",
+    "TCS-Q2FY27-T-019",
+    "TCS-Q2FY27-T-020",
+    "TCS-Q2FY27-T-021",
+    "TCS-Q2FY27-T-022",
+    "TCS-Q2FY27-T-023",
+    "TCS-Q2FY27-T-024",
+    "TCS-Q2FY27-T-025",
+    "TCS-Q2FY27-T-026",
+    "TCS-Q2FY27-T-027",
+    "TCS-Q2FY27-T-028",
+    "TCS-Q2FY27-T-029",
+    "TCS-Q2FY27-T-030",
+    "TCS-Q2FY27-T-031",
+    "TCS-Q2FY27-T-032",
+    "TCS-Q2FY27-T-033",
+    "TCS-Q2FY27-T-034",
+    "TCS-Q2FY27-T-035",
+    "TCS-Q2FY27-T-036",
+    "TCS-Q2FY27-T-037",
+    "TCS-Q2FY27-T-038",
+    "TCS-Q2FY27-T-039",
+    "TCS-Q2FY27-T-040",
+    "TCS-Q2FY27-T-041",
+    "TCS-Q2FY27-T-042",
+    "TCS-Q2FY27-T-043",
+    "TCS-Q2FY27-T-044",
+    "TCS-Q2FY27-T-045",
+    "TCS-Q2FY27-T-046",
+    "TCS-Q2FY27-T-047",
+    "TCS-Q2FY27-T-048",
+    "TCS-Q2FY27-T-049",
+    "TCS-Q2FY27-T-050",
+    "TCS-Q2FY27-T-051",
+    "TCS-Q2FY27-T-052",
+    "TCS-Q2FY27-T-053",
+    "TCS-Q2FY27-T-054",
+    "TCS-Q2FY27-T-055",
+    "TCS-Q2FY27-T-056",
+    "TCS-Q2FY27-T-057",
+    "TCS-Q2FY27-T-058",
+    "TCS-Q2FY27-T-059",
+    "TCS-Q2FY27-T-060",
+    "TCS-Q2FY27-T-061",
+    "TCS-Q2FY27-T-062",
+    "TCS-Q2FY27-T-063",
+    "TCS-Q2FY27-T-064",
+    "TCS-Q2FY27-T-065",
+    "TCS-Q2FY27-T-066",
+    "TCS-Q2FY27-T-067",
+    "TCS-Q2FY27-T-068",
+    "TCS-Q2FY27-T-069",
+    "TCS-Q2FY27-T-070",
+    "TCS-Q2FY27-T-071",
+    "TCS-Q2FY27-T-072",
+    "TCS-Q2FY27-T-073",
+    "TCS-Q2FY27-T-074",
+    "TCS-Q2FY27-T-075",
+    "TCS-Q2FY27-T-076",
+    "TCS-Q2FY27-T-077",
+    "TCS-Q2FY27-T-078",
+    "TCS-Q2FY27-T-079",
+    "TCS-Q2FY27-T-080",
+    "TCS-Q2FY27-T-081",
+    "TCS-Q2FY27-T-082",
+    "TCS-Q2FY27-T-083",
+    "TCS-Q2FY27-T-084",
+    "TCS-Q2FY27-T-085",
+    "TCS-Q2FY27-T-086",
+    "TCS-Q2FY27-T-087",
+    "TCS-Q2FY27-T-088",
+    "TCS-Q2FY27-T-089",
+    "TCS-Q2FY27-T-090",
+    "TCS-Q2FY27-T-091",
+    "TCS-Q2FY27-T-092",
+    "TCS-Q2FY27-T-093",
+    "TCS-Q2FY27-T-094",
+    "TCS-Q2FY27-T-095",
+    "TCS-Q2FY27-T-096",
+    "TCS-Q2FY27-T-097",
+    "TCS-Q2FY27-T-098",
+    "TCS-Q2FY27-T-099",
+    "TCS-Q2FY27-T-100",
+    "TCS-Q2FY27-T-101",
+    "TCS-Q2FY27-T-102",
+    "TCS-Q2FY27-T-103",
+    "TCS-Q2FY27-T-104",
+    "TCS-Q2FY27-T-105",
+    "TCS-Q2FY27-T-106",
+    "TCS-Q2FY27-T-107",
+    "TCS-Q2FY27-T-108",
+    "TCS-Q2FY27-T-109",
+    "TCS-Q2FY27-T-110",
+    "TCS-Q2FY27-T-111",
+    "TCS-Q2FY27-R-p01-1",
+    "TCS-Q2FY27-R-p01-2",
+    "TCS-Q2FY27-R-p02-1",
+    "TCS-Q2FY27-R-p02-2",
+    "TCS-Q2FY27-R-p03-1",
+    "TCS-Q2FY27-R-p03-2",
+    "TCS-Q2FY27-R-p03-3",
+    "TCS-Q2FY27-R-p04-1",
+    "TCS-Q2FY27-R-p04-2",
+    "TCS-Q2FY27-R-p05-1",
+    "TCS-Q2FY27-R-p05-2",
+    "TCS-Q2FY27-R-p06-1",
+    "TCS-Q2FY27-R-p06-2",
+    "TCS-Q2FY27-R-p07-1",
+    "TCS-Q2FY27-R-p07-2",
+    "TCS-Q2FY27-R-p08-1",
+    "TCS-Q2FY27-R-p09-1",
+    "TCS-Q2FY27-R-p10-1",
+    "TCS-Q2FY27-R-p10-2",
+    "TCS-Q2FY27-F-p01-1",
+    "TCS-Q2FY27-F-p02-1",
+    "TCS-Q2FY27-F-p02-2",
+    "TCS-Q2FY27-F-p03-1",
+    "TCS-Q2FY27-F-p04-1",
+    "TCS-Q2FY27-F-p05-1",
+    "TCS-Q2FY27-F-p06-1",
+    "TCS-Q2FY27-F-p07-1",
+    "TCS-Q2FY27-F-p08-1",
+    "TCS-Q2FY27-F-p09-1",
+    "TCS-Q2FY27-F-p10-1",
+    "TCS-Q2FY27-F-p11-1",
+    "TCS-Q2FY27-F-p12-1",
+    "TCS-Q2FY27-F-p13-1",
+    "TCS-Q2FY27-F-p14-1",
+    "TCS-Q2FY27-F-p15-1",
+    "TCS-Q2FY27-F-p16-1",
+    "TCS-Q2FY27-F-p17-1",
+    "TCS-Q2FY27-F-p18-1",
+    "TCS-Q2FY27-F-p19-1",
+    "TCS-Q2FY27-F-p20-1",
+    "TCS-Q2FY27-F-p21-1",
+    "TCS-Q2FY27-F-p22-1",
+    "TCS-Q2FY27-F-p23-1",
+    "TCS-Q2FY27-F-p24-1"
+  ],
+  "usage": {
+    "calls": 1,
+    "input_tokens": 27628,
+    "output_tokens": 1236,
+    "llm_seconds": 6.2,
+    "list_price_usd": 0.01138
+  },
+  "wall_seconds": 6.2,
+  "model": "gemini-3.5-flash-lite",
+  "agent_version": "v0"
+}

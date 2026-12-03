@@ -1,0 +1,384 @@
+{
+  "note": {
+    "company": "Infosys",
+    "quarter": "Q2FY27",
+    "headline": {
+      "text": "Infosys reported Q2FY27 revenue of $5,145 million, representing a sequential growth of 1.2% in constant currency and 1.5% year-on-year. Large deal wins reached $5.2 billion with 62% net new.",
+      "numbers": [
+        {
+          "metric": "revenue",
+          "value": 5145.0,
+          "unit": "USD million",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "sequential revenue growth",
+          "value": 1.2,
+          "unit": "%",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "year-on-year revenue growth",
+          "value": 1.5,
+          "unit": "%",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "large deal wins",
+          "value": 5.2,
+          "unit": "USD billion",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "net new large deals",
+          "value": 62.0,
+          "unit": "%",
+          "period": "Q2FY27"
+        }
+      ],
+      "source_ids": [
+        "INFY-Q2FY27-T-017",
+        "INFY-Q2FY27-T-020",
+        "INFY-Q2FY27-R-p01-1"
+      ]
+    },
+    "guidance": [
+      {
+        "text": "Infosys revised its full year FY27 revenue growth guidance to 1% to 2% in constant currency terms, reflecting softer-than-expected first half performance.",
+        "numbers": [
+          {
+            "metric": "annual revenue growth guidance",
+            "value": 1.0,
+            "unit": "%",
+            "period": "FY27"
+          },
+          {
+            "metric": "annual revenue growth guidance",
+            "value": 2.0,
+            "unit": "%",
+            "period": "FY27"
+          }
+        ],
+        "source_ids": [
+          "INFY-Q2FY27-T-019",
+          "INFY-Q2FY27-T-026"
+        ]
+      },
+      {
+        "text": "The operating margin guidance for the full year FY27 remains unchanged at 20% to 22%.",
+        "numbers": [
+          {
+            "metric": "operating margin guidance",
+            "value": 20.0,
+            "unit": "%",
+            "period": "FY27"
+          },
+          {
+            "metric": "operating margin guidance",
+            "value": 22.0,
+            "unit": "%",
+            "period": "FY27"
+          }
+        ],
+        "source_ids": [
+          "INFY-Q2FY27-T-019",
+          "INFY-Q2FY27-R-p01-2"
+        ]
+      }
+    ],
+    "margins": [
+      {
+        "text": "Operating margin for Q2FY27 remained stable sequentially at 21%, absorbing investments in sales, talent, and technology.",
+        "numbers": [
+          {
+            "metric": "operating margin",
+            "value": 21.0,
+            "unit": "%",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "INFY-Q2FY27-T-017",
+          "INFY-Q2FY27-T-020",
+          "INFY-Q2FY27-T-057"
+        ]
+      },
+      {
+        "text": "H1 operating margin also stood at 21%, matching the midpoint of the guided range.",
+        "numbers": [
+          {
+            "metric": "operating margin",
+            "value": 21.0,
+            "unit": "%",
+            "period": "H1FY27"
+          }
+        ],
+        "source_ids": [
+          "INFY-Q2FY27-T-022",
+          "INFY-Q2FY27-R-p01-1"
+        ]
+      }
+    ],
+    "qoq_changes": [
+      {
+        "text": "AI revenue exhibited robust sequential growth of over 29%, now accounting for 10.5% of total revenues compared to 8.2% in the previous quarter.",
+        "numbers": [
+          {
+            "metric": "AI revenue sequential growth",
+            "value": 29.0,
+            "unit": "%",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "AI revenue share",
+            "value": 10.5,
+            "unit": "%",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "AI revenue share",
+            "value": 8.2,
+            "unit": "%",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "INFY-Q2FY27-T-017",
+          "INFY-Q2FY27-T-020"
+        ]
+      },
+      {
+        "text": "Free cash flow for the quarter was $928 million, representing 113% of net profit.",
+        "numbers": [
+          {
+            "metric": "free cash flow",
+            "value": 928.0,
+            "unit": "USD million",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "free cash flow conversion",
+            "value": 113.0,
+            "unit": "%",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "INFY-Q2FY27-T-017",
+          "INFY-Q2FY27-T-020"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "text": "Client spending remains cautious due to ongoing macroeconomic uncertainties, geopolitical tensions, and inflationary pressures, leading to softer discretionary spending in sectors like Retail and Hi-Tech.",
+        "numbers": [],
+        "source_ids": [
+          "INFY-Q2FY27-T-020",
+          "INFY-Q2FY27-T-024",
+          "INFY-Q2FY27-T-025",
+          "INFY-Q2FY27-T-026"
+        ]
+      },
+      {
+        "text": "High competitive intensity is creating pricing pressure, particularly around AI-led productivity commitments and commercial models.",
+        "numbers": [],
+        "source_ids": [
+          "INFY-Q2FY27-T-020",
+          "INFY-Q2FY27-T-025",
+          "INFY-Q2FY27-T-039",
+          "INFY-Q2FY27-T-093"
+        ]
+      }
+    ],
+    "management_tone": {
+      "label": "cautiously positive",
+      "rationale": {
+        "text": "Management acknowledges near-term headwinds such as cautious client spending and pricing pressures that led to lower-than-expected revenue growth in the first half, but expresses confidence driven by record large deal wins of $5.2 billion and stellar 29% sequential growth in AI revenues.",
+        "numbers": [
+          {
+            "metric": "large deal TCV",
+            "value": 5.2,
+            "unit": "USD billion",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "AI revenue sequential growth",
+            "value": 29.0,
+            "unit": "%",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "INFY-Q2FY27-T-017",
+          "INFY-Q2FY27-T-020",
+          "INFY-Q2FY27-T-027",
+          "INFY-Q2FY27-T-124"
+        ]
+      }
+    }
+  },
+  "markdown": "# Infosys — Q2FY27 research note\n\n**Headline.** Infosys reported Q2FY27 revenue of $5,145 million, representing a sequential growth of 1.2% in constant currency and 1.5% year-on-year. Large deal wins reached $5.2 billion with 62% net new.\n<sub>sources: INFY-Q2FY27-T-017, INFY-Q2FY27-T-020, INFY-Q2FY27-R-p01-1</sub>\n\n## Guidance\n- Infosys revised its full year FY27 revenue growth guidance to 1% to 2% in constant currency terms, reflecting softer-than-expected first half performance.  \n  <sub>sources: INFY-Q2FY27-T-019, INFY-Q2FY27-T-026</sub>\n- The operating margin guidance for the full year FY27 remains unchanged at 20% to 22%.  \n  <sub>sources: INFY-Q2FY27-T-019, INFY-Q2FY27-R-p01-2</sub>\n\n## Margins\n- Operating margin for Q2FY27 remained stable sequentially at 21%, absorbing investments in sales, talent, and technology.  \n  <sub>sources: INFY-Q2FY27-T-017, INFY-Q2FY27-T-020, INFY-Q2FY27-T-057</sub>\n- H1 operating margin also stood at 21%, matching the midpoint of the guided range.  \n  <sub>sources: INFY-Q2FY27-T-022, INFY-Q2FY27-R-p01-1</sub>\n\n## Quarter-on-quarter changes\n- AI revenue exhibited robust sequential growth of over 29%, now accounting for 10.5% of total revenues compared to 8.2% in the previous quarter.  \n  <sub>sources: INFY-Q2FY27-T-017, INFY-Q2FY27-T-020</sub>\n- Free cash flow for the quarter was $928 million, representing 113% of net profit.  \n  <sub>sources: INFY-Q2FY27-T-017, INFY-Q2FY27-T-020</sub>\n\n## Risks\n- Client spending remains cautious due to ongoing macroeconomic uncertainties, geopolitical tensions, and inflationary pressures, leading to softer discretionary spending in sectors like Retail and Hi-Tech.  \n  <sub>sources: INFY-Q2FY27-T-020, INFY-Q2FY27-T-024, INFY-Q2FY27-T-025, INFY-Q2FY27-T-026</sub>\n- High competitive intensity is creating pricing pressure, particularly around AI-led productivity commitments and commercial models.  \n  <sub>sources: INFY-Q2FY27-T-020, INFY-Q2FY27-T-025, INFY-Q2FY27-T-039, INFY-Q2FY27-T-093</sub>\n\n## Management tone\n**cautiously positive** — Management acknowledges near-term headwinds such as cautious client spending and pricing pressures that led to lower-than-expected revenue growth in the first half, but expresses confidence driven by record large deal wins of $5.2 billion and stellar 29% sequential growth in AI revenues.\n<sub>sources: INFY-Q2FY27-T-017, INFY-Q2FY27-T-020, INFY-Q2FY27-T-027, INFY-Q2FY27-T-124</sub>",
+  "trace": [],
+  "evidence_ids": [
+    "INFY-Q2FY27-T-001",
+    "INFY-Q2FY27-T-002",
+    "INFY-Q2FY27-T-003",
+    "INFY-Q2FY27-T-004",
+    "INFY-Q2FY27-T-005",
+    "INFY-Q2FY27-T-006",
+    "INFY-Q2FY27-T-007",
+    "INFY-Q2FY27-T-008",
+    "INFY-Q2FY27-T-009",
+    "INFY-Q2FY27-T-010",
+    "INFY-Q2FY27-T-011",
+    "INFY-Q2FY27-T-012",
+    "INFY-Q2FY27-T-013",
+    "INFY-Q2FY27-T-014",
+    "INFY-Q2FY27-T-015",
+    "INFY-Q2FY27-T-016",
+    "INFY-Q2FY27-T-017",
+    "INFY-Q2FY27-T-018",
+    "INFY-Q2FY27-T-019",
+    "INFY-Q2FY27-T-020",
+    "INFY-Q2FY27-T-021",
+    "INFY-Q2FY27-T-022",
+    "INFY-Q2FY27-T-023",
+    "INFY-Q2FY27-T-024",
+    "INFY-Q2FY27-T-025",
+    "INFY-Q2FY27-T-026",
+    "INFY-Q2FY27-T-027",
+    "INFY-Q2FY27-T-028",
+    "INFY-Q2FY27-T-029",
+    "INFY-Q2FY27-T-030",
+    "INFY-Q2FY27-T-031",
+    "INFY-Q2FY27-T-032",
+    "INFY-Q2FY27-T-033",
+    "INFY-Q2FY27-T-034",
+    "INFY-Q2FY27-T-035",
+    "INFY-Q2FY27-T-036",
+    "INFY-Q2FY27-T-037",
+    "INFY-Q2FY27-T-038",
+    "INFY-Q2FY27-T-039",
+    "INFY-Q2FY27-T-040",
+    "INFY-Q2FY27-T-041",
+    "INFY-Q2FY27-T-042",
+    "INFY-Q2FY27-T-043",
+    "INFY-Q2FY27-T-044",
+    "INFY-Q2FY27-T-045",
+    "INFY-Q2FY27-T-046",
+    "INFY-Q2FY27-T-047",
+    "INFY-Q2FY27-T-048",
+    "INFY-Q2FY27-T-049",
+    "INFY-Q2FY27-T-050",
+    "INFY-Q2FY27-T-051",
+    "INFY-Q2FY27-T-052",
+    "INFY-Q2FY27-T-053",
+    "INFY-Q2FY27-T-054",
+    "INFY-Q2FY27-T-055",
+    "INFY-Q2FY27-T-056",
+    "INFY-Q2FY27-T-057",
+    "INFY-Q2FY27-T-058",
+    "INFY-Q2FY27-T-059",
+    "INFY-Q2FY27-T-060",
+    "INFY-Q2FY27-T-061",
+    "INFY-Q2FY27-T-062",
+    "INFY-Q2FY27-T-063",
+    "INFY-Q2FY27-T-064",
+    "INFY-Q2FY27-T-065",
+    "INFY-Q2FY27-T-066",
+    "INFY-Q2FY27-T-067",
+    "INFY-Q2FY27-T-068",
+    "INFY-Q2FY27-T-069",
+    "INFY-Q2FY27-T-070",
+    "INFY-Q2FY27-T-071",
+    "INFY-Q2FY27-T-072",
+    "INFY-Q2FY27-T-073",
+    "INFY-Q2FY27-T-074",
+    "INFY-Q2FY27-T-075",
+    "INFY-Q2FY27-T-076",
+    "INFY-Q2FY27-T-077",
+    "INFY-Q2FY27-T-078",
+    "INFY-Q2FY27-T-079",
+    "INFY-Q2FY27-T-080",
+    "INFY-Q2FY27-T-081",
+    "INFY-Q2FY27-T-082",
+    "INFY-Q2FY27-T-083",
+    "INFY-Q2FY27-T-084",
+    "INFY-Q2FY27-T-085",
+    "INFY-Q2FY27-T-086",
+    "INFY-Q2FY27-T-087",
+    "INFY-Q2FY27-T-088",
+    "INFY-Q2FY27-T-089",
+    "INFY-Q2FY27-T-090",
+    "INFY-Q2FY27-T-091",
+    "INFY-Q2FY27-T-092",
+    "INFY-Q2FY27-T-093",
+    "INFY-Q2FY27-T-094",
+    "INFY-Q2FY27-T-095",
+    "INFY-Q2FY27-T-096",
+    "INFY-Q2FY27-T-097",
+    "INFY-Q2FY27-T-098",
+    "INFY-Q2FY27-T-099",
+    "INFY-Q2FY27-T-100",
+    "INFY-Q2FY27-T-101",
+    "INFY-Q2FY27-T-102",
+    "INFY-Q2FY27-T-103",
+    "INFY-Q2FY27-T-104",
+    "INFY-Q2FY27-T-105",
+    "INFY-Q2FY27-T-106",
+    "INFY-Q2FY27-T-107",
+    "INFY-Q2FY27-T-108",
+    "INFY-Q2FY27-T-109",
+    "INFY-Q2FY27-T-110",
+    "INFY-Q2FY27-T-111",
+    "INFY-Q2FY27-T-112",
+    "INFY-Q2FY27-T-113",
+    "INFY-Q2FY27-T-114",
+    "INFY-Q2FY27-T-115",
+    "INFY-Q2FY27-T-116",
+    "INFY-Q2FY27-T-117",
+    "INFY-Q2FY27-T-118",
+    "INFY-Q2FY27-T-119",
+    "INFY-Q2FY27-T-120",
+    "INFY-Q2FY27-T-121",
+    "INFY-Q2FY27-T-122",
+    "INFY-Q2FY27-T-123",
+    "INFY-Q2FY27-T-124",
+    "INFY-Q2FY27-T-125",
+    "INFY-Q2FY27-T-126",
+    "INFY-Q2FY27-R-p01-1",
+    "INFY-Q2FY27-R-p01-2",
+    "INFY-Q2FY27-R-p01-3",
+    "INFY-Q2FY27-R-p02-1",
+    "INFY-Q2FY27-R-p02-2",
+    "INFY-Q2FY27-R-p02-3",
+    "INFY-Q2FY27-R-p03-1",
+    "INFY-Q2FY27-R-p03-2",
+    "INFY-Q2FY27-R-p03-3",
+    "INFY-Q2FY27-R-p04-1",
+    "INFY-Q2FY27-R-p04-2",
+    "INFY-Q2FY27-R-p05-1",
+    "INFY-Q2FY27-R-p06-1",
+    "INFY-Q2FY27-R-p06-2",
+    "INFY-Q2FY27-R-p06-3",
+    "INFY-Q2FY27-R-p07-1",
+    "INFY-Q2FY27-R-p08-1",
+    "INFY-Q2FY27-F-p01-1",
+    "INFY-Q2FY27-F-p01-2",
+    "INFY-Q2FY27-F-p02-1",
+    "INFY-Q2FY27-F-p03-1",
+    "INFY-Q2FY27-F-p03-2",
+    "INFY-Q2FY27-F-p04-1"
+  ],
+  "usage": {
+    "calls": 1,
+    "input_tokens": 24862,
+    "output_tokens": 2055,
+    "llm_seconds": 14.7,
+    "list_price_usd": 0.0126
+  },
+  "wall_seconds": 14.7,
+  "model": "gemini-3.5-flash-lite",
+  "agent_version": "v0"
+}

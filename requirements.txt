@@ -1,0 +1,6 @@
+streamlit
+pandas
+pydantic>=2
+requests
+rank_bm25
+pymupdf

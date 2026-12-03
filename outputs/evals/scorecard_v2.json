@@ -1,0 +1,41 @@
+{
+  "version": "v2",
+  "notes": 12,
+  "claims": 99,
+  "claims_judged": 15,
+  "claims_pending_judge": 84,
+  "judge_labels": {
+    "supported": 14,
+    "partially_supported": 1
+  },
+  "hallucination_rate": 0.0,
+  "strict_error_rate_incl_partial": 0.0667,
+  "attribution_errors": 0,
+  "claims_with_citation_issues": 1,
+  "claims_citing_a_calculator": 0,
+  "error_types": {},
+  "citation_issue_types": {
+    "not_retrieved": 1
+  },
+  "numbers": 209,
+  "number_grounding": {
+    "grounded_in_cited": 209
+  },
+  "number_grounding_rate": 1.0,
+  "gold_numbers_checked": 120,
+  "gold_numeric_accuracy": 0.975,
+  "gold_coverage": 0.8438,
+  "gold_metrics_total": 96,
+  "unlisted_numbers_in_text": 69,
+  "avg_list_price_usd_per_note": 0.02441,
+  "avg_seconds_per_note": 21.8,
+  "median_seconds_per_note": 18.7,
+  "avg_tokens_per_note": 61170,
+  "judge_usage_this_run": {
+    "calls": 1,
+    "input_tokens": 1038,
+    "output_tokens": 95,
+    "llm_seconds": 0.9,
+    "list_price_usd": 0.00021
+  }
+}

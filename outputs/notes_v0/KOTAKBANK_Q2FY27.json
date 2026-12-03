@@ -1,0 +1,362 @@
+{
+  "note": {
+    "company": "Kotak Mahindra Bank",
+    "quarter": "Q2FY27",
+    "headline": {
+      "text": "For the quarter, the bank delivered standalone profit after tax of INR 4,212 crore, up 29% year-on-year, while consolidated profit after tax reached INR 5,645 crore, representing a 26% year-on-year increase.",
+      "numbers": [
+        {
+          "metric": "standalone profit after tax",
+          "value": 4212.0,
+          "unit": "INR crore",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "standalone profit after tax growth",
+          "value": 29.0,
+          "unit": "percentage",
+          "period": "Q2FY27 YoY"
+        },
+        {
+          "metric": "consolidated profit after tax",
+          "value": 5645.0,
+          "unit": "INR crore",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "consolidated profit after tax growth",
+          "value": 26.0,
+          "unit": "percentage",
+          "period": "Q2FY27 YoY"
+        }
+      ],
+      "source_ids": [
+        "KOTAKBANK-Q2FY27-T-002",
+        "KOTAKBANK-Q2FY27-R-p01-1"
+      ]
+    },
+    "guidance": [
+      {
+        "text": "Management maintains its philosophy of growing advances at 1.5x to 2x nominal GDP growth.",
+        "numbers": [
+          {
+            "metric": "advances growth rate multiple",
+            "value": 1.5,
+            "unit": "multiplier",
+            "period": "long-term"
+          },
+          {
+            "metric": "advances growth rate multiple upper bound",
+            "value": 2.0,
+            "unit": "multiplier",
+            "period": "long-term"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q2FY27-T-004",
+          "KOTAKBANK-Q2FY27-T-080"
+        ]
+      },
+      {
+        "text": "The bank expects to deploy the remaining FCNR(B) funds into customer assets over the next few quarters.",
+        "numbers": [],
+        "source_ids": [
+          "KOTAKBANK-Q2FY27-T-003",
+          "KOTAKBANK-Q2FY27-T-008"
+        ]
+      }
+    ],
+    "margins": [
+      {
+        "text": "Net interest margin for the quarter was 4.31%, reflecting a sequential drop of 22 basis points largely driven by FCNR(B) mobilisation.",
+        "numbers": [
+          {
+            "metric": "net interest margin",
+            "value": 4.31,
+            "unit": "percentage",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "net interest margin sequential drop",
+            "value": 22.0,
+            "unit": "basis points",
+            "period": "QoQ"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q2FY27-T-008",
+          "KOTAKBANK-Q2FY27-R-p01-1"
+        ]
+      },
+      {
+        "text": "Cost of funds for Q2FY27 stood at 4.52%, compared to 4.46% in Q1FY27.",
+        "numbers": [
+          {
+            "metric": "cost of funds",
+            "value": 4.52,
+            "unit": "percentage",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "cost of funds",
+            "value": 4.46,
+            "unit": "percentage",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q2FY27-T-009",
+          "KOTAKBANK-Q2FY27-R-p01-1"
+        ]
+      }
+    ],
+    "qoq_changes": [
+      {
+        "text": "Standalone profit after tax grew by 2% sequentially from INR 4,123 crore in Q1FY27 to INR 4,212 crore in Q2FY27.",
+        "numbers": [
+          {
+            "metric": "standalone profit after tax sequential growth",
+            "value": 2.0,
+            "unit": "percentage",
+            "period": "QoQ"
+          },
+          {
+            "metric": "standalone profit after tax",
+            "value": 4123.0,
+            "unit": "INR crore",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "standalone profit after tax",
+            "value": 4212.0,
+            "unit": "INR crore",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q2FY27-T-006",
+          "KOTAKBANK-Q2FY27-R-p01-1"
+        ]
+      },
+      {
+        "text": "Gross NPA improved sequentially to 1.04% from 1.18% in the previous quarter.",
+        "numbers": [
+          {
+            "metric": "gross non-performing assets ratio",
+            "value": 1.04,
+            "unit": "percentage",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "gross non-performing assets ratio",
+            "value": 1.18,
+            "unit": "percentage",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q2FY27-T-010"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "text": "Management remains watchful of potential El Nino-related risks and a monsoon rainfall deficit of about 13% affecting agricultural exposures such as tractor loans.",
+        "numbers": [
+          {
+            "metric": "monsoon rainfall deficit",
+            "value": 13.0,
+            "unit": "percentage",
+            "period": "monsoon season"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q2FY27-T-016"
+        ]
+      },
+      {
+        "text": "Quarter-end volatility in equity and bond markets impacted investment income and MTM performance across subsidiaries.",
+        "numbers": [],
+        "source_ids": [
+          "KOTAKBANK-Q2FY27-T-005",
+          "KOTAKBANK-Q2FY27-T-012"
+        ]
+      }
+    ],
+    "management_tone": {
+      "label": "positive",
+      "rationale": {
+        "text": "Management expresses strong confidence in delivering responsible and profitable growth, highlighting robust traction across core business segments, improving credit costs, and successful execution of strategic deposit mobilization.",
+        "numbers": [
+          {
+            "metric": "standalone profit after tax growth",
+            "value": 29.0,
+            "unit": "percentage",
+            "period": "Q2FY27 YoY"
+          },
+          {
+            "metric": "consolidated profit after tax growth",
+            "value": 26.0,
+            "unit": "percentage",
+            "period": "Q2FY27 YoY"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q2FY27-T-002",
+          "KOTAKBANK-Q2FY27-T-005"
+        ]
+      }
+    }
+  },
+  "markdown": "# Kotak Mahindra Bank — Q2FY27 research note\n\n**Headline.** For the quarter, the bank delivered standalone profit after tax of INR 4,212 crore, up 29% year-on-year, while consolidated profit after tax reached INR 5,645 crore, representing a 26% year-on-year increase.\n<sub>sources: KOTAKBANK-Q2FY27-T-002, KOTAKBANK-Q2FY27-R-p01-1</sub>\n\n## Guidance\n- Management maintains its philosophy of growing advances at 1.5x to 2x nominal GDP growth.  \n  <sub>sources: KOTAKBANK-Q2FY27-T-004, KOTAKBANK-Q2FY27-T-080</sub>\n- The bank expects to deploy the remaining FCNR(B) funds into customer assets over the next few quarters.  \n  <sub>sources: KOTAKBANK-Q2FY27-T-003, KOTAKBANK-Q2FY27-T-008</sub>\n\n## Margins\n- Net interest margin for the quarter was 4.31%, reflecting a sequential drop of 22 basis points largely driven by FCNR(B) mobilisation.  \n  <sub>sources: KOTAKBANK-Q2FY27-T-008, KOTAKBANK-Q2FY27-R-p01-1</sub>\n- Cost of funds for Q2FY27 stood at 4.52%, compared to 4.46% in Q1FY27.  \n  <sub>sources: KOTAKBANK-Q2FY27-T-009, KOTAKBANK-Q2FY27-R-p01-1</sub>\n\n## Quarter-on-quarter changes\n- Standalone profit after tax grew by 2% sequentially from INR 4,123 crore in Q1FY27 to INR 4,212 crore in Q2FY27.  \n  <sub>sources: KOTAKBANK-Q2FY27-T-006, KOTAKBANK-Q2FY27-R-p01-1</sub>\n- Gross NPA improved sequentially to 1.04% from 1.18% in the previous quarter.  \n  <sub>sources: KOTAKBANK-Q2FY27-T-010</sub>\n\n## Risks\n- Management remains watchful of potential El Nino-related risks and a monsoon rainfall deficit of about 13% affecting agricultural exposures such as tractor loans.  \n  <sub>sources: KOTAKBANK-Q2FY27-T-016</sub>\n- Quarter-end volatility in equity and bond markets impacted investment income and MTM performance across subsidiaries.  \n  <sub>sources: KOTAKBANK-Q2FY27-T-005, KOTAKBANK-Q2FY27-T-012</sub>\n\n## Management tone\n**positive** — Management expresses strong confidence in delivering responsible and profitable growth, highlighting robust traction across core business segments, improving credit costs, and successful execution of strategic deposit mobilization.\n<sub>sources: KOTAKBANK-Q2FY27-T-002, KOTAKBANK-Q2FY27-T-005</sub>",
+  "trace": [],
+  "evidence_ids": [
+    "KOTAKBANK-Q2FY27-T-001",
+    "KOTAKBANK-Q2FY27-T-002",
+    "KOTAKBANK-Q2FY27-T-003",
+    "KOTAKBANK-Q2FY27-T-004",
+    "KOTAKBANK-Q2FY27-T-005",
+    "KOTAKBANK-Q2FY27-T-006",
+    "KOTAKBANK-Q2FY27-T-007",
+    "KOTAKBANK-Q2FY27-T-008",
+    "KOTAKBANK-Q2FY27-T-009",
+    "KOTAKBANK-Q2FY27-T-010",
+    "KOTAKBANK-Q2FY27-T-011",
+    "KOTAKBANK-Q2FY27-T-012",
+    "KOTAKBANK-Q2FY27-T-013",
+    "KOTAKBANK-Q2FY27-T-014",
+    "KOTAKBANK-Q2FY27-T-015",
+    "KOTAKBANK-Q2FY27-T-016",
+    "KOTAKBANK-Q2FY27-T-017",
+    "KOTAKBANK-Q2FY27-T-018",
+    "KOTAKBANK-Q2FY27-T-019",
+    "KOTAKBANK-Q2FY27-T-020",
+    "KOTAKBANK-Q2FY27-T-021",
+    "KOTAKBANK-Q2FY27-T-022",
+    "KOTAKBANK-Q2FY27-T-023",
+    "KOTAKBANK-Q2FY27-T-024",
+    "KOTAKBANK-Q2FY27-T-025",
+    "KOTAKBANK-Q2FY27-T-026",
+    "KOTAKBANK-Q2FY27-T-027",
+    "KOTAKBANK-Q2FY27-T-028",
+    "KOTAKBANK-Q2FY27-T-029",
+    "KOTAKBANK-Q2FY27-T-030",
+    "KOTAKBANK-Q2FY27-T-031",
+    "KOTAKBANK-Q2FY27-T-032",
+    "KOTAKBANK-Q2FY27-T-033",
+    "KOTAKBANK-Q2FY27-T-034",
+    "KOTAKBANK-Q2FY27-T-035",
+    "KOTAKBANK-Q2FY27-T-036",
+    "KOTAKBANK-Q2FY27-T-037",
+    "KOTAKBANK-Q2FY27-T-038",
+    "KOTAKBANK-Q2FY27-T-039",
+    "KOTAKBANK-Q2FY27-T-040",
+    "KOTAKBANK-Q2FY27-T-041",
+    "KOTAKBANK-Q2FY27-T-042",
+    "KOTAKBANK-Q2FY27-T-043",
+    "KOTAKBANK-Q2FY27-T-044",
+    "KOTAKBANK-Q2FY27-T-045",
+    "KOTAKBANK-Q2FY27-T-046",
+    "KOTAKBANK-Q2FY27-T-047",
+    "KOTAKBANK-Q2FY27-T-048",
+    "KOTAKBANK-Q2FY27-T-049",
+    "KOTAKBANK-Q2FY27-T-050",
+    "KOTAKBANK-Q2FY27-T-051",
+    "KOTAKBANK-Q2FY27-T-052",
+    "KOTAKBANK-Q2FY27-T-053",
+    "KOTAKBANK-Q2FY27-T-054",
+    "KOTAKBANK-Q2FY27-T-055",
+    "KOTAKBANK-Q2FY27-T-056",
+    "KOTAKBANK-Q2FY27-T-057",
+    "KOTAKBANK-Q2FY27-T-058",
+    "KOTAKBANK-Q2FY27-T-059",
+    "KOTAKBANK-Q2FY27-T-060",
+    "KOTAKBANK-Q2FY27-T-061",
+    "KOTAKBANK-Q2FY27-T-062",
+    "KOTAKBANK-Q2FY27-T-063",
+    "KOTAKBANK-Q2FY27-T-064",
+    "KOTAKBANK-Q2FY27-T-065",
+    "KOTAKBANK-Q2FY27-T-066",
+    "KOTAKBANK-Q2FY27-T-067",
+    "KOTAKBANK-Q2FY27-T-068",
+    "KOTAKBANK-Q2FY27-T-069",
+    "KOTAKBANK-Q2FY27-T-070",
+    "KOTAKBANK-Q2FY27-T-071",
+    "KOTAKBANK-Q2FY27-T-072",
+    "KOTAKBANK-Q2FY27-T-073",
+    "KOTAKBANK-Q2FY27-T-074",
+    "KOTAKBANK-Q2FY27-T-075",
+    "KOTAKBANK-Q2FY27-T-076",
+    "KOTAKBANK-Q2FY27-T-077",
+    "KOTAKBANK-Q2FY27-T-078",
+    "KOTAKBANK-Q2FY27-T-079",
+    "KOTAKBANK-Q2FY27-T-080",
+    "KOTAKBANK-Q2FY27-T-081",
+    "KOTAKBANK-Q2FY27-T-082",
+    "KOTAKBANK-Q2FY27-T-083",
+    "KOTAKBANK-Q2FY27-T-084",
+    "KOTAKBANK-Q2FY27-T-085",
+    "KOTAKBANK-Q2FY27-T-086",
+    "KOTAKBANK-Q2FY27-T-087",
+    "KOTAKBANK-Q2FY27-T-088",
+    "KOTAKBANK-Q2FY27-T-089",
+    "KOTAKBANK-Q2FY27-T-090",
+    "KOTAKBANK-Q2FY27-T-091",
+    "KOTAKBANK-Q2FY27-T-092",
+    "KOTAKBANK-Q2FY27-T-093",
+    "KOTAKBANK-Q2FY27-T-094",
+    "KOTAKBANK-Q2FY27-T-095",
+    "KOTAKBANK-Q2FY27-T-096",
+    "KOTAKBANK-Q2FY27-T-097",
+    "KOTAKBANK-Q2FY27-T-098",
+    "KOTAKBANK-Q2FY27-T-099",
+    "KOTAKBANK-Q2FY27-T-100",
+    "KOTAKBANK-Q2FY27-T-101",
+    "KOTAKBANK-Q2FY27-T-102",
+    "KOTAKBANK-Q2FY27-T-103",
+    "KOTAKBANK-Q2FY27-T-104",
+    "KOTAKBANK-Q2FY27-T-105",
+    "KOTAKBANK-Q2FY27-T-106",
+    "KOTAKBANK-Q2FY27-T-107",
+    "KOTAKBANK-Q2FY27-T-108",
+    "KOTAKBANK-Q2FY27-T-109",
+    "KOTAKBANK-Q2FY27-T-110",
+    "KOTAKBANK-Q2FY27-T-111",
+    "KOTAKBANK-Q2FY27-T-112",
+    "KOTAKBANK-Q2FY27-T-113",
+    "KOTAKBANK-Q2FY27-T-114",
+    "KOTAKBANK-Q2FY27-T-115",
+    "KOTAKBANK-Q2FY27-T-116",
+    "KOTAKBANK-Q2FY27-T-117",
+    "KOTAKBANK-Q2FY27-T-118",
+    "KOTAKBANK-Q2FY27-T-119",
+    "KOTAKBANK-Q2FY27-T-120",
+    "KOTAKBANK-Q2FY27-T-121",
+    "KOTAKBANK-Q2FY27-T-122",
+    "KOTAKBANK-Q2FY27-T-123",
+    "KOTAKBANK-Q2FY27-T-124",
+    "KOTAKBANK-Q2FY27-T-125",
+    "KOTAKBANK-Q2FY27-T-126",
+    "KOTAKBANK-Q2FY27-T-127",
+    "KOTAKBANK-Q2FY27-R-p01-1",
+    "KOTAKBANK-Q2FY27-R-p01-2",
+    "KOTAKBANK-Q2FY27-R-p02-1",
+    "KOTAKBANK-Q2FY27-R-p02-2",
+    "KOTAKBANK-Q2FY27-R-p03-1",
+    "KOTAKBANK-Q2FY27-R-p03-2",
+    "KOTAKBANK-Q2FY27-R-p03-3",
+    "KOTAKBANK-Q2FY27-R-p04-1",
+    "KOTAKBANK-Q2FY27-R-p04-2",
+    "KOTAKBANK-Q2FY27-R-p04-3"
+  ],
+  "usage": {
+    "calls": 1,
+    "input_tokens": 19527,
+    "output_tokens": 1945,
+    "llm_seconds": 7.7,
+    "list_price_usd": 0.01072
+  },
+  "wall_seconds": 7.7,
+  "model": "gemini-3.5-flash-lite",
+  "agent_version": "v0"
+}

@@ -1,0 +1,546 @@
+{
+  "note": {
+    "company": "TCS",
+    "quarter": "Q2FY27",
+    "headline": {
+      "text": "TCS reported Q2 FY27 INR revenue of ₹ 731,880 Mn (up 1.3% QoQ and 11.2% YoY), USD revenue of $ 7,642 Mn (up 0.2% QoQ and 2.4% YoY), net profit of ₹ 13,884 crore, and an order book TCV of $9.6 Bn.",
+      "numbers": [
+        {
+          "metric": "INR Revenue",
+          "value": 731880.0,
+          "unit": "INR Mn",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "INR Revenue QoQ Growth",
+          "value": 1.3,
+          "unit": "%",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "INR Revenue YoY Growth",
+          "value": 11.2,
+          "unit": "%",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "USD Revenue",
+          "value": 7642.0,
+          "unit": "USD Mn",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "USD Revenue QoQ Growth",
+          "value": 0.2,
+          "unit": "%",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "USD Revenue YoY Growth",
+          "value": 2.4,
+          "unit": "%",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "Net Profit",
+          "value": 13884.0,
+          "unit": "INR crore",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "TCV",
+          "value": 9.6,
+          "unit": "USD Bn",
+          "period": "Q2FY27"
+        }
+      ],
+      "source_ids": [
+        "TCS-Q2FY27-F-p04-1",
+        "TCS-Q2FY27-R-p01-1"
+      ]
+    },
+    "guidance": [
+      {
+        "text": "Management stated that the company does not provide any specific revenue or earnings guidance.",
+        "numbers": [],
+        "source_ids": [
+          "TCS-Q2FY27-T-010"
+        ]
+      }
+    ],
+    "margins": [
+      {
+        "text": "Operating margin was stable at 24.0% and net margin was 19.0% for Q2 FY27.",
+        "numbers": [
+          {
+            "metric": "Operating Margin",
+            "value": 24.0,
+            "unit": "%",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "Net Margin",
+            "value": 19.0,
+            "unit": "%",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "TCS-Q2FY27-F-p04-1",
+          "TCS-Q2FY27-R-p01-1"
+        ]
+      }
+    ],
+    "qoq_changes": [
+      {
+        "text": "Constant currency revenue grew by 0.5% QoQ, while annualized AI revenue reached US$ 3.1 billion.",
+        "numbers": [
+          {
+            "metric": "Constant Currency Revenue Growth QoQ",
+            "value": 0.5,
+            "unit": "%",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "Annualized AI Revenue",
+            "value": 3.1,
+            "unit": "USD Bn",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "TCS-Q2FY27-F-p04-1",
+          "TCS-Q2FY27-R-p01-1"
+        ]
+      },
+      {
+        "text": "Voluntary LTM attrition in IT Services stood at 13.3%, and closing headcount increased to 598,056.",
+        "numbers": [
+          {
+            "metric": "Voluntary LTM Attrition",
+            "value": 13.3,
+            "unit": "%",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "Closing Headcount",
+            "value": 598056.0,
+            "unit": "Headcount",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "TCS-Q2FY27-F-p04-1",
+          "TCS-Q2FY27-F-p12-1"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "text": "Management noted that acquisition-related dilution (particularly in MHP), normal furlough seasonality, and continued ecosystem investments would act as headwinds.",
+        "numbers": [
+          {
+            "metric": "Acquisition-related dilution impact",
+            "value": 50.0,
+            "unit": "bps",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "TCS-Q2FY27-T-046"
+        ]
+      },
+      {
+        "text": "Discretionary programs without near-term value remain under scrutiny in the current demand environment.",
+        "numbers": [],
+        "source_ids": [
+          "TCS-Q2FY27-T-012"
+        ]
+      }
+    ],
+    "management_tone": {
+      "label": "positive",
+      "rationale": {
+        "text": "Management expressed a positive tone by highlighting that AI continues to scale as a structural growth opportunity with annualized AI revenue reaching $3.1 billion, operating margins remaining stable at 24%, and continued strength in capabilities, cash conversion, and profitability.",
+        "numbers": [
+          {
+            "metric": "Annualized AI Revenue",
+            "value": 3.1,
+            "unit": "USD Bn",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "Operating Margin",
+            "value": 24.0,
+            "unit": "%",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "TCS-Q2FY27-R-p02-1",
+          "TCS-Q2FY27-T-012",
+          "TCS-Q2FY27-T-014"
+        ]
+      },
+      "evidence_quotes": [
+        {
+          "chunk_id": "TCS-Q2FY27-T-012",
+          "quote": "Fourth, AI continues to scale as a structural growth opportunity. Annualized AI revenue reached $3.1 billion and crossed 10% of our overall revenue."
+        },
+        {
+          "chunk_id": "TCS-Q2FY27-T-014",
+          "quote": "Our operating margins remained stable sequentially at 24%. Consistent with our philosophy to drive long-term profitable growth, we continued to prioritize investments for growth."
+        },
+        {
+          "chunk_id": "TCS-Q2FY27-R-p02-1",
+          "quote": "We continued to strengthen our capabilities through acquisitions, partnerships and investments in niche talent. In addition, we maintained strong cash conversion and industry-leading profitability, along with our focus on creating sustainable long-term value for all stakeholders."
+        }
+      ]
+    }
+  },
+  "markdown": "# TCS — Q2FY27 research note\n\n**Headline.** TCS reported Q2 FY27 INR revenue of ₹ 731,880 Mn (up 1.3% QoQ and 11.2% YoY), USD revenue of $ 7,642 Mn (up 0.2% QoQ and 2.4% YoY), net profit of ₹ 13,884 crore, and an order book TCV of $9.6 Bn.\n<sub>sources: TCS-Q2FY27-F-p04-1, TCS-Q2FY27-R-p01-1</sub>\n\n## Guidance\n- Management stated that the company does not provide any specific revenue or earnings guidance.  \n  <sub>sources: TCS-Q2FY27-T-010</sub>\n\n## Margins\n- Operating margin was stable at 24.0% and net margin was 19.0% for Q2 FY27.  \n  <sub>sources: TCS-Q2FY27-F-p04-1, TCS-Q2FY27-R-p01-1</sub>\n\n## Quarter-on-quarter changes\n- Constant currency revenue grew by 0.5% QoQ, while annualized AI revenue reached US$ 3.1 billion.  \n  <sub>sources: TCS-Q2FY27-F-p04-1, TCS-Q2FY27-R-p01-1</sub>\n- Voluntary LTM attrition in IT Services stood at 13.3%, and closing headcount increased to 598,056.  \n  <sub>sources: TCS-Q2FY27-F-p04-1, TCS-Q2FY27-F-p12-1</sub>\n\n## Risks\n- Management noted that acquisition-related dilution (particularly in MHP), normal furlough seasonality, and continued ecosystem investments would act as headwinds.  \n  <sub>sources: TCS-Q2FY27-T-046</sub>\n- Discretionary programs without near-term value remain under scrutiny in the current demand environment.  \n  <sub>sources: TCS-Q2FY27-T-012</sub>\n\n## Management tone\n**positive** — Management expressed a positive tone by highlighting that AI continues to scale as a structural growth opportunity with annualized AI revenue reaching $3.1 billion, operating margins remaining stable at 24%, and continued strength in capabilities, cash conversion, and profitability.\n<sub>sources: TCS-Q2FY27-R-p02-1, TCS-Q2FY27-T-012, TCS-Q2FY27-T-014</sub>\n> \"Fourth, AI continues to scale as a structural growth opportunity. Annualized AI revenue reached $3.1 billion and crossed 10% of our overall revenue.\" <sub>(TCS-Q2FY27-T-012)</sub>\n> \"Our operating margins remained stable sequentially at 24%. Consistent with our philosophy to drive long-term profitable growth, we continued to prioritize investments for growth.\" <sub>(TCS-Q2FY27-T-014)</sub>\n> \"We continued to strengthen our capabilities through acquisitions, partnerships and investments in niche talent. In addition, we maintained strong cash conversion and industry-leading profitability, along with our focus on creating sustainable long-term value for all stakeholders.\" <sub>(TCS-Q2FY27-R-p02-1)</sub>",
+  "trace": [
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "company": "TCS",
+        "metric_query": "revenue INR USD CC YoY QoQ operating margin TCV net profit attrition headcount",
+        "quarter": "Q2FY27"
+      },
+      "returned": [
+        "TCS-Q2FY27-F-p04-1",
+        "TCS-Q2FY27-R-p01-1",
+        "TCS-Q2FY27-F-p05-1",
+        "TCS-Q2FY27-F-p06-1"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q1FY27",
+        "metric_query": "revenue INR USD CC YoY QoQ operating margin TCV net profit attrition headcount",
+        "company": "TCS"
+      },
+      "returned": [
+        "TCS-Q1FY27-F-p04-1",
+        "TCS-Q1FY27-R-p01-1",
+        "TCS-Q1FY27-F-p05-1",
+        "TCS-Q1FY27-F-p06-1"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "compare_quarters",
+      "args": {
+        "current_value": 731880,
+        "unit": "INR cr",
+        "metric": "INR Revenue",
+        "previous_value": 722750,
+        "previous_source_id": "TCS-Q1FY27-F-p04-1",
+        "current_source_id": "TCS-Q2FY27-F-p04-1"
+      },
+      "returned": {
+        "metric": "INR Revenue",
+        "previous": 722750,
+        "current": 731880,
+        "unit": "INR cr",
+        "absolute_change": 9130,
+        "source_ids": [
+          "TCS-Q1FY27-F-p04-1",
+          "TCS-Q2FY27-F-p04-1"
+        ],
+        "pct_change": 1.26,
+        "direction": "up"
+      }
+    },
+    {
+      "step": 1,
+      "tool": "compare_quarters",
+      "args": {
+        "metric": "USD Revenue",
+        "previous_value": 7624,
+        "unit": "USD Mn",
+        "current_source_id": "TCS-Q2FY27-F-p04-1",
+        "previous_source_id": "TCS-Q1FY27-F-p04-1",
+        "current_value": 7642
+      },
+      "returned": {
+        "metric": "USD Revenue",
+        "previous": 7624,
+        "current": 7642,
+        "unit": "USD Mn",
+        "absolute_change": 18,
+        "source_ids": [
+          "TCS-Q1FY27-F-p04-1",
+          "TCS-Q2FY27-F-p04-1"
+        ],
+        "pct_change": 0.24,
+        "direction": "up"
+      }
+    },
+    {
+      "step": 1,
+      "tool": "compare_quarters",
+      "args": {
+        "current_value": 0.5,
+        "previous_value": 0.4,
+        "previous_source_id": "TCS-Q1FY27-F-p04-1",
+        "metric": "Constant Currency QoQ Growth",
+        "current_source_id": "TCS-Q2FY27-F-p04-1",
+        "unit": "%"
+      },
+      "returned": {
+        "metric": "Constant Currency QoQ Growth",
+        "previous": 0.4,
+        "current": 0.5,
+        "unit": "%",
+        "absolute_change": 0.1,
+        "source_ids": [
+          "TCS-Q1FY27-F-p04-1",
+          "TCS-Q2FY27-F-p04-1"
+        ],
+        "change_bps": 10.0,
+        "note": "For % metrics, change is in percentage points / basis points, not % growth.",
+        "direction": "up"
+      }
+    },
+    {
+      "step": 1,
+      "tool": "compare_quarters",
+      "args": {
+        "previous_source_id": "TCS-Q1FY27-F-p04-1",
+        "current_value": 24,
+        "metric": "Operating Margin",
+        "previous_value": 24,
+        "unit": "%",
+        "current_source_id": "TCS-Q2FY27-F-p04-1"
+      },
+      "returned": {
+        "metric": "Operating Margin",
+        "previous": 24,
+        "current": 24,
+        "unit": "%",
+        "absolute_change": 0,
+        "source_ids": [
+          "TCS-Q1FY27-F-p04-1",
+          "TCS-Q2FY27-F-p04-1"
+        ],
+        "change_bps": 0,
+        "note": "For % metrics, change is in percentage points / basis points, not % growth.",
+        "direction": "flat"
+      }
+    },
+    {
+      "step": 1,
+      "tool": "compare_quarters",
+      "args": {
+        "previous_value": 9.5,
+        "previous_source_id": "TCS-Q1FY27-F-p04-1",
+        "unit": "USD Bn",
+        "metric": "TCV",
+        "current_value": 9.6,
+        "current_source_id": "TCS-Q2FY27-F-p04-1"
+      },
+      "returned": {
+        "metric": "TCV",
+        "previous": 9.5,
+        "current": 9.6,
+        "unit": "USD Bn",
+        "absolute_change": 0.1,
+        "source_ids": [
+          "TCS-Q1FY27-F-p04-1",
+          "TCS-Q2FY27-F-p04-1"
+        ],
+        "pct_change": 1.05,
+        "direction": "up"
+      }
+    },
+    {
+      "step": 1,
+      "tool": "compare_quarters",
+      "args": {
+        "previous_source_id": "TCS-Q1FY27-F-p04-1",
+        "unit": "%",
+        "current_source_id": "TCS-Q2FY27-F-p04-1",
+        "previous_value": 13.6,
+        "current_value": 13.3,
+        "metric": "Attrition"
+      },
+      "returned": {
+        "metric": "Attrition",
+        "previous": 13.6,
+        "current": 13.3,
+        "unit": "%",
+        "absolute_change": -0.3,
+        "source_ids": [
+          "TCS-Q1FY27-F-p04-1",
+          "TCS-Q2FY27-F-p04-1"
+        ],
+        "change_bps": -30.0,
+        "note": "For % metrics, change is in percentage points / basis points, not % growth.",
+        "direction": "down"
+      }
+    },
+    {
+      "step": 1,
+      "tool": "compare_quarters",
+      "args": {
+        "current_value": 598056,
+        "unit": "Headcount",
+        "previous_value": 593798,
+        "previous_source_id": "TCS-Q1FY27-F-p04-1",
+        "metric": "Headcount",
+        "current_source_id": "TCS-Q2FY27-F-p04-1"
+      },
+      "returned": {
+        "metric": "Headcount",
+        "previous": 593798,
+        "current": 598056,
+        "unit": "Headcount",
+        "absolute_change": 4258,
+        "source_ids": [
+          "TCS-Q1FY27-F-p04-1",
+          "TCS-Q2FY27-F-p04-1"
+        ],
+        "pct_change": 0.72,
+        "direction": "up"
+      }
+    },
+    {
+      "step": 1,
+      "tool": "search_transcript",
+      "args": {
+        "quarter": "Q2FY27",
+        "query": "guidance outlook demand environment",
+        "speaker_role": "management",
+        "company": "TCS"
+      },
+      "returned": [
+        "TCS-Q2FY27-T-010",
+        "TCS-Q2FY27-T-095",
+        "TCS-Q2FY27-T-106",
+        "TCS-Q2FY27-T-012",
+        "TCS-Q2FY27-T-013",
+        "TCS-Q2FY27-T-032"
+      ]
+    },
+    {
+      "step": 2,
+      "tool": "search_transcript",
+      "args": {
+        "query": "risks headwinds concerns analysts",
+        "quarter": "Q2FY27",
+        "speaker_role": "any",
+        "company": "TCS"
+      },
+      "returned": [
+        "TCS-Q2FY27-T-046",
+        "TCS-Q2FY27-T-010",
+        "TCS-Q2FY27-T-082",
+        "TCS-Q2FY27-T-021",
+        "TCS-Q2FY27-T-014",
+        "TCS-Q2FY27-T-001"
+      ]
+    },
+    {
+      "step": "checklist",
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "revenue in INR and USD"
+      },
+      "returned": [
+        "TCS-Q2FY27-F-p23-1"
+      ]
+    },
+    {
+      "step": "checklist",
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "total contract value / large deal TCV"
+      },
+      "returned": [
+        "TCS-Q2FY27-R-p10-1"
+      ]
+    },
+    {
+      "step": "checklist",
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "AI revenue"
+      },
+      "returned": [
+        "TCS-Q2FY27-R-p04-1"
+      ]
+    },
+    {
+      "step": "checklist",
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "net profit"
+      },
+      "returned": [
+        "TCS-Q2FY27-F-p21-1"
+      ]
+    },
+    {
+      "step": "checklist",
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "attrition"
+      },
+      "returned": [
+        "TCS-Q2FY27-F-p12-1"
+      ]
+    },
+    {
+      "step": "checklist",
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "headcount / workforce"
+      },
+      "returned": [
+        "TCS-Q2FY27-R-p02-1"
+      ]
+    }
+  ],
+  "evidence_ids": [
+    "TCS-Q2FY27-F-p04-1",
+    "TCS-Q2FY27-R-p01-1",
+    "TCS-Q2FY27-F-p05-1",
+    "TCS-Q2FY27-F-p06-1",
+    "TCS-Q1FY27-F-p04-1",
+    "TCS-Q1FY27-R-p01-1",
+    "TCS-Q1FY27-F-p05-1",
+    "TCS-Q1FY27-F-p06-1",
+    "TCS-Q2FY27-T-010",
+    "TCS-Q2FY27-T-095",
+    "TCS-Q2FY27-T-106",
+    "TCS-Q2FY27-T-012",
+    "TCS-Q2FY27-T-013",
+    "TCS-Q2FY27-T-032",
+    "TCS-Q2FY27-T-046",
+    "TCS-Q2FY27-T-082",
+    "TCS-Q2FY27-T-021",
+    "TCS-Q2FY27-T-014",
+    "TCS-Q2FY27-T-001",
+    "TCS-Q2FY27-F-p23-1",
+    "TCS-Q2FY27-R-p10-1",
+    "TCS-Q2FY27-R-p04-1",
+    "TCS-Q2FY27-F-p21-1",
+    "TCS-Q2FY27-F-p12-1",
+    "TCS-Q2FY27-R-p02-1"
+  ],
+  "repair_log": [],
+  "usage": {
+    "calls": 5,
+    "input_tokens": 28246,
+    "output_tokens": 2763,
+    "llm_seconds": 8.9,
+    "list_price_usd": 0.01538
+  },
+  "wall_seconds": 8.9,
+  "model": "gemini-3.5-flash-lite",
+  "agent_version": "v2"
+}

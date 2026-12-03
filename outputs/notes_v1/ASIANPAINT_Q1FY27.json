@@ -1,0 +1,411 @@
+{
+  "note": {
+    "company": "Asian Paints",
+    "quarter": "Q1FY27",
+    "headline": {
+      "text": "Consolidated Net Sales increased by 17.9% to ₹ 10,521.4 crore from ₹ 8,924.5 crore, and Standalone Net Sales increased by 16.7% to ₹ 9,156.5 crore from ₹ 7,848.8 crore in Q1 FY27.",
+      "numbers": [
+        {
+          "metric": "Consolidated Net Sales Growth",
+          "value": 17.9,
+          "unit": "%",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "Consolidated Net Sales",
+          "value": 10521.4,
+          "unit": "crore INR",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "Consolidated Net Sales",
+          "value": 8924.5,
+          "unit": "crore INR",
+          "period": "Q1FY26"
+        },
+        {
+          "metric": "Standalone Net Sales Growth",
+          "value": 16.7,
+          "unit": "%",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "Standalone Net Sales",
+          "value": 9156.5,
+          "unit": "crore INR",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "Standalone Net Sales",
+          "value": 7848.8,
+          "unit": "crore INR",
+          "period": "Q1FY26"
+        }
+      ],
+      "source_ids": [
+        "ASIANPAINT-Q1FY27-R-p12-1",
+        "ASIANPAINT-Q1FY27-R-p12-2",
+        "ASIANPAINT-Q1FY27-R-p13-1"
+      ]
+    },
+    "guidance": [
+      {
+        "text": "Management expects full-year FY27 volume growth to be in the band of 8% to 10%.",
+        "numbers": [
+          {
+            "metric": "Full-Year Volume Growth Guidance",
+            "value": 8.0,
+            "unit": "%",
+            "period": "FY27"
+          },
+          {
+            "metric": "Full-Year Volume Growth Guidance",
+            "value": 10.0,
+            "unit": "%",
+            "period": "FY27"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q1FY27-T-035"
+        ]
+      },
+      {
+        "text": "Management guides that PBDIT margins should hold around 18% to 20%.",
+        "numbers": [
+          {
+            "metric": "PBDIT Margin Guidance",
+            "value": 18.0,
+            "unit": "%",
+            "period": "FY27"
+          },
+          {
+            "metric": "PBDIT Margin Guidance",
+            "value": 20.0,
+            "unit": "%",
+            "period": "FY27"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q1FY27-T-037",
+          "ASIANPAINT-Q1FY27-T-060"
+        ]
+      }
+    ],
+    "margins": [
+      {
+        "text": "Consolidated PBDIT Margin as a percentage of Net Sales increased to 20.6%, up from 18.2% in the same quarter last year.",
+        "numbers": [
+          {
+            "metric": "Consolidated PBDIT Margin",
+            "value": 20.6,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Consolidated PBDIT Margin",
+            "value": 18.2,
+            "unit": "%",
+            "period": "Q1FY26"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q1FY27-R-p13-1",
+          "calc:Consolidated PBDIT Margin"
+        ]
+      },
+      {
+        "text": "Standalone PBDIT Margin increased to 22.0% from 19.4% in the corresponding period of the previous year.",
+        "numbers": [
+          {
+            "metric": "Standalone PBDIT Margin",
+            "value": 22.0,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Standalone PBDIT Margin",
+            "value": 19.4,
+            "unit": "%",
+            "period": "Q1FY26"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q1FY27-R-p13-1",
+          "calc:Standalone PBDIT Margin"
+        ]
+      }
+    ],
+    "qoq_changes": [
+      {
+        "text": "Consolidated PBDIT grew by 33.5% to ₹ 2,168.8 crore from ₹ 1,625.0 crore year-on-year.",
+        "numbers": [
+          {
+            "metric": "Consolidated PBDIT Growth",
+            "value": 33.5,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Consolidated PBDIT",
+            "value": 2168.8,
+            "unit": "crore INR",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Consolidated PBDIT",
+            "value": 1625.0,
+            "unit": "crore INR",
+            "period": "Q1FY26"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q1FY27-R-p12-2"
+        ]
+      },
+      {
+        "text": "Net Profit after minority interest increased by 40.0% to ₹ 1,539.3 crore from ₹ 1,099.8 crore year-on-year.",
+        "numbers": [
+          {
+            "metric": "Consolidated Net Profit Growth",
+            "value": 40.0,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Consolidated Net Profit",
+            "value": 1539.3,
+            "unit": "crore INR",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Consolidated Net Profit",
+            "value": 1099.8,
+            "unit": "crore INR",
+            "period": "Q1FY26"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q1FY27-R-p13-1"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "text": "Management noted top worries regarding renewed conflict and volatility in raw material prices placing pressure on supply chain logistics.",
+        "numbers": [],
+        "source_ids": [
+          "ASIANPAINT-Q1FY27-T-023"
+        ]
+      },
+      {
+        "text": "Competitive intensity is reported to be at an all-time high across markets.",
+        "numbers": [],
+        "source_ids": [
+          "ASIANPAINT-Q1FY27-T-023"
+        ]
+      }
+    ],
+    "management_tone": {
+      "label": "cautiously positive",
+      "rationale": {
+        "text": "Management highlights strong business momentum, robust volume and value growth in the decorative business, and healthy profitability, while remaining mindful of raw material volatility and geopolitical conflicts.",
+        "numbers": [
+          {
+            "metric": "Decorative Volume Growth",
+            "value": 9.0,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Decorative Value Growth",
+            "value": 16.6,
+            "unit": "%",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q1FY27-R-p12-1",
+          "ASIANPAINT-Q1FY27-T-023"
+        ]
+      }
+    }
+  },
+  "markdown": "# Asian Paints — Q1FY27 research note\n\n**Headline.** Consolidated Net Sales increased by 17.9% to ₹ 10,521.4 crore from ₹ 8,924.5 crore, and Standalone Net Sales increased by 16.7% to ₹ 9,156.5 crore from ₹ 7,848.8 crore in Q1 FY27.\n<sub>sources: ASIANPAINT-Q1FY27-R-p12-1, ASIANPAINT-Q1FY27-R-p12-2, ASIANPAINT-Q1FY27-R-p13-1</sub>\n\n## Guidance\n- Management expects full-year FY27 volume growth to be in the band of 8% to 10%.  \n  <sub>sources: ASIANPAINT-Q1FY27-T-035</sub>\n- Management guides that PBDIT margins should hold around 18% to 20%.  \n  <sub>sources: ASIANPAINT-Q1FY27-T-037, ASIANPAINT-Q1FY27-T-060</sub>\n\n## Margins\n- Consolidated PBDIT Margin as a percentage of Net Sales increased to 20.6%, up from 18.2% in the same quarter last year.  \n  <sub>sources: ASIANPAINT-Q1FY27-R-p13-1, calc:Consolidated PBDIT Margin</sub>\n- Standalone PBDIT Margin increased to 22.0% from 19.4% in the corresponding period of the previous year.  \n  <sub>sources: ASIANPAINT-Q1FY27-R-p13-1, calc:Standalone PBDIT Margin</sub>\n\n## Quarter-on-quarter changes\n- Consolidated PBDIT grew by 33.5% to ₹ 2,168.8 crore from ₹ 1,625.0 crore year-on-year.  \n  <sub>sources: ASIANPAINT-Q1FY27-R-p12-2</sub>\n- Net Profit after minority interest increased by 40.0% to ₹ 1,539.3 crore from ₹ 1,099.8 crore year-on-year.  \n  <sub>sources: ASIANPAINT-Q1FY27-R-p13-1</sub>\n\n## Risks\n- Management noted top worries regarding renewed conflict and volatility in raw material prices placing pressure on supply chain logistics.  \n  <sub>sources: ASIANPAINT-Q1FY27-T-023</sub>\n- Competitive intensity is reported to be at an all-time high across markets.  \n  <sub>sources: ASIANPAINT-Q1FY27-T-023</sub>\n\n## Management tone\n**cautiously positive** — Management highlights strong business momentum, robust volume and value growth in the decorative business, and healthy profitability, while remaining mindful of raw material volatility and geopolitical conflicts.\n<sub>sources: ASIANPAINT-Q1FY27-R-p12-1, ASIANPAINT-Q1FY27-T-023</sub>",
+  "trace": [
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "revenue profit net profit EBITDA margin",
+        "company": "ASIANPAINT",
+        "quarter": "Q1FY27"
+      },
+      "returned": [
+        "ASIANPAINT-Q1FY27-R-p13-1",
+        "ASIANPAINT-Q1FY27-R-p10-1",
+        "ASIANPAINT-Q1FY27-R-p05-1",
+        "ASIANPAINT-Q1FY27-R-p12-1"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_management_remarks",
+      "args": {
+        "quarter": "Q1FY27",
+        "company": "ASIANPAINT"
+      },
+      "returned": [
+        "ASIANPAINT-Q1FY27-T-001",
+        "ASIANPAINT-Q1FY27-T-002",
+        "ASIANPAINT-Q1FY27-T-003",
+        "ASIANPAINT-Q1FY27-T-004",
+        "ASIANPAINT-Q1FY27-T-005",
+        "ASIANPAINT-Q1FY27-T-006",
+        "ASIANPAINT-Q1FY27-T-007",
+        "ASIANPAINT-Q1FY27-T-008",
+        "ASIANPAINT-Q1FY27-T-009",
+        "ASIANPAINT-Q1FY27-T-010",
+        "ASIANPAINT-Q1FY27-T-011",
+        "ASIANPAINT-Q1FY27-T-012",
+        "ASIANPAINT-Q1FY27-T-013",
+        "ASIANPAINT-Q1FY27-T-014"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "search_transcript",
+      "args": {
+        "speaker_role": "management",
+        "quarter": "Q1FY27",
+        "query": "guidance outlook demand growth",
+        "company": "ASIANPAINT"
+      },
+      "returned": [
+        "ASIANPAINT-Q1FY27-T-060",
+        "ASIANPAINT-Q1FY27-T-037",
+        "ASIANPAINT-Q1FY27-T-029",
+        "ASIANPAINT-Q1FY27-T-019",
+        "ASIANPAINT-Q1FY27-T-035",
+        "ASIANPAINT-Q1FY27-T-011"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "search_transcript",
+      "args": {
+        "speaker_role": "any",
+        "query": "risk headwind challenge margin raw material",
+        "quarter": "Q1FY27",
+        "company": "ASIANPAINT"
+      },
+      "returned": [
+        "ASIANPAINT-Q1FY27-T-039",
+        "ASIANPAINT-Q1FY27-T-046",
+        "ASIANPAINT-Q1FY27-T-062",
+        "ASIANPAINT-Q1FY27-T-059",
+        "ASIANPAINT-Q1FY27-T-023",
+        "ASIANPAINT-Q1FY27-T-022"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "company": "ASIANPAINT",
+        "quarter": "Q1FY27",
+        "metric_query": "Net Sales EBITDA PBDIT PBT PAT margin quarter"
+      },
+      "returned": [
+        "ASIANPAINT-Q1FY27-R-p12-1",
+        "ASIANPAINT-Q1FY27-R-p13-1",
+        "ASIANPAINT-Q1FY27-R-p12-2",
+        "ASIANPAINT-Q1FY27-R-p13-2"
+      ]
+    },
+    {
+      "step": 2,
+      "tool": "compare_quarters",
+      "args": {
+        "metric": "Consolidated PBDIT Margin",
+        "unit": "%",
+        "current_value": 20.6,
+        "previous_value": 18.2
+      },
+      "returned": {
+        "metric": "Consolidated PBDIT Margin",
+        "previous": 18.2,
+        "current": 20.6,
+        "unit": "%",
+        "absolute_change": 2.4,
+        "change_bps": 240.0,
+        "note": "For % metrics, change is in percentage points / basis points, not % growth.",
+        "direction": "up"
+      }
+    },
+    {
+      "step": 2,
+      "tool": "compare_quarters",
+      "args": {
+        "unit": "%",
+        "metric": "Standalone PBDIT Margin",
+        "previous_value": 19.4,
+        "current_value": 22
+      },
+      "returned": {
+        "metric": "Standalone PBDIT Margin",
+        "previous": 19.4,
+        "current": 22,
+        "unit": "%",
+        "absolute_change": 2.6,
+        "change_bps": 260.0,
+        "note": "For % metrics, change is in percentage points / basis points, not % growth.",
+        "direction": "up"
+      }
+    }
+  ],
+  "evidence_ids": [
+    "ASIANPAINT-Q1FY27-R-p13-1",
+    "ASIANPAINT-Q1FY27-R-p10-1",
+    "ASIANPAINT-Q1FY27-R-p05-1",
+    "ASIANPAINT-Q1FY27-R-p12-1",
+    "ASIANPAINT-Q1FY27-T-001",
+    "ASIANPAINT-Q1FY27-T-002",
+    "ASIANPAINT-Q1FY27-T-003",
+    "ASIANPAINT-Q1FY27-T-004",
+    "ASIANPAINT-Q1FY27-T-005",
+    "ASIANPAINT-Q1FY27-T-006",
+    "ASIANPAINT-Q1FY27-T-007",
+    "ASIANPAINT-Q1FY27-T-008",
+    "ASIANPAINT-Q1FY27-T-009",
+    "ASIANPAINT-Q1FY27-T-010",
+    "ASIANPAINT-Q1FY27-T-011",
+    "ASIANPAINT-Q1FY27-T-012",
+    "ASIANPAINT-Q1FY27-T-013",
+    "ASIANPAINT-Q1FY27-T-014",
+    "ASIANPAINT-Q1FY27-T-060",
+    "ASIANPAINT-Q1FY27-T-037",
+    "ASIANPAINT-Q1FY27-T-029",
+    "ASIANPAINT-Q1FY27-T-019",
+    "ASIANPAINT-Q1FY27-T-035",
+    "ASIANPAINT-Q1FY27-T-039",
+    "ASIANPAINT-Q1FY27-T-046",
+    "ASIANPAINT-Q1FY27-T-062",
+    "ASIANPAINT-Q1FY27-T-059",
+    "ASIANPAINT-Q1FY27-T-023",
+    "ASIANPAINT-Q1FY27-T-022",
+    "ASIANPAINT-Q1FY27-R-p12-2",
+    "ASIANPAINT-Q1FY27-R-p13-2",
+    "calc:Consolidated PBDIT Margin",
+    "calc:Standalone PBDIT Margin"
+  ],
+  "usage": {
+    "calls": 5,
+    "input_tokens": 37452,
+    "output_tokens": 2418,
+    "llm_seconds": 15.6,
+    "list_price_usd": 0.01728
+  },
+  "wall_seconds": 15.7,
+  "model": "gemini-3.5-flash-lite",
+  "agent_version": "v1"
+}

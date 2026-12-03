@@ -1,0 +1,327 @@
+{
+  "note": {
+    "company": "HDFC Bank",
+    "quarter": "Q1FY27",
+    "headline": {
+      "text": "For the quarter ended June 30, 2026, HDFC Bank reported a profit after tax of ₹ 190.6 billion, representing a growth of 5.0% over the quarter ended June 30, 2025.",
+      "numbers": [
+        {
+          "metric": "Profit after tax",
+          "value": 190.6,
+          "unit": "billion INR",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "Profit after tax growth",
+          "value": 5.0,
+          "unit": "%",
+          "period": "Q1FY27"
+        }
+      ],
+      "source_ids": [
+        "HDFCBANK-Q1FY27-R-p02-1"
+      ]
+    },
+    "guidance": [],
+    "margins": [
+      {
+        "text": "The cost-to-income ratio for the quarter ended June 30, 2026 was at 39.2%.",
+        "numbers": [
+          {
+            "metric": "Cost-to-income ratio",
+            "value": 39.2,
+            "unit": "%",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q1FY27-R-p01-2"
+        ]
+      },
+      {
+        "text": "Total Capital Adequacy Ratio as per Basel III guidelines was at 19.6% as on June 30, 2026.",
+        "numbers": [
+          {
+            "metric": "Capital Adequacy Ratio",
+            "value": 19.6,
+            "unit": "%",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q1FY27-R-p03-1"
+        ]
+      }
+    ],
+    "qoq_changes": [
+      {
+        "text": "The Bank's average deposits grew by 5.6% for the June 2026 quarter over ₹ 28,511 billion for the March 2026 quarter.",
+        "numbers": [
+          {
+            "metric": "Average deposits QoQ growth",
+            "value": 5.6,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Average deposits",
+            "value": 28511.0,
+            "unit": "billion INR",
+            "period": "Q4FY26"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q1FY27-R-p02-1"
+        ]
+      },
+      {
+        "text": "Gross non-performing assets were at 1.17% of gross advances as on June 30, 2026, compared to 1.15% as on March 31, 2026.",
+        "numbers": [
+          {
+            "metric": "Gross NPA ratio",
+            "value": 1.17,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Gross NPA ratio",
+            "value": 1.15,
+            "unit": "%",
+            "period": "Q4FY26"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q1FY27-R-p03-2"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "text": "Management noted potential risks on the horizon including weather-related disruptions like El Nino and the geopolitical situation in West Asia.",
+        "numbers": [],
+        "source_ids": [
+          "HDFCBANK-Q1FY27-T-007"
+        ]
+      }
+    ],
+    "management_tone": {
+      "label": "cautiously positive",
+      "rationale": {
+        "text": "Management expressed confidence in franchise strength, steady granular deposit rates, and credit demand, while acknowledging ongoing challenges and external risks.",
+        "numbers": [],
+        "source_ids": [
+          "HDFCBANK-Q1FY27-T-003",
+          "HDFCBANK-Q1FY27-T-006",
+          "HDFCBANK-Q1FY27-T-007"
+        ]
+      }
+    }
+  },
+  "markdown": "# HDFC Bank — Q1FY27 research note\n\n**Headline.** For the quarter ended June 30, 2026, HDFC Bank reported a profit after tax of ₹ 190.6 billion, representing a growth of 5.0% over the quarter ended June 30, 2025.\n<sub>sources: HDFCBANK-Q1FY27-R-p02-1</sub>\n\n## Guidance\n\n## Margins\n- The cost-to-income ratio for the quarter ended June 30, 2026 was at 39.2%.  \n  <sub>sources: HDFCBANK-Q1FY27-R-p01-2</sub>\n- Total Capital Adequacy Ratio as per Basel III guidelines was at 19.6% as on June 30, 2026.  \n  <sub>sources: HDFCBANK-Q1FY27-R-p03-1</sub>\n\n## Quarter-on-quarter changes\n- The Bank's average deposits grew by 5.6% for the June 2026 quarter over ₹ 28,511 billion for the March 2026 quarter.  \n  <sub>sources: HDFCBANK-Q1FY27-R-p02-1</sub>\n- Gross non-performing assets were at 1.17% of gross advances as on June 30, 2026, compared to 1.15% as on March 31, 2026.  \n  <sub>sources: HDFCBANK-Q1FY27-R-p03-2</sub>\n\n## Risks\n- Management noted potential risks on the horizon including weather-related disruptions like El Nino and the geopolitical situation in West Asia.  \n  <sub>sources: HDFCBANK-Q1FY27-T-007</sub>\n\n## Management tone\n**cautiously positive** — Management expressed confidence in franchise strength, steady granular deposit rates, and credit demand, while acknowledging ongoing challenges and external risks.\n<sub>sources: HDFCBANK-Q1FY27-T-003, HDFCBANK-Q1FY27-T-006, HDFCBANK-Q1FY27-T-007</sub>",
+  "trace": [
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "net profit revenue PAT NIM GNPA credit cost",
+        "company": "HDFCBANK",
+        "quarter": "Q1FY27"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-R-p02-1",
+        "HDFCBANK-Q1FY27-R-p01-2",
+        "HDFCBANK-Q1FY27-R-p04-2",
+        "HDFCBANK-Q1FY27-R-p05-2"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "search_transcript",
+      "args": {
+        "speaker_role": "management",
+        "query": "guidance outlook margin NIM credit cost",
+        "quarter": "Q1FY27",
+        "company": "HDFCBANK"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-T-012",
+        "HDFCBANK-Q1FY27-T-032",
+        "HDFCBANK-Q1FY27-T-049",
+        "HDFCBANK-Q1FY27-T-036",
+        "HDFCBANK-Q1FY27-T-003",
+        "HDFCBANK-Q1FY27-T-046"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "search_transcript",
+      "args": {
+        "company": "HDFCBANK",
+        "query": "risk challenge concern",
+        "speaker_role": "any",
+        "quarter": "Q1FY27"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-T-095",
+        "HDFCBANK-Q1FY27-T-001",
+        "HDFCBANK-Q1FY27-T-002",
+        "HDFCBANK-Q1FY27-T-003",
+        "HDFCBANK-Q1FY27-T-004",
+        "HDFCBANK-Q1FY27-T-005"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_management_remarks",
+      "args": {
+        "company": "HDFCBANK",
+        "quarter": "Q1FY27"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-T-002",
+        "HDFCBANK-Q1FY27-T-003",
+        "HDFCBANK-Q1FY27-T-004",
+        "HDFCBANK-Q1FY27-T-005",
+        "HDFCBANK-Q1FY27-T-006",
+        "HDFCBANK-Q1FY27-T-007",
+        "HDFCBANK-Q1FY27-T-008",
+        "HDFCBANK-Q1FY27-T-009"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "GNPA Gross NPA net NPA advances deposits Q1FY27",
+        "quarter": "Q1FY27",
+        "company": "HDFCBANK"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-R-p02-2",
+        "HDFCBANK-Q1FY27-R-p03-2",
+        "HDFCBANK-Q1FY27-R-p03-1",
+        "HDFCBANK-Q1FY27-R-p04-1"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "search_transcript",
+      "args": {
+        "company": "HDFCBANK",
+        "speaker_role": "management",
+        "query": "GNPA gross non-performing asset asset quality credit cost QoQ",
+        "quarter": "Q1FY27"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-T-006",
+        "HDFCBANK-Q1FY27-T-036",
+        "HDFCBANK-Q1FY27-T-014",
+        "HDFCBANK-Q1FY27-T-013",
+        "HDFCBANK-Q1FY27-T-068",
+        "HDFCBANK-Q1FY27-T-026"
+      ]
+    },
+    {
+      "step": 2,
+      "tool": "compare_quarters",
+      "args": {
+        "previous_value": 1.15,
+        "unit": "%",
+        "metric": "Gross NPA ratio",
+        "current_value": 1.17
+      },
+      "returned": {
+        "metric": "Gross NPA ratio",
+        "previous": 1.15,
+        "current": 1.17,
+        "unit": "%",
+        "absolute_change": 0.02,
+        "change_bps": 2.0,
+        "note": "For % metrics, change is in percentage points / basis points, not % growth.",
+        "direction": "up"
+      }
+    },
+    {
+      "step": 2,
+      "tool": "compare_quarters",
+      "args": {
+        "previous_value": 32.4,
+        "unit": "%",
+        "metric": "CASA ratio",
+        "current_value": 32.3
+      },
+      "returned": {
+        "metric": "CASA ratio",
+        "previous": 32.4,
+        "current": 32.3,
+        "unit": "%",
+        "absolute_change": -0.1,
+        "change_bps": -10.0,
+        "note": "For % metrics, change is in percentage points / basis points, not % growth.",
+        "direction": "down"
+      }
+    },
+    {
+      "step": 2,
+      "tool": "compare_quarters",
+      "args": {
+        "current_value": 5.6,
+        "unit": "%",
+        "previous_value": 2.5,
+        "metric": "Average deposits QoQ growth"
+      },
+      "returned": {
+        "metric": "Average deposits QoQ growth",
+        "previous": 2.5,
+        "current": 5.6,
+        "unit": "%",
+        "absolute_change": 3.1,
+        "change_bps": 310.0,
+        "note": "For % metrics, change is in percentage points / basis points, not % growth.",
+        "direction": "up"
+      }
+    }
+  ],
+  "evidence_ids": [
+    "HDFCBANK-Q1FY27-R-p02-1",
+    "HDFCBANK-Q1FY27-R-p01-2",
+    "HDFCBANK-Q1FY27-R-p04-2",
+    "HDFCBANK-Q1FY27-R-p05-2",
+    "HDFCBANK-Q1FY27-T-012",
+    "HDFCBANK-Q1FY27-T-032",
+    "HDFCBANK-Q1FY27-T-049",
+    "HDFCBANK-Q1FY27-T-036",
+    "HDFCBANK-Q1FY27-T-003",
+    "HDFCBANK-Q1FY27-T-046",
+    "HDFCBANK-Q1FY27-T-095",
+    "HDFCBANK-Q1FY27-T-001",
+    "HDFCBANK-Q1FY27-T-002",
+    "HDFCBANK-Q1FY27-T-004",
+    "HDFCBANK-Q1FY27-T-005",
+    "HDFCBANK-Q1FY27-T-006",
+    "HDFCBANK-Q1FY27-T-007",
+    "HDFCBANK-Q1FY27-T-008",
+    "HDFCBANK-Q1FY27-T-009",
+    "HDFCBANK-Q1FY27-R-p02-2",
+    "HDFCBANK-Q1FY27-R-p03-2",
+    "HDFCBANK-Q1FY27-R-p03-1",
+    "HDFCBANK-Q1FY27-R-p04-1",
+    "HDFCBANK-Q1FY27-T-014",
+    "HDFCBANK-Q1FY27-T-013",
+    "HDFCBANK-Q1FY27-T-068",
+    "HDFCBANK-Q1FY27-T-026",
+    "calc:Gross NPA ratio",
+    "calc:CASA ratio",
+    "calc:Average deposits QoQ growth"
+  ],
+  "usage": {
+    "calls": 5,
+    "input_tokens": 35188,
+    "output_tokens": 1538,
+    "llm_seconds": 12.0,
+    "list_price_usd": 0.0144
+  },
+  "wall_seconds": 12.0,
+  "model": "gemini-3.5-flash-lite",
+  "agent_version": "v1"
+}

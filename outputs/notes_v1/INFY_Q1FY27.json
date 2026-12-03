@@ -1,0 +1,345 @@
+{
+  "note": {
+    "company": "Infosys",
+    "quarter": "Q1FY27",
+    "headline": {
+      "text": "Infosys delivered Q1 FY27 revenues of $5,082 million, representing a constant currency growth of 2.4% year-on-year and 1.0% sequentially. Operating margin stood resilient at 21.1%, while large deal TCV reached $3.6 billion with 61% net new.",
+      "numbers": [
+        {
+          "metric": "Revenues",
+          "value": 5082.0,
+          "unit": "million USD",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "Constant currency revenue growth YoY",
+          "value": 2.4,
+          "unit": "%",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "Constant currency revenue growth QoQ",
+          "value": 1.0,
+          "unit": "%",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "Operating margin",
+          "value": 21.1,
+          "unit": "%",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "Large deal TCV",
+          "value": 3.6,
+          "unit": "billion USD",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "Large deal TCV net new percentage",
+          "value": 61.0,
+          "unit": "%",
+          "period": "Q1FY27"
+        }
+      ],
+      "source_ids": [
+        "INFY-Q1FY27-R-p01-3",
+        "INFY-Q1FY27-R-p01-1"
+      ]
+    },
+    "guidance": [
+      {
+        "text": "For FY27, Infosys revised its constant currency revenue growth guidance to 1.5%-3.0% while retaining its operating margin guidance at 20%-22%.",
+        "numbers": [
+          {
+            "metric": "FY27 revenue growth guidance",
+            "value": 1.5,
+            "unit": "%",
+            "period": "FY27"
+          },
+          {
+            "metric": "FY27 revenue growth guidance",
+            "value": 3.0,
+            "unit": "%",
+            "period": "FY27"
+          },
+          {
+            "metric": "FY27 operating margin guidance",
+            "value": 20.0,
+            "unit": "%",
+            "period": "FY27"
+          },
+          {
+            "metric": "FY27 operating margin guidance",
+            "value": 22.0,
+            "unit": "%",
+            "period": "FY27"
+          }
+        ],
+        "source_ids": [
+          "INFY-Q1FY27-R-p01-3",
+          "INFY-Q1FY27-R-p01-2",
+          "INFY-Q1FY27-T-022"
+        ]
+      }
+    ],
+    "margins": [
+      {
+        "text": "Operating margin was reported at 21.1%, reflecting a sequential increase of 0.2% and a YoY increase of 0.3%. Gross margins improved by 60 bps sequentially despite lower-than-expected growth.",
+        "numbers": [
+          {
+            "metric": "Operating margin",
+            "value": 21.1,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Operating margin sequential increase",
+            "value": 0.2,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Operating margin YoY increase",
+            "value": 0.3,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Gross margin sequential improvement",
+            "value": 60.0,
+            "unit": "bps",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "INFY-Q1FY27-R-p01-3",
+          "INFY-Q1FY27-R-p01-1",
+          "INFY-Q1FY27-T-024"
+        ]
+      }
+    ],
+    "qoq_changes": [
+      {
+        "text": "Reported revenues reached ₹48,211 crore, marking a growth of 3.9% QoQ and 14.0% YoY. Constant currency revenues grew by 1.0% QoQ.",
+        "numbers": [
+          {
+            "metric": "Reported revenues",
+            "value": 48211.0,
+            "unit": "crore INR",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Reported revenue growth QoQ",
+            "value": 3.9,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Reported revenue growth YoY",
+            "value": 14.0,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Constant currency revenue growth QoQ",
+            "value": 1.0,
+            "unit": "%",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "INFY-Q1FY27-R-p01-3"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "text": "Management noted that macroeconomic conditions remain uncertain, with softer-than-expected volumes and increased competitive pricing intensity affecting growth.",
+        "numbers": [],
+        "source_ids": [
+          "INFY-Q1FY27-T-022",
+          "INFY-Q1FY27-T-024"
+        ]
+      }
+    ],
+    "management_tone": {
+      "label": "cautiously positive",
+      "rationale": {
+        "text": "Management expressed confidence in their strategy, robust deal wins, and strong AI momentum (with AI revenue at 8.2%), while acknowledging macro uncertainties, softer volumes, and lowered full-year revenue growth guidance.",
+        "numbers": [
+          {
+            "metric": "AI revenue percentage",
+            "value": 8.2,
+            "unit": "%",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "INFY-Q1FY27-R-p01-3",
+          "INFY-Q1FY27-T-022",
+          "INFY-Q1FY27-T-030"
+        ]
+      }
+    }
+  },
+  "markdown": "# Infosys — Q1FY27 research note\n\n**Headline.** Infosys delivered Q1 FY27 revenues of $5,082 million, representing a constant currency growth of 2.4% year-on-year and 1.0% sequentially. Operating margin stood resilient at 21.1%, while large deal TCV reached $3.6 billion with 61% net new.\n<sub>sources: INFY-Q1FY27-R-p01-3, INFY-Q1FY27-R-p01-1</sub>\n\n## Guidance\n- For FY27, Infosys revised its constant currency revenue growth guidance to 1.5%-3.0% while retaining its operating margin guidance at 20%-22%.  \n  <sub>sources: INFY-Q1FY27-R-p01-3, INFY-Q1FY27-R-p01-2, INFY-Q1FY27-T-022</sub>\n\n## Margins\n- Operating margin was reported at 21.1%, reflecting a sequential increase of 0.2% and a YoY increase of 0.3%. Gross margins improved by 60 bps sequentially despite lower-than-expected growth.  \n  <sub>sources: INFY-Q1FY27-R-p01-3, INFY-Q1FY27-R-p01-1, INFY-Q1FY27-T-024</sub>\n\n## Quarter-on-quarter changes\n- Reported revenues reached ₹48,211 crore, marking a growth of 3.9% QoQ and 14.0% YoY. Constant currency revenues grew by 1.0% QoQ.  \n  <sub>sources: INFY-Q1FY27-R-p01-3</sub>\n\n## Risks\n- Management noted that macroeconomic conditions remain uncertain, with softer-than-expected volumes and increased competitive pricing intensity affecting growth.  \n  <sub>sources: INFY-Q1FY27-T-022, INFY-Q1FY27-T-024</sub>\n\n## Management tone\n**cautiously positive** — Management expressed confidence in their strategy, robust deal wins, and strong AI momentum (with AI revenue at 8.2%), while acknowledging macro uncertainties, softer volumes, and lowered full-year revenue growth guidance.\n<sub>sources: INFY-Q1FY27-R-p01-3, INFY-Q1FY27-T-022, INFY-Q1FY27-T-030</sub>",
+  "trace": [
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q1FY27",
+        "company": "INFY",
+        "metric_query": "revenue guidance margin Q1FY27"
+      },
+      "returned": [
+        "INFY-Q1FY27-R-p01-3",
+        "INFY-Q1FY27-R-p01-2",
+        "INFY-Q1FY27-F-p01-1",
+        "INFY-Q1FY27-R-p01-1"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "search_transcript",
+      "args": {
+        "quarter": "Q1FY27",
+        "company": "INFY",
+        "speaker_role": "management",
+        "query": "guidance outlook revenue margin"
+      },
+      "returned": [
+        "INFY-Q1FY27-T-022",
+        "INFY-Q1FY27-T-024",
+        "INFY-Q1FY27-T-052",
+        "INFY-Q1FY27-T-030",
+        "INFY-Q1FY27-T-020",
+        "INFY-Q1FY27-T-033"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_management_remarks",
+      "args": {
+        "quarter": "Q1FY27",
+        "company": "INFY"
+      },
+      "returned": [
+        "INFY-Q1FY27-T-001",
+        "INFY-Q1FY27-T-002",
+        "INFY-Q1FY27-T-003",
+        "INFY-Q1FY27-T-004"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "search_transcript",
+      "args": {
+        "query": "risk concern macro competition pricing",
+        "quarter": "Q1FY27",
+        "company": "INFY",
+        "speaker_role": "any"
+      },
+      "returned": [
+        "INFY-Q1FY27-T-045",
+        "INFY-Q1FY27-T-043",
+        "INFY-Q1FY27-T-037",
+        "INFY-Q1FY27-T-077",
+        "INFY-Q1FY27-T-014",
+        "INFY-Q1FY27-T-022"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "search_transcript",
+      "args": {
+        "quarter": "Q1FY27",
+        "company": "INFY",
+        "query": "tone confident cautiously optimistic",
+        "speaker_role": "management"
+      },
+      "returned": [
+        "INFY-Q1FY27-T-052",
+        "INFY-Q1FY27-T-030",
+        "INFY-Q1FY27-T-001",
+        "INFY-Q1FY27-T-002",
+        "INFY-Q1FY27-T-003",
+        "INFY-Q1FY27-T-004"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "compare_quarters",
+      "args": {
+        "unit": "%",
+        "current_value": 1,
+        "metric": "CC Revenue Growth QoQ",
+        "previous_value": 2.2
+      },
+      "returned": {
+        "metric": "CC Revenue Growth QoQ",
+        "previous": 2.2,
+        "current": 1,
+        "unit": "%",
+        "absolute_change": -1.2,
+        "change_bps": -120.0,
+        "note": "For % metrics, change is in percentage points / basis points, not % growth.",
+        "direction": "down"
+      }
+    },
+    {
+      "step": 1,
+      "tool": "compare_quarters",
+      "args": {
+        "current_value": 21.1,
+        "metric": "Operating Margin",
+        "previous_value": 20.9,
+        "unit": "%"
+      },
+      "returned": {
+        "metric": "Operating Margin",
+        "previous": 20.9,
+        "current": 21.1,
+        "unit": "%",
+        "absolute_change": 0.2,
+        "change_bps": 20.0,
+        "note": "For % metrics, change is in percentage points / basis points, not % growth.",
+        "direction": "up"
+      }
+    }
+  ],
+  "evidence_ids": [
+    "INFY-Q1FY27-R-p01-3",
+    "INFY-Q1FY27-R-p01-2",
+    "INFY-Q1FY27-F-p01-1",
+    "INFY-Q1FY27-R-p01-1",
+    "INFY-Q1FY27-T-022",
+    "INFY-Q1FY27-T-024",
+    "INFY-Q1FY27-T-052",
+    "INFY-Q1FY27-T-030",
+    "INFY-Q1FY27-T-020",
+    "INFY-Q1FY27-T-033",
+    "INFY-Q1FY27-T-001",
+    "INFY-Q1FY27-T-002",
+    "INFY-Q1FY27-T-003",
+    "INFY-Q1FY27-T-004",
+    "INFY-Q1FY27-T-045",
+    "INFY-Q1FY27-T-043",
+    "INFY-Q1FY27-T-037",
+    "INFY-Q1FY27-T-077",
+    "INFY-Q1FY27-T-014",
+    "calc:CC Revenue Growth QoQ",
+    "calc:Operating Margin"
+  ],
+  "usage": {
+    "calls": 4,
+    "input_tokens": 16892,
+    "output_tokens": 1997,
+    "llm_seconds": 10.1,
+    "list_price_usd": 0.01006
+  },
+  "wall_seconds": 10.3,
+  "model": "gemini-3.5-flash-lite",
+  "agent_version": "v1"
+}

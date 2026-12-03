@@ -1,0 +1,364 @@
+{
+  "note": {
+    "company": "ASIANPAINT",
+    "quarter": "Q1FY27",
+    "headline": {
+      "text": "For Q1FY27, Asian Paints reported a consolidated net sales of ₹ 10,521.4 crore with a PBDIT margin of 20.6% and consolidated net profit of ₹ 1,539.3 crore.",
+      "numbers": [
+        {
+          "metric": "consolidated net sales",
+          "value": 10521.4,
+          "unit": "crore INR",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "consolidated PBDIT margin",
+          "value": 20.6,
+          "unit": "percent",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "consolidated net profit",
+          "value": 1539.3,
+          "unit": "crore INR",
+          "period": "Q1FY27"
+        }
+      ],
+      "source_ids": [
+        "ASIANPAINT-Q1FY27-R-p12-1",
+        "ASIANPAINT-Q1FY27-R-p13-1"
+      ]
+    },
+    "guidance": [
+      {
+        "text": "Management stated that the PBDIT margin guidance band of 18-20% holds for the upcoming period.",
+        "numbers": [
+          {
+            "metric": "margin guidance band",
+            "value": 18.0,
+            "unit": "percent",
+            "period": "FY27"
+          },
+          {
+            "metric": "margin guidance band",
+            "value": 20.0,
+            "unit": "percent",
+            "period": "FY27"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q1FY27-T-037"
+        ]
+      }
+    ],
+    "margins": [
+      {
+        "text": "Consolidated PBDIT margin increased to 20.6% up from 18.2% in the same quarter last year, while standalone PBDIT margin reached 22.0% up from 19.4%.",
+        "numbers": [
+          {
+            "metric": "consolidated PBDIT margin",
+            "value": 20.6,
+            "unit": "percent",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "consolidated PBDIT margin",
+            "value": 18.2,
+            "unit": "percent",
+            "period": "Q1FY26"
+          },
+          {
+            "metric": "standalone PBDIT margin",
+            "value": 22.0,
+            "unit": "percent",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "standalone PBDIT margin",
+            "value": 19.4,
+            "unit": "percent",
+            "period": "Q1FY26"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q1FY27-R-p12-1",
+          "ASIANPAINT-Q1FY27-R-p13-1"
+        ]
+      },
+      {
+        "text": "Standalone net sales for Q1FY27 stood at ₹ 9,156.5 crore.",
+        "numbers": [
+          {
+            "metric": "standalone net sales",
+            "value": 9156.5,
+            "unit": "crore INR",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q1FY27-R-p12-1"
+        ]
+      }
+    ],
+    "qoq_changes": [],
+    "risks": [
+      {
+        "text": "Management highlighted that renewed conflict and volatility in raw material prices continue to put pressure on supply chain logistics and freight availability.",
+        "numbers": [],
+        "source_ids": [
+          "ASIANPAINT-Q1FY27-T-023"
+        ]
+      }
+    ],
+    "management_tone": {
+      "label": "cautiously positive",
+      "rationale": {
+        "text": "Management expressed a cautiously positive tone, noting that they started FY27 on a good note with strong performance across businesses despite an uncertain environment.",
+        "numbers": [],
+        "source_ids": [
+          "ASIANPAINT-Q1FY27-R-p12-1",
+          "ASIANPAINT-Q1FY27-R-p12-2"
+        ]
+      },
+      "evidence_quotes": [
+        {
+          "chunk_id": "ASIANPAINT-Q1FY27-R-p12-1",
+          "quote": "We started FY27 on a good note, building on the momentum of the previous quarter and delivering a strong performance across businesses."
+        },
+        {
+          "chunk_id": "ASIANPAINT-Q1FY27-R-p12-2",
+          "quote": "Amidst an environment that remained uncertain, the performance reflects our innovation-led strategy, deeper consumer connect and continued strengthening of our service propositions in the market."
+        }
+      ]
+    }
+  },
+  "markdown": "# Asian Paints — Q1FY27 research note\n\n**Headline.** For Q1FY27, Asian Paints reported a consolidated net sales of ₹ 10,521.4 crore with a PBDIT margin of 20.6% and consolidated net profit of ₹ 1,539.3 crore.\n<sub>sources: ASIANPAINT-Q1FY27-R-p12-1, ASIANPAINT-Q1FY27-R-p13-1</sub>\n\n## Guidance\n- Management stated that the PBDIT margin guidance band of 18-20% holds for the upcoming period.  \n  <sub>sources: ASIANPAINT-Q1FY27-T-037</sub>\n\n## Margins\n- Consolidated PBDIT margin increased to 20.6% up from 18.2% in the same quarter last year, while standalone PBDIT margin reached 22.0% up from 19.4%.  \n  <sub>sources: ASIANPAINT-Q1FY27-R-p12-1, ASIANPAINT-Q1FY27-R-p13-1</sub>\n- Standalone net sales for Q1FY27 stood at ₹ 9,156.5 crore.  \n  <sub>sources: ASIANPAINT-Q1FY27-R-p12-1</sub>\n\n## Quarter-on-quarter changes\n\n## Risks\n- Management highlighted that renewed conflict and volatility in raw material prices continue to put pressure on supply chain logistics and freight availability.  \n  <sub>sources: ASIANPAINT-Q1FY27-T-023</sub>\n\n## Management tone\n**cautiously positive** — Management expressed a cautiously positive tone, noting that they started FY27 on a good note with strong performance across businesses despite an uncertain environment.\n<sub>sources: ASIANPAINT-Q1FY27-R-p12-1, ASIANPAINT-Q1FY27-R-p12-2</sub>\n> \"We started FY27 on a good note, building on the momentum of the previous quarter and delivering a strong performance across businesses.\" <sub>(ASIANPAINT-Q1FY27-R-p12-1)</sub>\n> \"Amidst an environment that remained uncertain, the performance reflects our innovation-led strategy, deeper consumer connect and continued strengthening of our service propositions in the market.\" <sub>(ASIANPAINT-Q1FY27-R-p12-2)</sub>",
+  "trace": [
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "consolidated net sales",
+        "company": "ASIANPAINT",
+        "quarter": "Q1FY27"
+      },
+      "returned": [
+        "ASIANPAINT-Q1FY27-R-p12-1",
+        "ASIANPAINT-Q1FY27-R-p13-2",
+        "ASIANPAINT-Q1FY27-R-p13-1",
+        "ASIANPAINT-Q1FY27-R-p12-2"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q1FY27",
+        "metric_query": "consolidated PBDIT margin",
+        "company": "ASIANPAINT"
+      },
+      "returned": [
+        "ASIANPAINT-Q1FY27-R-p12-1",
+        "ASIANPAINT-Q1FY27-R-p13-1",
+        "ASIANPAINT-Q1FY27-R-p12-2",
+        "ASIANPAINT-Q1FY27-R-p09-1"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "company": "ASIANPAINT",
+        "metric_query": "decorative volume growth value growth",
+        "quarter": "Q1FY27"
+      },
+      "returned": [
+        "ASIANPAINT-Q1FY27-R-p12-1",
+        "ASIANPAINT-Q1FY27-R-p13-3",
+        "ASIANPAINT-Q1FY27-R-p12-2",
+        "ASIANPAINT-Q1FY27-R-p06-1"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "company": "ASIANPAINT",
+        "metric_query": "industrial coatings value growth",
+        "quarter": "Q1FY27"
+      },
+      "returned": [
+        "ASIANPAINT-Q1FY27-R-p12-1",
+        "ASIANPAINT-Q1FY27-R-p07-3",
+        "ASIANPAINT-Q1FY27-R-p13-3",
+        "ASIANPAINT-Q1FY27-R-p13-2"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "company": "ASIANPAINT",
+        "metric_query": "consolidated net profit",
+        "quarter": "Q1FY27"
+      },
+      "returned": [
+        "ASIANPAINT-Q1FY27-R-p12-2",
+        "ASIANPAINT-Q1FY27-R-p13-1",
+        "ASIANPAINT-Q1FY27-R-p13-2",
+        "ASIANPAINT-Q1FY27-R-p12-1"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "standalone net sales margin",
+        "quarter": "Q1FY27",
+        "company": "ASIANPAINT"
+      },
+      "returned": [
+        "ASIANPAINT-Q1FY27-R-p13-1",
+        "ASIANPAINT-Q1FY27-R-p12-1",
+        "ASIANPAINT-Q1FY27-R-p13-2",
+        "ASIANPAINT-Q1FY27-R-p12-2"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q1FY27",
+        "company": "ASIANPAINT",
+        "metric_query": "volume growth guidance"
+      },
+      "returned": [
+        "ASIANPAINT-Q1FY27-R-p12-1",
+        "ASIANPAINT-Q1FY27-R-p13-3",
+        "ASIANPAINT-Q1FY27-R-p12-2",
+        "ASIANPAINT-Q1FY27-R-p01-1"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "margin guidance band",
+        "company": "ASIANPAINT",
+        "quarter": "Q1FY27"
+      },
+      "returned": [
+        "ASIANPAINT-Q1FY27-R-p12-1",
+        "ASIANPAINT-Q1FY27-R-p13-1",
+        "ASIANPAINT-Q1FY27-R-p12-2",
+        "ASIANPAINT-Q1FY27-R-p01-1"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "search_transcript",
+      "args": {
+        "company": "ASIANPAINT",
+        "speaker_role": "management",
+        "query": "guidance outlook raw material prices demand",
+        "quarter": "Q1FY27"
+      },
+      "returned": [
+        "ASIANPAINT-Q1FY27-T-062",
+        "ASIANPAINT-Q1FY27-T-060",
+        "ASIANPAINT-Q1FY27-T-046",
+        "ASIANPAINT-Q1FY27-T-023",
+        "ASIANPAINT-Q1FY27-T-037",
+        "ASIANPAINT-Q1FY27-T-059"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "search_transcript",
+      "args": {
+        "quarter": "Q1FY27",
+        "company": "ASIANPAINT",
+        "speaker_role": "management",
+        "query": "margin volume growth guidance"
+      },
+      "returned": [
+        "ASIANPAINT-Q1FY27-T-060",
+        "ASIANPAINT-Q1FY27-T-037",
+        "ASIANPAINT-Q1FY27-T-031",
+        "ASIANPAINT-Q1FY27-T-021",
+        "ASIANPAINT-Q1FY27-T-022",
+        "ASIANPAINT-Q1FY27-T-016"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_management_remarks",
+      "args": {
+        "quarter": "Q1FY27",
+        "company": "ASIANPAINT"
+      },
+      "returned": [
+        "ASIANPAINT-Q1FY27-T-001",
+        "ASIANPAINT-Q1FY27-T-002",
+        "ASIANPAINT-Q1FY27-T-003",
+        "ASIANPAINT-Q1FY27-T-004",
+        "ASIANPAINT-Q1FY27-T-005",
+        "ASIANPAINT-Q1FY27-T-006",
+        "ASIANPAINT-Q1FY27-T-007",
+        "ASIANPAINT-Q1FY27-T-008",
+        "ASIANPAINT-Q1FY27-T-009",
+        "ASIANPAINT-Q1FY27-T-010",
+        "ASIANPAINT-Q1FY27-T-011",
+        "ASIANPAINT-Q1FY27-T-012",
+        "ASIANPAINT-Q1FY27-T-013",
+        "ASIANPAINT-Q1FY27-T-014"
+      ]
+    }
+  ],
+  "evidence_ids": [
+    "ASIANPAINT-Q1FY27-R-p12-1",
+    "ASIANPAINT-Q1FY27-R-p13-2",
+    "ASIANPAINT-Q1FY27-R-p13-1",
+    "ASIANPAINT-Q1FY27-R-p12-2",
+    "ASIANPAINT-Q1FY27-R-p09-1",
+    "ASIANPAINT-Q1FY27-R-p13-3",
+    "ASIANPAINT-Q1FY27-R-p06-1",
+    "ASIANPAINT-Q1FY27-R-p07-3",
+    "ASIANPAINT-Q1FY27-R-p01-1",
+    "ASIANPAINT-Q1FY27-T-062",
+    "ASIANPAINT-Q1FY27-T-060",
+    "ASIANPAINT-Q1FY27-T-046",
+    "ASIANPAINT-Q1FY27-T-023",
+    "ASIANPAINT-Q1FY27-T-037",
+    "ASIANPAINT-Q1FY27-T-059",
+    "ASIANPAINT-Q1FY27-T-031",
+    "ASIANPAINT-Q1FY27-T-021",
+    "ASIANPAINT-Q1FY27-T-022",
+    "ASIANPAINT-Q1FY27-T-016",
+    "ASIANPAINT-Q1FY27-T-001",
+    "ASIANPAINT-Q1FY27-T-002",
+    "ASIANPAINT-Q1FY27-T-003",
+    "ASIANPAINT-Q1FY27-T-004",
+    "ASIANPAINT-Q1FY27-T-005",
+    "ASIANPAINT-Q1FY27-T-006",
+    "ASIANPAINT-Q1FY27-T-007",
+    "ASIANPAINT-Q1FY27-T-008",
+    "ASIANPAINT-Q1FY27-T-009",
+    "ASIANPAINT-Q1FY27-T-010",
+    "ASIANPAINT-Q1FY27-T-011",
+    "ASIANPAINT-Q1FY27-T-012",
+    "ASIANPAINT-Q1FY27-T-013",
+    "ASIANPAINT-Q1FY27-T-014"
+  ],
+  "repair_log": [],
+  "usage": {
+    "calls": 4,
+    "input_tokens": 43602,
+    "output_tokens": 1737,
+    "llm_seconds": 7.4,
+    "list_price_usd": 0.01742
+  },
+  "wall_seconds": 7.4,
+  "model": "gemini-3.5-flash-lite",
+  "agent_version": "v2"
+}

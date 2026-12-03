@@ -1,0 +1,422 @@
+{
+  "note": {
+    "company": "HDFC Bank",
+    "quarter": "Q1FY27",
+    "headline": {
+      "text": "For the quarter ended June 30, 2026, standalone net interest income grew by 6.7% to ₹ 335.3 billion from ₹ 314.4 billion in the corresponding quarter of the previous year, and profit after tax was at ₹ 190.6 billion, a growth of 5.0% over the quarter ended June 30, 2025.",
+      "numbers": [
+        {
+          "metric": "net interest income",
+          "value": 335.3,
+          "unit": "billion INR",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "net interest income",
+          "value": 314.4,
+          "unit": "billion INR",
+          "period": "Q1FY25"
+        },
+        {
+          "metric": "profit after tax standalone",
+          "value": 190.6,
+          "unit": "billion INR",
+          "period": "Q1FY27"
+        }
+      ],
+      "source_ids": [
+        "HDFCBANK-Q1FY27-R-p01-1",
+        "HDFCBANK-Q1FY27-R-p02-1"
+      ]
+    },
+    "guidance": [],
+    "margins": [
+      {
+        "text": "Net interest margin was at 3.26% on total assets, and 3.40% based on interest earning assets, while the cost-to-income ratio for the quarter was at 39.2% and total credit cost ratio was at 0.40%.",
+        "numbers": [
+          {
+            "metric": "net interest margin NIM",
+            "value": 3.26,
+            "unit": "percent",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "net interest margin NIM",
+            "value": 3.4,
+            "unit": "percent",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "cost to income ratio",
+            "value": 39.2,
+            "unit": "percent",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "credit cost",
+            "value": 0.4,
+            "unit": "percent",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q1FY27-R-p01-1",
+          "HDFCBANK-Q1FY27-R-p02-1",
+          "HDFCBANK-Q1FY27-R-p02-2",
+          "HDFCBANK-Q1FY27-R-p01-2"
+        ]
+      },
+      {
+        "text": "Gross non-performing assets were at 1.17% of gross advances and net non-performing assets were at 0.41% of net advances as on June 30, 2026. The total Capital Adequacy Ratio (CAR) was at 19.6% as on June 30, 2026, with Tier 1 CAR at 17.8% and Common Equity Tier 1 Capital ratio at 17.4%.",
+        "numbers": [
+          {
+            "metric": "gross NPA GNPA",
+            "value": 1.17,
+            "unit": "percent",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "net NPA NNPA",
+            "value": 0.41,
+            "unit": "percent",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "capital adequacy ratio",
+            "value": 19.6,
+            "unit": "percent",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q1FY27-R-p03-1",
+          "HDFCBANK-Q1FY27-R-p03-2"
+        ]
+      },
+      {
+        "text": "Consolidated profit after tax for the quarter ended June 30, 2026 was ₹ 192.4 billion, and standalone profit after tax was ₹ 190.6 billion, representing a 5.0% growth over the quarter ended June 30, 2025.",
+        "numbers": [
+          {
+            "metric": "profit after tax consolidated",
+            "value": 192.4,
+            "unit": "billion INR",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "profit after tax standalone",
+            "value": 190.6,
+            "unit": "billion INR",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q1FY27-R-p02-1",
+          "HDFCBANK-Q1FY27-R-p04-2"
+        ]
+      }
+    ],
+    "qoq_changes": [
+      {
+        "text": "Average deposits grew by 5.6% over ₹ 28,511 billion for the March 2026 quarter to ₹ 30,115 billion for the June 2026 quarter.",
+        "numbers": [
+          {
+            "metric": "deposits growth",
+            "value": 5.6,
+            "unit": "percent",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q1FY27-R-p02-1"
+        ]
+      },
+      {
+        "text": "Average CASA deposits grew by 4.2% over ₹ 9,184 billion for the March 2026 quarter to ₹ 9,570 billion for the June 2026 quarter.",
+        "numbers": [
+          {
+            "metric": "CASA ratio",
+            "value": 4.2,
+            "unit": "percent",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q1FY27-R-p02-2"
+        ]
+      },
+      {
+        "text": "Average advances under management grew by 2.5% over ₹ 29,644 billion for the March 2026 quarter to ₹ 30,386 billion for the June 2026 quarter.",
+        "numbers": [
+          {
+            "metric": "advances growth",
+            "value": 2.5,
+            "unit": "percent",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q1FY27-R-p02-2"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "text": "Management noted weather-related disruptions like El Niño and the geopolitical situation in West Asia as risks on the horizon.",
+        "numbers": [],
+        "source_ids": [
+          "HDFCBANK-Q1FY27-T-007"
+        ]
+      }
+    ],
+    "management_tone": {
+      "label": "cautiously positive",
+      "rationale": {
+        "text": "Management highlights that deposit growth is relatively better than historical Q1 trends, the franchise remains fundamentally strong, and they continue to remain very sanguine despite challenges.",
+        "numbers": [],
+        "source_ids": [
+          "HDFCBANK-Q1FY27-T-003",
+          "HDFCBANK-Q1FY27-T-006",
+          "HDFCBANK-Q1FY27-T-007"
+        ]
+      },
+      "evidence_quotes": [
+        {
+          "chunk_id": "HDFCBANK-Q1FY27-T-003",
+          "quote": "Coming to some of the accomplishments in Q1, the deposit growth continues to be relatively better than the historical Q1 trends."
+        },
+        {
+          "chunk_id": "HDFCBANK-Q1FY27-T-006",
+          "quote": "Fundamentally, the franchise continues to be extremely strong and we will be stepping up the multiple product offerings and one customer view and you will see the changes happening in the quarters to come."
+        },
+        {
+          "chunk_id": "HDFCBANK-Q1FY27-T-007",
+          "quote": "I think the country has weathered these reasonably well. I think we continue to remain very sanguine."
+        }
+      ]
+    }
+  },
+  "markdown": "# HDFC Bank — Q1FY27 research note\n\n**Headline.** For the quarter ended June 30, 2026, standalone net interest income grew by 6.7% to ₹ 335.3 billion from ₹ 314.4 billion in the corresponding quarter of the previous year, and profit after tax was at ₹ 190.6 billion, a growth of 5.0% over the quarter ended June 30, 2025.\n<sub>sources: HDFCBANK-Q1FY27-R-p01-1, HDFCBANK-Q1FY27-R-p02-1</sub>\n\n## Guidance\n\n## Margins\n- Net interest margin was at 3.26% on total assets, and 3.40% based on interest earning assets, while the cost-to-income ratio for the quarter was at 39.2% and total credit cost ratio was at 0.40%.  \n  <sub>sources: HDFCBANK-Q1FY27-R-p01-1, HDFCBANK-Q1FY27-R-p02-1, HDFCBANK-Q1FY27-R-p02-2, HDFCBANK-Q1FY27-R-p01-2</sub>\n- Gross non-performing assets were at 1.17% of gross advances and net non-performing assets were at 0.41% of net advances as on June 30, 2026. The total Capital Adequacy Ratio (CAR) was at 19.6% as on June 30, 2026, with Tier 1 CAR at 17.8% and Common Equity Tier 1 Capital ratio at 17.4%.  \n  <sub>sources: HDFCBANK-Q1FY27-R-p03-1, HDFCBANK-Q1FY27-R-p03-2</sub>\n- Consolidated profit after tax for the quarter ended June 30, 2026 was ₹ 192.4 billion, and standalone profit after tax was ₹ 190.6 billion, representing a 5.0% growth over the quarter ended June 30, 2025.  \n  <sub>sources: HDFCBANK-Q1FY27-R-p02-1, HDFCBANK-Q1FY27-R-p04-2</sub>\n\n## Quarter-on-quarter changes\n- Average deposits grew by 5.6% over ₹ 28,511 billion for the March 2026 quarter to ₹ 30,115 billion for the June 2026 quarter.  \n  <sub>sources: HDFCBANK-Q1FY27-R-p02-1</sub>\n- Average CASA deposits grew by 4.2% over ₹ 9,184 billion for the March 2026 quarter to ₹ 9,570 billion for the June 2026 quarter.  \n  <sub>sources: HDFCBANK-Q1FY27-R-p02-2</sub>\n- Average advances under management grew by 2.5% over ₹ 29,644 billion for the March 2026 quarter to ₹ 30,386 billion for the June 2026 quarter.  \n  <sub>sources: HDFCBANK-Q1FY27-R-p02-2</sub>\n\n## Risks\n- Management noted weather-related disruptions like El Niño and the geopolitical situation in West Asia as risks on the horizon.  \n  <sub>sources: HDFCBANK-Q1FY27-T-007</sub>\n\n## Management tone\n**cautiously positive** — Management highlights that deposit growth is relatively better than historical Q1 trends, the franchise remains fundamentally strong, and they continue to remain very sanguine despite challenges.\n<sub>sources: HDFCBANK-Q1FY27-T-003, HDFCBANK-Q1FY27-T-006, HDFCBANK-Q1FY27-T-007</sub>\n> \"Coming to some of the accomplishments in Q1, the deposit growth continues to be relatively better than the historical Q1 trends.\" <sub>(HDFCBANK-Q1FY27-T-003)</sub>\n> \"Fundamentally, the franchise continues to be extremely strong and we will be stepping up the multiple product offerings and one customer view and you will see the changes happening in the quarters to come.\" <sub>(HDFCBANK-Q1FY27-T-006)</sub>\n> \"I think the country has weathered these reasonably well. I think we continue to remain very sanguine.\" <sub>(HDFCBANK-Q1FY27-T-007)</sub>",
+  "trace": [
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q1FY27",
+        "company": "HDFCBANK",
+        "metric_query": "net interest income NII"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-R-p01-1",
+        "HDFCBANK-Q1FY27-R-p01-2",
+        "HDFCBANK-Q1FY27-R-p05-3",
+        "HDFCBANK-Q1FY27-R-p05-4"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q1FY27",
+        "company": "HDFCBANK",
+        "metric_query": "net interest margin NIM"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-R-p01-1",
+        "HDFCBANK-Q1FY27-R-p01-2",
+        "HDFCBANK-Q1FY27-R-p05-4",
+        "HDFCBANK-Q1FY27-R-p05-3"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "company": "HDFCBANK",
+        "quarter": "Q1FY27",
+        "metric_query": "profit after tax PAT standalone consolidated"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-R-p04-2",
+        "HDFCBANK-Q1FY27-R-p02-1",
+        "HDFCBANK-Q1FY27-R-p03-2",
+        "HDFCBANK-Q1FY27-R-p04-1"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "company": "HDFCBANK",
+        "metric_query": "cost to income ratio",
+        "quarter": "Q1FY27"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-R-p01-2",
+        "HDFCBANK-Q1FY27-R-p02-1",
+        "HDFCBANK-Q1FY27-R-p05-2",
+        "HDFCBANK-Q1FY27-R-p03-1"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q1FY27",
+        "company": "HDFCBANK",
+        "metric_query": "CASA ratio"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-R-p02-2",
+        "HDFCBANK-Q1FY27-R-p03-1",
+        "HDFCBANK-Q1FY27-R-p01-2",
+        "HDFCBANK-Q1FY27-R-p02-1"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "company": "HDFCBANK",
+        "metric_query": "advances growth",
+        "quarter": "Q1FY27"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-R-p02-2",
+        "HDFCBANK-Q1FY27-R-p03-2",
+        "HDFCBANK-Q1FY27-R-p03-1",
+        "HDFCBANK-Q1FY27-R-p04-2"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q1FY27",
+        "metric_query": "deposits growth",
+        "company": "HDFCBANK"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-R-p02-2",
+        "HDFCBANK-Q1FY27-R-p02-1",
+        "HDFCBANK-Q1FY27-R-p04-2",
+        "HDFCBANK-Q1FY27-R-p03-2"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "company": "HDFCBANK",
+        "quarter": "Q1FY27",
+        "metric_query": "capital adequacy ratio CAR Tier 1"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-R-p03-1",
+        "HDFCBANK-Q1FY27-R-p04-1",
+        "HDFCBANK-Q1FY27-R-p05-2",
+        "HDFCBANK-Q1FY27-R-p01-2"
+      ]
+    },
+    {
+      "step": 2,
+      "tool": "search_transcript",
+      "args": {
+        "quarter": "Q1FY27",
+        "company": "HDFCBANK",
+        "speaker_role": "management",
+        "query": "guidance outlook margin loan growth deposit growth"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-T-003",
+        "HDFCBANK-Q1FY27-T-032",
+        "HDFCBANK-Q1FY27-T-077",
+        "HDFCBANK-Q1FY27-T-021",
+        "HDFCBANK-Q1FY27-T-023",
+        "HDFCBANK-Q1FY27-T-046"
+      ]
+    },
+    {
+      "step": 2,
+      "tool": "search_transcript",
+      "args": {
+        "speaker_role": "management",
+        "company": "HDFCBANK",
+        "query": "risks concerns asset quality credit cost",
+        "quarter": "Q1FY27"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-T-026",
+        "HDFCBANK-Q1FY27-T-036",
+        "HDFCBANK-Q1FY27-T-014",
+        "HDFCBANK-Q1FY27-T-006",
+        "HDFCBANK-Q1FY27-T-027",
+        "HDFCBANK-Q1FY27-T-007"
+      ]
+    },
+    {
+      "step": 2,
+      "tool": "search_transcript",
+      "args": {
+        "speaker_role": "management",
+        "query": "tone strategy economy environment",
+        "company": "HDFCBANK",
+        "quarter": "Q1FY27"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-T-051",
+        "HDFCBANK-Q1FY27-T-026",
+        "HDFCBANK-Q1FY27-T-093",
+        "HDFCBANK-Q1FY27-T-075",
+        "HDFCBANK-Q1FY27-T-088",
+        "HDFCBANK-Q1FY27-T-007"
+      ]
+    }
+  ],
+  "evidence_ids": [
+    "HDFCBANK-Q1FY27-R-p01-1",
+    "HDFCBANK-Q1FY27-R-p01-2",
+    "HDFCBANK-Q1FY27-R-p05-3",
+    "HDFCBANK-Q1FY27-R-p05-4",
+    "HDFCBANK-Q1FY27-R-p04-2",
+    "HDFCBANK-Q1FY27-R-p02-1",
+    "HDFCBANK-Q1FY27-R-p03-2",
+    "HDFCBANK-Q1FY27-R-p04-1",
+    "HDFCBANK-Q1FY27-R-p05-2",
+    "HDFCBANK-Q1FY27-R-p03-1",
+    "HDFCBANK-Q1FY27-R-p02-2",
+    "HDFCBANK-Q1FY27-T-003",
+    "HDFCBANK-Q1FY27-T-032",
+    "HDFCBANK-Q1FY27-T-077",
+    "HDFCBANK-Q1FY27-T-021",
+    "HDFCBANK-Q1FY27-T-023",
+    "HDFCBANK-Q1FY27-T-046",
+    "HDFCBANK-Q1FY27-T-026",
+    "HDFCBANK-Q1FY27-T-036",
+    "HDFCBANK-Q1FY27-T-014",
+    "HDFCBANK-Q1FY27-T-006",
+    "HDFCBANK-Q1FY27-T-027",
+    "HDFCBANK-Q1FY27-T-007",
+    "HDFCBANK-Q1FY27-T-051",
+    "HDFCBANK-Q1FY27-T-093",
+    "HDFCBANK-Q1FY27-T-075",
+    "HDFCBANK-Q1FY27-T-088"
+  ],
+  "repair_log": [
+    {
+      "fix": "F2_citation_added",
+      "section": "margins",
+      "number": 39.2,
+      "added": "HDFCBANK-Q1FY27-R-p01-2"
+    }
+  ],
+  "usage": {
+    "calls": 5,
+    "input_tokens": 48199,
+    "output_tokens": 2631,
+    "llm_seconds": 8.7,
+    "list_price_usd": 0.02104
+  },
+  "wall_seconds": 8.7,
+  "model": "gemini-3.5-flash-lite",
+  "agent_version": "v2"
+}

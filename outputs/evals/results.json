@@ -1,0 +1,53 @@
+{
+  "v0": {
+    "claims": 113,
+    "judge_complete": true,
+    "supported_pct": 88.5,
+    "hallucination_pct": 2.7,
+    "any_error_pct": 11.5,
+    "citation_errors": 10,
+    "unsupported_content": 3,
+    "grounding_pct": 96.8,
+    "gold_checked": 67,
+    "gold_acc_pct": 100.0,
+    "coverage_pct": 54.2,
+    "calc_citations": 0,
+    "usd_per_note": 0.01211,
+    "median_s": 7.5,
+    "tokens_per_note": 27397
+  },
+  "v1": {
+    "claims": 100,
+    "judge_complete": true,
+    "supported_pct": 92.0,
+    "hallucination_pct": 3.0,
+    "any_error_pct": 8.0,
+    "citation_errors": 5,
+    "unsupported_content": 3,
+    "grounding_pct": 99.5,
+    "gold_checked": 67,
+    "gold_acc_pct": 100.0,
+    "coverage_pct": 54.2,
+    "calc_citations": 4,
+    "usd_per_note": 0.01433,
+    "median_s": 15.9,
+    "tokens_per_note": 33014
+  },
+  "v2": {
+    "claims": 99,
+    "judge_complete": false,
+    "supported_pct": null,
+    "hallucination_pct": null,
+    "any_error_pct": null,
+    "citation_errors": null,
+    "unsupported_content": null,
+    "grounding_pct": 100.0,
+    "gold_checked": 120,
+    "gold_acc_pct": 97.5,
+    "coverage_pct": 84.4,
+    "calc_citations": 0,
+    "usd_per_note": 0.02441,
+    "median_s": 18.7,
+    "tokens_per_note": 61170
+  }
+}

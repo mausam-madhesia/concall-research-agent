@@ -1,0 +1,391 @@
+{
+  "note": {
+    "company": "Asian Paints",
+    "quarter": "Q2FY27",
+    "headline": {
+      "text": "Asian Paints delivered a resilient Q2 FY27 performance with consolidated net sales increasing by 16.9% year-on-year to Rs. 9,953.9 crores and standalone net sales growing by 14.8% to Rs. 8,423.6 crores.",
+      "numbers": [
+        {
+          "metric": "consolidated net sales growth",
+          "value": 16.9,
+          "unit": "percent",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "consolidated net sales",
+          "value": 9953.9,
+          "unit": "crores INR",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "standalone net sales growth",
+          "value": 14.8,
+          "unit": "percent",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "standalone net sales",
+          "value": 8423.6,
+          "unit": "crores INR",
+          "period": "Q2FY27"
+        }
+      ],
+      "source_ids": [
+        "ASIANPAINT-Q2FY27-R-p17-2"
+      ]
+    },
+    "guidance": [
+      {
+        "text": "Management expects a volume growth of about 8% to 9% going forward, supported by the longer Diwali festive season and upcoming wedding season in Q3.",
+        "numbers": [
+          {
+            "metric": "volume growth expectation",
+            "value": 8.0,
+            "unit": "percent",
+            "period": "Q3FY27"
+          },
+          {
+            "metric": "volume growth expectation upper bound",
+            "value": 9.0,
+            "unit": "percent",
+            "period": "Q3FY27"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q2FY27-T-049"
+        ]
+      },
+      {
+        "text": "The company anticipates maintaining the full-year EBITDA margin band of 18% to 20% through calibrated price increases, cost-efficiency initiatives, and VAE formulation benefits.",
+        "numbers": [
+          {
+            "metric": "EBITDA margin band lower bound",
+            "value": 18.0,
+            "unit": "percent",
+            "period": "FY27"
+          },
+          {
+            "metric": "EBITDA margin band upper bound",
+            "value": 20.0,
+            "unit": "percent",
+            "period": "FY27"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q2FY27-T-043"
+        ]
+      },
+      {
+        "text": "Asian Paints has announced a further round of staggered price increases of about 3.5% for November to counter sustained raw material inflation.",
+        "numbers": [
+          {
+            "metric": "price increase",
+            "value": 3.5,
+            "unit": "percent",
+            "period": "November 2026"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q2FY27-T-036",
+          "ASIANPAINT-Q2FY27-R-p18-1"
+        ]
+      }
+    ],
+    "margins": [
+      {
+        "text": "Consolidated PBDIT margin for Q2 FY27 stood at 15.6%, down 202 bps from 17.7% in the same quarter last year.",
+        "numbers": [
+          {
+            "metric": "consolidated PBDIT margin",
+            "value": 15.6,
+            "unit": "percent",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "consolidated PBDIT margin decline",
+            "value": 202.0,
+            "unit": "bps",
+            "period": "Q2FY27 vs Q2FY26"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q2FY27-R-p17-2",
+          "ASIANPAINT-Q2FY27-R-p18-1"
+        ]
+      },
+      {
+        "text": "Standalone PBDIT margin for Q2 FY27 came in at 17.1%, declining by 144 bps compared to 18.5% in the corresponding period of the previous year.",
+        "numbers": [
+          {
+            "metric": "standalone PBDIT margin",
+            "value": 17.1,
+            "unit": "percent",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "standalone PBDIT margin decline",
+            "value": 144.0,
+            "unit": "bps",
+            "period": "Q2FY27 vs Q2FY26"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q2FY27-R-p17-2",
+          "ASIANPAINT-Q2FY27-R-p18-2"
+        ]
+      },
+      {
+        "text": "Gross margins experienced a dip during the quarter despite price hikes in Q1 and Q2 due to ongoing raw material inflation of about 3% in Q2.",
+        "numbers": [
+          {
+            "metric": "raw material inflation",
+            "value": 3.0,
+            "unit": "percent",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q2FY27-T-024"
+        ]
+      }
+    ],
+    "qoq_changes": [
+      {
+        "text": "Standalone revenue from operations changed from Rs. 9,183.44 crores in Q1 FY27 to Rs. 8,453.83 crores in Q2 FY27.",
+        "numbers": [
+          {
+            "metric": "standalone revenue from operations",
+            "value": 9183.44,
+            "unit": "crores INR",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "standalone revenue from operations",
+            "value": 8453.83,
+            "unit": "crores INR",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q2FY27-R-p05-2"
+        ]
+      },
+      {
+        "text": "Consolidated revenue from operations moved from Rs. 10,541.94 crores in Q1 FY27 to Rs. 9,976.51 crores in Q2 FY27.",
+        "numbers": [
+          {
+            "metric": "consolidated revenue from operations",
+            "value": 10541.94,
+            "unit": "crores INR",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "consolidated revenue from operations",
+            "value": 9976.51,
+            "unit": "crores INR",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q2FY27-R-p12-2"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "text": "Severe raw material inflation and geopolitical disruptions created material availability constraints and margin pressures during the quarter.",
+        "numbers": [],
+        "source_ids": [
+          "ASIANPAINT-Q2FY27-R-p17-3"
+        ]
+      },
+      {
+        "text": "The imposition of Anti-Dumping Duty on TiO2, effective from October 24, poses an additional cost risk ranging between 2% and 3% to the overall structure.",
+        "numbers": [
+          {
+            "metric": "anti-dumping duty cost impact",
+            "value": 2.0,
+            "unit": "percent",
+            "period": "Q3FY27"
+          },
+          {
+            "metric": "anti-dumping duty cost impact upper bound",
+            "value": 3.0,
+            "unit": "percent",
+            "period": "Q3FY27"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q2FY27-T-028",
+          "ASIANPAINT-Q2FY27-T-056"
+        ]
+      },
+      {
+        "text": "Heightened competitive intensity across the market and potential demand elasticity risks from continuous price increases remain key challenges.",
+        "numbers": [],
+        "source_ids": [
+          "ASIANPAINT-Q2FY27-T-023",
+          "ASIANPAINT-Q2FY27-T-064"
+        ]
+      }
+    ],
+    "management_tone": {
+      "label": "cautiously positive",
+      "rationale": {
+        "text": "Management acknowledges headwinds from sharp raw material inflation, geopolitical tensions, and margin compression, but remains upbeat due to strong volume growth of 6.4% in the decorative business, robust industrial momentum, successful commissioning of the VAE plant, and positive festive demand expectations.",
+        "numbers": [
+          {
+            "metric": "decorative volume growth",
+            "value": 6.4,
+            "unit": "percent",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q2FY27-T-016",
+          "ASIANPAINT-Q2FY27-R-p17-3"
+        ]
+      }
+    }
+  },
+  "markdown": "# Asian Paints — Q2FY27 research note\n\n**Headline.** Asian Paints delivered a resilient Q2 FY27 performance with consolidated net sales increasing by 16.9% year-on-year to Rs. 9,953.9 crores and standalone net sales growing by 14.8% to Rs. 8,423.6 crores.\n<sub>sources: ASIANPAINT-Q2FY27-R-p17-2</sub>\n\n## Guidance\n- Management expects a volume growth of about 8% to 9% going forward, supported by the longer Diwali festive season and upcoming wedding season in Q3.  \n  <sub>sources: ASIANPAINT-Q2FY27-T-049</sub>\n- The company anticipates maintaining the full-year EBITDA margin band of 18% to 20% through calibrated price increases, cost-efficiency initiatives, and VAE formulation benefits.  \n  <sub>sources: ASIANPAINT-Q2FY27-T-043</sub>\n- Asian Paints has announced a further round of staggered price increases of about 3.5% for November to counter sustained raw material inflation.  \n  <sub>sources: ASIANPAINT-Q2FY27-T-036, ASIANPAINT-Q2FY27-R-p18-1</sub>\n\n## Margins\n- Consolidated PBDIT margin for Q2 FY27 stood at 15.6%, down 202 bps from 17.7% in the same quarter last year.  \n  <sub>sources: ASIANPAINT-Q2FY27-R-p17-2, ASIANPAINT-Q2FY27-R-p18-1</sub>\n- Standalone PBDIT margin for Q2 FY27 came in at 17.1%, declining by 144 bps compared to 18.5% in the corresponding period of the previous year.  \n  <sub>sources: ASIANPAINT-Q2FY27-R-p17-2, ASIANPAINT-Q2FY27-R-p18-2</sub>\n- Gross margins experienced a dip during the quarter despite price hikes in Q1 and Q2 due to ongoing raw material inflation of about 3% in Q2.  \n  <sub>sources: ASIANPAINT-Q2FY27-T-024</sub>\n\n## Quarter-on-quarter changes\n- Standalone revenue from operations changed from Rs. 9,183.44 crores in Q1 FY27 to Rs. 8,453.83 crores in Q2 FY27.  \n  <sub>sources: ASIANPAINT-Q2FY27-R-p05-2</sub>\n- Consolidated revenue from operations moved from Rs. 10,541.94 crores in Q1 FY27 to Rs. 9,976.51 crores in Q2 FY27.  \n  <sub>sources: ASIANPAINT-Q2FY27-R-p12-2</sub>\n\n## Risks\n- Severe raw material inflation and geopolitical disruptions created material availability constraints and margin pressures during the quarter.  \n  <sub>sources: ASIANPAINT-Q2FY27-R-p17-3</sub>\n- The imposition of Anti-Dumping Duty on TiO2, effective from October 24, poses an additional cost risk ranging between 2% and 3% to the overall structure.  \n  <sub>sources: ASIANPAINT-Q2FY27-T-028, ASIANPAINT-Q2FY27-T-056</sub>\n- Heightened competitive intensity across the market and potential demand elasticity risks from continuous price increases remain key challenges.  \n  <sub>sources: ASIANPAINT-Q2FY27-T-023, ASIANPAINT-Q2FY27-T-064</sub>\n\n## Management tone\n**cautiously positive** — Management acknowledges headwinds from sharp raw material inflation, geopolitical tensions, and margin compression, but remains upbeat due to strong volume growth of 6.4% in the decorative business, robust industrial momentum, successful commissioning of the VAE plant, and positive festive demand expectations.\n<sub>sources: ASIANPAINT-Q2FY27-T-016, ASIANPAINT-Q2FY27-R-p17-3</sub>",
+  "trace": [],
+  "evidence_ids": [
+    "ASIANPAINT-Q2FY27-T-001",
+    "ASIANPAINT-Q2FY27-T-002",
+    "ASIANPAINT-Q2FY27-T-003",
+    "ASIANPAINT-Q2FY27-T-004",
+    "ASIANPAINT-Q2FY27-T-005",
+    "ASIANPAINT-Q2FY27-T-006",
+    "ASIANPAINT-Q2FY27-T-007",
+    "ASIANPAINT-Q2FY27-T-008",
+    "ASIANPAINT-Q2FY27-T-009",
+    "ASIANPAINT-Q2FY27-T-010",
+    "ASIANPAINT-Q2FY27-T-011",
+    "ASIANPAINT-Q2FY27-T-012",
+    "ASIANPAINT-Q2FY27-T-013",
+    "ASIANPAINT-Q2FY27-T-014",
+    "ASIANPAINT-Q2FY27-T-015",
+    "ASIANPAINT-Q2FY27-T-016",
+    "ASIANPAINT-Q2FY27-T-017",
+    "ASIANPAINT-Q2FY27-T-018",
+    "ASIANPAINT-Q2FY27-T-019",
+    "ASIANPAINT-Q2FY27-T-020",
+    "ASIANPAINT-Q2FY27-T-021",
+    "ASIANPAINT-Q2FY27-T-022",
+    "ASIANPAINT-Q2FY27-T-023",
+    "ASIANPAINT-Q2FY27-T-024",
+    "ASIANPAINT-Q2FY27-T-025",
+    "ASIANPAINT-Q2FY27-T-026",
+    "ASIANPAINT-Q2FY27-T-027",
+    "ASIANPAINT-Q2FY27-T-028",
+    "ASIANPAINT-Q2FY27-T-029",
+    "ASIANPAINT-Q2FY27-T-030",
+    "ASIANPAINT-Q2FY27-T-031",
+    "ASIANPAINT-Q2FY27-T-032",
+    "ASIANPAINT-Q2FY27-T-033",
+    "ASIANPAINT-Q2FY27-T-034",
+    "ASIANPAINT-Q2FY27-T-035",
+    "ASIANPAINT-Q2FY27-T-036",
+    "ASIANPAINT-Q2FY27-T-037",
+    "ASIANPAINT-Q2FY27-T-038",
+    "ASIANPAINT-Q2FY27-T-039",
+    "ASIANPAINT-Q2FY27-T-040",
+    "ASIANPAINT-Q2FY27-T-041",
+    "ASIANPAINT-Q2FY27-T-042",
+    "ASIANPAINT-Q2FY27-T-043",
+    "ASIANPAINT-Q2FY27-T-044",
+    "ASIANPAINT-Q2FY27-T-045",
+    "ASIANPAINT-Q2FY27-T-046",
+    "ASIANPAINT-Q2FY27-T-047",
+    "ASIANPAINT-Q2FY27-T-048",
+    "ASIANPAINT-Q2FY27-T-049",
+    "ASIANPAINT-Q2FY27-T-050",
+    "ASIANPAINT-Q2FY27-T-051",
+    "ASIANPAINT-Q2FY27-T-052",
+    "ASIANPAINT-Q2FY27-T-053",
+    "ASIANPAINT-Q2FY27-T-054",
+    "ASIANPAINT-Q2FY27-T-055",
+    "ASIANPAINT-Q2FY27-T-056",
+    "ASIANPAINT-Q2FY27-T-057",
+    "ASIANPAINT-Q2FY27-T-058",
+    "ASIANPAINT-Q2FY27-T-059",
+    "ASIANPAINT-Q2FY27-T-060",
+    "ASIANPAINT-Q2FY27-T-061",
+    "ASIANPAINT-Q2FY27-T-062",
+    "ASIANPAINT-Q2FY27-T-063",
+    "ASIANPAINT-Q2FY27-T-064",
+    "ASIANPAINT-Q2FY27-T-065",
+    "ASIANPAINT-Q2FY27-T-066",
+    "ASIANPAINT-Q2FY27-T-067",
+    "ASIANPAINT-Q2FY27-T-068",
+    "ASIANPAINT-Q2FY27-T-069",
+    "ASIANPAINT-Q2FY27-T-070",
+    "ASIANPAINT-Q2FY27-T-071",
+    "ASIANPAINT-Q2FY27-T-072",
+    "ASIANPAINT-Q2FY27-T-073",
+    "ASIANPAINT-Q2FY27-T-074",
+    "ASIANPAINT-Q2FY27-T-075",
+    "ASIANPAINT-Q2FY27-T-076",
+    "ASIANPAINT-Q2FY27-T-077",
+    "ASIANPAINT-Q2FY27-T-078",
+    "ASIANPAINT-Q2FY27-R-p01-1",
+    "ASIANPAINT-Q2FY27-R-p01-2",
+    "ASIANPAINT-Q2FY27-R-p02-1",
+    "ASIANPAINT-Q2FY27-R-p03-1",
+    "ASIANPAINT-Q2FY27-R-p03-2",
+    "ASIANPAINT-Q2FY27-R-p03-3",
+    "ASIANPAINT-Q2FY27-R-p03-4",
+    "ASIANPAINT-Q2FY27-R-p04-1",
+    "ASIANPAINT-Q2FY27-R-p04-2",
+    "ASIANPAINT-Q2FY27-R-p04-3",
+    "ASIANPAINT-Q2FY27-R-p05-1",
+    "ASIANPAINT-Q2FY27-R-p05-2",
+    "ASIANPAINT-Q2FY27-R-p05-3",
+    "ASIANPAINT-Q2FY27-R-p06-1",
+    "ASIANPAINT-Q2FY27-R-p07-1",
+    "ASIANPAINT-Q2FY27-R-p07-2",
+    "ASIANPAINT-Q2FY27-R-p07-3",
+    "ASIANPAINT-Q2FY27-R-p08-1",
+    "ASIANPAINT-Q2FY27-R-p08-2",
+    "ASIANPAINT-Q2FY27-R-p09-1",
+    "ASIANPAINT-Q2FY27-R-p09-2",
+    "ASIANPAINT-Q2FY27-R-p09-3",
+    "ASIANPAINT-Q2FY27-R-p10-1",
+    "ASIANPAINT-Q2FY27-R-p10-2",
+    "ASIANPAINT-Q2FY27-R-p10-3",
+    "ASIANPAINT-Q2FY27-R-p11-1",
+    "ASIANPAINT-Q2FY27-R-p11-2",
+    "ASIANPAINT-Q2FY27-R-p12-1",
+    "ASIANPAINT-Q2FY27-R-p12-2",
+    "ASIANPAINT-Q2FY27-R-p12-3",
+    "ASIANPAINT-Q2FY27-R-p12-4",
+    "ASIANPAINT-Q2FY27-R-p12-5",
+    "ASIANPAINT-Q2FY27-R-p13-1",
+    "ASIANPAINT-Q2FY27-R-p14-1",
+    "ASIANPAINT-Q2FY27-R-p14-2",
+    "ASIANPAINT-Q2FY27-R-p14-3",
+    "ASIANPAINT-Q2FY27-R-p15-1",
+    "ASIANPAINT-Q2FY27-R-p16-1",
+    "ASIANPAINT-Q2FY27-R-p17-1",
+    "ASIANPAINT-Q2FY27-R-p17-2",
+    "ASIANPAINT-Q2FY27-R-p17-3",
+    "ASIANPAINT-Q2FY27-R-p18-1",
+    "ASIANPAINT-Q2FY27-R-p18-2",
+    "ASIANPAINT-Q2FY27-R-p18-3",
+    "ASIANPAINT-Q2FY27-R-p19-1",
+    "ASIANPAINT-Q2FY27-R-p19-2",
+    "ASIANPAINT-Q2FY27-R-p19-3",
+    "ASIANPAINT-Q2FY27-R-p20-1"
+  ],
+  "usage": {
+    "calls": 1,
+    "input_tokens": 32882,
+    "output_tokens": 2442,
+    "llm_seconds": 5.6,
+    "list_price_usd": 0.01597
+  },
+  "wall_seconds": 5.6,
+  "model": "gemini-3.5-flash-lite",
+  "agent_version": "v0"
+}

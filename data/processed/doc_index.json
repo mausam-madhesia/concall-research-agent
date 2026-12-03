@@ -1,0 +1,272 @@
+[
+  {
+    "file": "INFY_Q1FY27_transcript.pdf",
+    "company": "Infosys",
+    "quarter": "Q1FY27",
+    "doc_type": "transcript",
+    "url": "https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q1/documents/transcripts/earningscall.pdf",
+    "company_code": "INFY",
+    "pages": 24
+  },
+  {
+    "file": "INFY_Q1FY27_results.pdf",
+    "company": "Infosys",
+    "quarter": "Q1FY27",
+    "doc_type": "results_press_release",
+    "url": "https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q1/documents/ifrs-inr-press-release.pdf",
+    "company_code": "INFY",
+    "pages": 8
+  },
+  {
+    "file": "INFY_Q1FY27_factsheet.pdf",
+    "company": "Infosys",
+    "quarter": "Q1FY27",
+    "doc_type": "fact_sheet",
+    "url": "https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q1/documents/fact-sheet.pdf",
+    "company_code": "INFY",
+    "pages": 3
+  },
+  {
+    "file": "INFY_Q2FY27_transcript.pdf",
+    "company": "Infosys",
+    "quarter": "Q2FY27",
+    "doc_type": "transcript",
+    "url": "https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q2/documents/transcripts/earningscall.pdf",
+    "company_code": "INFY",
+    "pages": 25
+  },
+  {
+    "file": "INFY_Q2FY27_results.pdf",
+    "company": "Infosys",
+    "quarter": "Q2FY27",
+    "doc_type": "results_press_release",
+    "url": "https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q2/documents/ifrs-inr-press-release.pdf",
+    "company_code": "INFY",
+    "pages": 8
+  },
+  {
+    "file": "INFY_Q2FY27_factsheet.pdf",
+    "company": "Infosys",
+    "quarter": "Q2FY27",
+    "doc_type": "fact_sheet",
+    "url": "https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q2/documents/fact-sheet.pdf",
+    "company_code": "INFY",
+    "pages": 4
+  },
+  {
+    "file": "TCS_Q1FY27_transcript.pdf",
+    "company": "TCS",
+    "quarter": "Q1FY27",
+    "doc_type": "transcript",
+    "url": "https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q1/Management%20Commentary/Transcript%20of%20the%20Q1%202026-27%20Earnings%20Conference%20Call%20held%20on%20Jul%209,%202026.pdf",
+    "company_code": "TCS",
+    "pages": 24
+  },
+  {
+    "file": "TCS_Q1FY27_results.pdf",
+    "company": "TCS",
+    "quarter": "Q1FY27",
+    "doc_type": "results_press_release",
+    "url": "https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q1/IND%20AS/Press%20Release%20-%20INR.pdf",
+    "company_code": "TCS",
+    "pages": 11
+  },
+  {
+    "file": "TCS_Q1FY27_factsheet.pdf",
+    "company": "TCS",
+    "quarter": "Q1FY27",
+    "doc_type": "fact_sheet",
+    "url": "https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q1/Presentations/Q1%202026-27%20Fact%20Sheet.pdf",
+    "company_code": "TCS",
+    "pages": 24
+  },
+  {
+    "file": "TCS_Q2FY27_transcript.pdf",
+    "company": "TCS",
+    "quarter": "Q2FY27",
+    "doc_type": "transcript",
+    "url": "https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q2/Management%20Commentary/Transcript%20of%20the%20Q2%202026-27%20Earnings%20Conference%20Call%20held%20on%20Oct%208,%202026.pdf",
+    "company_code": "TCS",
+    "pages": 28
+  },
+  {
+    "file": "TCS_Q2FY27_results.pdf",
+    "company": "TCS",
+    "quarter": "Q2FY27",
+    "doc_type": "results_press_release",
+    "url": "https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q2/IND%20AS/Press%20Release%20-%20INR.pdf",
+    "company_code": "TCS",
+    "pages": 10
+  },
+  {
+    "file": "TCS_Q2FY27_factsheet.pdf",
+    "company": "TCS",
+    "quarter": "Q2FY27",
+    "doc_type": "fact_sheet",
+    "url": "https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q2/Presentations/Q2%202026-27%20Fact%20Sheet.pdf",
+    "company_code": "TCS",
+    "pages": 24
+  },
+  {
+    "file": "HDFCBANK_Q1FY27_transcript.pdf",
+    "company": "HDFC Bank",
+    "quarter": "Q1FY27",
+    "doc_type": "transcript",
+    "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2026-2027/quarter-1/hdfc-bank-earnings-jul18-2026.pdf",
+    "company_code": "HDFCBANK",
+    "pages": 16
+  },
+  {
+    "file": "HDFCBANK_Q1FY27_results.pdf",
+    "company": "HDFC Bank",
+    "quarter": "Q1FY27",
+    "doc_type": "results_press_release",
+    "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2026-2027/quarter-1/press-release-june-2026.pdf",
+    "company_code": "HDFCBANK",
+    "pages": 5
+  },
+  {
+    "file": "HDFCBANK_Q2FY27_transcript.pdf",
+    "company": "HDFC Bank",
+    "quarter": "Q2FY27",
+    "doc_type": "transcript",
+    "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2026-2027/quarter-2/HDFCB-Transcript-Oct17-2026-vF.pdf",
+    "company_code": "HDFCBANK",
+    "pages": 16
+  },
+  {
+    "file": "HDFCBANK_Q2FY27_results.pdf",
+    "company": "HDFC Bank",
+    "quarter": "Q2FY27",
+    "doc_type": "results_press_release",
+    "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2026-2027/quarter-2/press-release-sep-2026.pdf",
+    "company_code": "HDFCBANK",
+    "pages": 6
+  },
+  {
+    "file": "KOTAKBANK_Q1FY27_transcript.pdf",
+    "company": "Kotak Mahindra Bank",
+    "quarter": "Q1FY27",
+    "doc_type": "transcript",
+    "url": "https://www.kotak.bank.in/content/dam/Kotak/investor-relation/Financial-Result/QuarterlyReport/FY-2027/q1/transcript/Q1FY27-Transcript.pdf",
+    "company_code": "KOTAKBANK",
+    "pages": 18
+  },
+  {
+    "file": "KOTAKBANK_Q1FY27_results.pdf",
+    "company": "Kotak Mahindra Bank",
+    "quarter": "Q1FY27",
+    "doc_type": "results_press_release",
+    "url": "https://www.kotak.bank.in/content/dam/Kotak/investor-relation/Financial-Result/QuarterlyReport/FY-2027/q1/PressRelease/Q1-FY27_Press-Release.pdf",
+    "company_code": "KOTAKBANK",
+    "pages": 4
+  },
+  {
+    "file": "KOTAKBANK_Q2FY27_transcript.pdf",
+    "company": "Kotak Mahindra Bank",
+    "quarter": "Q2FY27",
+    "doc_type": "transcript",
+    "url": "https://www.kotak.bank.in/content/dam/Kotak/investor-relation/Financial-Result/QuarterlyReport/FY-2027/q2/Transcript/Q2FY27-Transcript.pdf",
+    "company_code": "KOTAKBANK",
+    "pages": 20
+  },
+  {
+    "file": "KOTAKBANK_Q2FY27_results.pdf",
+    "company": "Kotak Mahindra Bank",
+    "quarter": "Q2FY27",
+    "doc_type": "results_press_release",
+    "url": "https://www.kotak.bank.in/content/dam/Kotak/investor-relation/Financial-Result/QuarterlyReport/FY-2027/q2/PressRelease/Q2FY27-Press-Release.pdf",
+    "company_code": "KOTAKBANK",
+    "pages": 4
+  },
+  {
+    "file": "HUL_Q1FY27_transcript.pdf",
+    "company": "Hindustan Unilever",
+    "quarter": "Q1FY27",
+    "doc_type": "transcript",
+    "url": "https://www.hul.co.in/files/jq26-earnings-call-transcript.pdf",
+    "company_code": "HUL",
+    "pages": 25
+  },
+  {
+    "file": "HUL_Q1FY27_results.pdf",
+    "company": "Hindustan Unilever",
+    "quarter": "Q1FY27",
+    "doc_type": "results_filing",
+    "url": "https://www.hul.co.in/files/hul-jq-26-results.pdf",
+    "company_code": "HUL",
+    "pages": 30
+  },
+  {
+    "file": "HUL_Q1FY27_presentation.pdf",
+    "company": "Hindustan Unilever",
+    "quarter": "Q1FY27",
+    "doc_type": "results_presentation",
+    "url": "https://www.hul.co.in/files/hul-jq-26-results-presentation.pdf",
+    "company_code": "HUL",
+    "pages": 18
+  },
+  {
+    "file": "HUL_Q2FY27_transcript.pdf",
+    "company": "Hindustan Unilever",
+    "quarter": "Q2FY27",
+    "doc_type": "transcript",
+    "url": "https://www.hul.co.in/files/hul-sq-26-earnings-call-transcript.pdf",
+    "company_code": "HUL",
+    "pages": 25
+  },
+  {
+    "file": "HUL_Q2FY27_results.pdf",
+    "company": "Hindustan Unilever",
+    "quarter": "Q2FY27",
+    "doc_type": "results_filing",
+    "url": "https://www.hul.co.in/files/hul-sq-26-results.pdf",
+    "company_code": "HUL",
+    "pages": 35
+  },
+  {
+    "file": "HUL_Q2FY27_presentation.pdf",
+    "company": "Hindustan Unilever",
+    "quarter": "Q2FY27",
+    "doc_type": "results_presentation",
+    "url": "https://www.hul.co.in/files/hul-sq-26-results-presentation.pdf",
+    "company_code": "HUL",
+    "pages": 19
+  },
+  {
+    "file": "ASIANPAINT_Q1FY27_transcript.pdf",
+    "company": "Asian Paints",
+    "quarter": "Q1FY27",
+    "doc_type": "transcript",
+    "url": "https://www.asianpaints.com/content/dam/asianpaints/website/secondary-navigation/investors/financial-results-2/2026-2027/Q1/Earnings-Conference-Call-Transcript-Q1-FY2027.pdf",
+    "company_code": "ASIANPAINT",
+    "pages": 25
+  },
+  {
+    "file": "ASIANPAINT_Q1FY27_results.pdf",
+    "company": "Asian Paints",
+    "quarter": "Q1FY27",
+    "doc_type": "results_filing",
+    "url": "https://www.asianpaints.com/content/dam/asianpaints/website/secondary-navigation/investors/financial-results-2/2026-2027/Q1/APL-Q1FY27-Results.pdf",
+    "company_code": "ASIANPAINT",
+    "pages": 13
+  },
+  {
+    "file": "ASIANPAINT_Q2FY27_transcript.pdf",
+    "company": "Asian Paints",
+    "quarter": "Q2FY27",
+    "doc_type": "transcript",
+    "url": "https://www.asianpaints.com/content/dam/asianpaints/website/secondary-navigation/investors/financial-results-2/2026-2027/Q2/Earnings-Conference-Call-Transcript-Q2-and-H1-FY2027.pdf",
+    "company_code": "ASIANPAINT",
+    "pages": 33
+  },
+  {
+    "file": "ASIANPAINT_Q2FY27_results.pdf",
+    "company": "Asian Paints",
+    "quarter": "Q2FY27",
+    "doc_type": "results_filing",
+    "url": "https://www.asianpaints.com/content/dam/asianpaints/website/secondary-navigation/investors/financial-results-2/2026-2027/Q2/APL-Q2-and-H1-FY27-Results.pdf",
+    "company_code": "ASIANPAINT",
+    "pages": 20
+  }
+]

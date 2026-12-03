@@ -1,0 +1,6 @@
+.env
+keys.txt
+__pycache__/
+*.pyc
+data/raw/
+outputs/*cache*

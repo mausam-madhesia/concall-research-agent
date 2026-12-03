@@ -1,0 +1,384 @@
+{
+  "note": {
+    "company": "HDFC Bank",
+    "quarter": "Q2FY27",
+    "headline": {
+      "text": "For the quarter ended September 30, 2026, HDFC Bank reported a net revenue of ₹ 484.5 billion and a profit after tax of ₹ 195.1 billion, representing a 4.7% growth over the corresponding quarter of the previous year.",
+      "numbers": [
+        {
+          "metric": "net revenue",
+          "value": 484.5,
+          "unit": "INR billion",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "profit after tax",
+          "value": 195.1,
+          "unit": "INR billion",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "profit after tax growth",
+          "value": 4.7,
+          "unit": "%",
+          "period": "Q2FY27"
+        }
+      ],
+      "source_ids": [
+        "HDFCBANK-Q2FY27-R-p01-1",
+        "HDFCBANK-Q2FY27-R-p02-1"
+      ]
+    },
+    "guidance": [],
+    "margins": [
+      {
+        "text": "Net interest margin was at 3.16% on total assets and 3.32% based on interest earning assets for the quarter ended September 30, 2026.",
+        "numbers": [
+          {
+            "metric": "net interest margin on total assets",
+            "value": 3.16,
+            "unit": "%",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "net interest margin on interest earning assets",
+            "value": 3.32,
+            "unit": "%",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q2FY27-R-p01-1"
+        ]
+      },
+      {
+        "text": "The cost-to-income ratio for the quarter ended September 30, 2026 was at 39.1%.",
+        "numbers": [
+          {
+            "metric": "cost-to-income ratio",
+            "value": 39.1,
+            "unit": "%",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q2FY27-R-p02-1"
+        ]
+      }
+    ],
+    "qoq_changes": [
+      {
+        "text": "Gross non-performing assets were at 1.11% of gross advances as on September 30, 2026, compared to 1.17% as on June 30, 2026.",
+        "numbers": [
+          {
+            "metric": "gross non-performing assets",
+            "value": 1.11,
+            "unit": "%",
+            "period": "As of September 30, 2026"
+          },
+          {
+            "metric": "gross non-performing assets",
+            "value": 1.17,
+            "unit": "%",
+            "period": "As of June 30, 2026"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q2FY27-R-p03-2"
+        ]
+      },
+      {
+        "text": "Average deposits grew by 5.1% quarter-on-quarter to ₹ 31,664 billion for the September 2026 quarter from ₹ 30,115 billion for the June 2026 quarter.",
+        "numbers": [
+          {
+            "metric": "average deposits quarter-on-quarter growth",
+            "value": 5.1,
+            "unit": "%",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "average deposits",
+            "value": 31664.0,
+            "unit": "INR billion",
+            "period": "September 2026 quarter"
+          },
+          {
+            "metric": "average deposits",
+            "value": 30115.0,
+            "unit": "INR billion",
+            "period": "June 2026 quarter"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q2FY27-R-p02-1"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "text": "Total credit cost ratio was at 0.44% for the quarter ended September 30, 2026, up from 0.40% in the previous quarter.",
+        "numbers": [
+          {
+            "metric": "total credit cost ratio",
+            "value": 0.44,
+            "unit": "%",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "total credit cost ratio",
+            "value": 0.4,
+            "unit": "%",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q2FY27-R-p01-2",
+          "HDFCBANK-Q1FY27-R-p02-1"
+        ]
+      }
+    ],
+    "management_tone": {
+      "label": "cautiously positive",
+      "rationale": {
+        "text": "Management noted that GDP growth has been better than anticipated, supported by robust retail consumption, strong e-way bill and cargo activity, and improving momentum in deposit and retail asset growth, while acknowledging the need to navigate evolving macroeconomic dynamics with prudence and discipline.",
+        "numbers": [],
+        "source_ids": [
+          "HDFCBANK-Q2FY27-T-003",
+          "HDFCBANK-Q2FY27-T-013"
+        ]
+      }
+    }
+  },
+  "markdown": "# HDFC Bank — Q2FY27 research note\n\n**Headline.** For the quarter ended September 30, 2026, HDFC Bank reported a net revenue of ₹ 484.5 billion and a profit after tax of ₹ 195.1 billion, representing a 4.7% growth over the corresponding quarter of the previous year.\n<sub>sources: HDFCBANK-Q2FY27-R-p01-1, HDFCBANK-Q2FY27-R-p02-1</sub>\n\n## Guidance\n\n## Margins\n- Net interest margin was at 3.16% on total assets and 3.32% based on interest earning assets for the quarter ended September 30, 2026.  \n  <sub>sources: HDFCBANK-Q2FY27-R-p01-1</sub>\n- The cost-to-income ratio for the quarter ended September 30, 2026 was at 39.1%.  \n  <sub>sources: HDFCBANK-Q2FY27-R-p02-1</sub>\n\n## Quarter-on-quarter changes\n- Gross non-performing assets were at 1.11% of gross advances as on September 30, 2026, compared to 1.17% as on June 30, 2026.  \n  <sub>sources: HDFCBANK-Q2FY27-R-p03-2</sub>\n- Average deposits grew by 5.1% quarter-on-quarter to ₹ 31,664 billion for the September 2026 quarter from ₹ 30,115 billion for the June 2026 quarter.  \n  <sub>sources: HDFCBANK-Q2FY27-R-p02-1</sub>\n\n## Risks\n- Total credit cost ratio was at 0.44% for the quarter ended September 30, 2026, up from 0.40% in the previous quarter.  \n  <sub>sources: HDFCBANK-Q2FY27-R-p01-2, HDFCBANK-Q1FY27-R-p02-1</sub>\n\n## Management tone\n**cautiously positive** — Management noted that GDP growth has been better than anticipated, supported by robust retail consumption, strong e-way bill and cargo activity, and improving momentum in deposit and retail asset growth, while acknowledging the need to navigate evolving macroeconomic dynamics with prudence and discipline.\n<sub>sources: HDFCBANK-Q2FY27-T-003, HDFCBANK-Q2FY27-T-013</sub>",
+  "trace": [
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "Net Interest Margin NIM Gross NPA Net NPA Credit cost Advance Deposit",
+        "company": "HDFCBANK",
+        "quarter": "Q2FY27"
+      },
+      "returned": [
+        "HDFCBANK-Q2FY27-R-p01-1",
+        "HDFCBANK-Q2FY27-R-p01-2",
+        "HDFCBANK-Q2FY27-R-p04-1",
+        "HDFCBANK-Q2FY27-R-p03-2"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "Net Interest Margin NIM Gross NPA Net NPA Credit cost Advance Deposit Profit after tax PAT",
+        "quarter": "Q1FY27",
+        "company": "HDFCBANK"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-R-p02-1",
+        "HDFCBANK-Q1FY27-R-p03-2",
+        "HDFCBANK-Q1FY27-R-p01-1",
+        "HDFCBANK-Q1FY27-R-p01-2"
+      ]
+    },
+    {
+      "step": 2,
+      "tool": "get_metric",
+      "args": {
+        "company": "HDFCBANK",
+        "metric_query": "PAT net profit Q2FY27",
+        "quarter": "Q2FY27"
+      },
+      "returned": [
+        "HDFCBANK-Q2FY27-R-p02-1",
+        "HDFCBANK-Q2FY27-R-p03-2",
+        "HDFCBANK-Q2FY27-R-p02-2",
+        "HDFCBANK-Q2FY27-R-p01-1"
+      ]
+    },
+    {
+      "step": 3,
+      "tool": "compare_quarters",
+      "args": {
+        "metric": "PAT",
+        "unit": "INR cr",
+        "previous_value": 190.6,
+        "current_value": 195.1
+      },
+      "returned": {
+        "metric": "PAT",
+        "previous": 190.6,
+        "current": 195.1,
+        "unit": "INR cr",
+        "absolute_change": 4.5,
+        "pct_change": 2.36,
+        "direction": "up"
+      }
+    },
+    {
+      "step": 4,
+      "tool": "compare_quarters",
+      "args": {
+        "current_value": 346.2,
+        "unit": "INR cr",
+        "previous_value": 335.3,
+        "metric": "Net Interest Income (NII)"
+      },
+      "returned": {
+        "metric": "Net Interest Income (NII)",
+        "previous": 335.3,
+        "current": 346.2,
+        "unit": "INR cr",
+        "absolute_change": 10.9,
+        "pct_change": 3.25,
+        "direction": "up"
+      }
+    },
+    {
+      "step": 5,
+      "tool": "compare_quarters",
+      "args": {
+        "unit": "%",
+        "previous_value": 3.26,
+        "current_value": 3.16,
+        "metric": "NIM on total assets"
+      },
+      "returned": {
+        "metric": "NIM on total assets",
+        "previous": 3.26,
+        "current": 3.16,
+        "unit": "%",
+        "absolute_change": -0.1,
+        "change_bps": -10.0,
+        "note": "For % metrics, change is in percentage points / basis points, not % growth.",
+        "direction": "down"
+      }
+    },
+    {
+      "step": 6,
+      "tool": "compare_quarters",
+      "args": {
+        "previous_value": 1.17,
+        "current_value": 1.11,
+        "unit": "%",
+        "metric": "Gross NPA ratio"
+      },
+      "returned": {
+        "metric": "Gross NPA ratio",
+        "previous": 1.17,
+        "current": 1.11,
+        "unit": "%",
+        "absolute_change": -0.06,
+        "change_bps": -6.0,
+        "note": "For % metrics, change is in percentage points / basis points, not % growth.",
+        "direction": "down"
+      }
+    },
+    {
+      "step": 7,
+      "tool": "compare_quarters",
+      "args": {
+        "metric": "Credit cost ratio",
+        "unit": "%",
+        "previous_value": 0.4,
+        "current_value": 0.44
+      },
+      "returned": {
+        "metric": "Credit cost ratio",
+        "previous": 0.4,
+        "current": 0.44,
+        "unit": "%",
+        "absolute_change": 0.04,
+        "change_bps": 4.0,
+        "note": "For % metrics, change is in percentage points / basis points, not % growth.",
+        "direction": "up"
+      }
+    },
+    {
+      "step": 8,
+      "tool": "get_management_remarks",
+      "args": {
+        "quarter": "Q2FY27",
+        "company": "HDFCBANK"
+      },
+      "returned": [
+        "HDFCBANK-Q2FY27-T-002",
+        "HDFCBANK-Q2FY27-T-003",
+        "HDFCBANK-Q2FY27-T-004",
+        "HDFCBANK-Q2FY27-T-005",
+        "HDFCBANK-Q2FY27-T-006",
+        "HDFCBANK-Q2FY27-T-007",
+        "HDFCBANK-Q2FY27-T-008",
+        "HDFCBANK-Q2FY27-T-009",
+        "HDFCBANK-Q2FY27-T-010",
+        "HDFCBANK-Q2FY27-T-011",
+        "HDFCBANK-Q2FY27-T-012",
+        "HDFCBANK-Q2FY27-T-013",
+        "HDFCBANK-Q2FY27-T-014",
+        "HDFCBANK-Q2FY27-T-015"
+      ]
+    },
+    {
+      "step": 9,
+      "tool": "search_transcript",
+      "args": {
+        "quarter": "Q2FY27",
+        "query": "risks asset quality unsecured retail credit card",
+        "speaker_role": "any",
+        "company": "HDFCBANK"
+      },
+      "returned": [
+        "HDFCBANK-Q2FY27-T-007",
+        "HDFCBANK-Q2FY27-T-066",
+        "HDFCBANK-Q2FY27-T-056",
+        "HDFCBANK-Q2FY27-T-005",
+        "HDFCBANK-Q2FY27-T-054",
+        "HDFCBANK-Q2FY27-T-014"
+      ]
+    }
+  ],
+  "evidence_ids": [
+    "HDFCBANK-Q2FY27-R-p01-1",
+    "HDFCBANK-Q2FY27-R-p01-2",
+    "HDFCBANK-Q2FY27-R-p04-1",
+    "HDFCBANK-Q2FY27-R-p03-2",
+    "HDFCBANK-Q1FY27-R-p02-1",
+    "HDFCBANK-Q1FY27-R-p03-2",
+    "HDFCBANK-Q1FY27-R-p01-1",
+    "HDFCBANK-Q1FY27-R-p01-2",
+    "HDFCBANK-Q2FY27-R-p02-1",
+    "HDFCBANK-Q2FY27-R-p02-2",
+    "calc:PAT",
+    "calc:Net Interest Income (NII)",
+    "calc:NIM on total assets",
+    "calc:Gross NPA ratio",
+    "calc:Credit cost ratio",
+    "HDFCBANK-Q2FY27-T-002",
+    "HDFCBANK-Q2FY27-T-003",
+    "HDFCBANK-Q2FY27-T-004",
+    "HDFCBANK-Q2FY27-T-005",
+    "HDFCBANK-Q2FY27-T-006",
+    "HDFCBANK-Q2FY27-T-007",
+    "HDFCBANK-Q2FY27-T-008",
+    "HDFCBANK-Q2FY27-T-009",
+    "HDFCBANK-Q2FY27-T-010",
+    "HDFCBANK-Q2FY27-T-011",
+    "HDFCBANK-Q2FY27-T-012",
+    "HDFCBANK-Q2FY27-T-013",
+    "HDFCBANK-Q2FY27-T-014",
+    "HDFCBANK-Q2FY27-T-015",
+    "HDFCBANK-Q2FY27-T-066",
+    "HDFCBANK-Q2FY27-T-056",
+    "HDFCBANK-Q2FY27-T-054"
+  ],
+  "usage": {
+    "calls": 12,
+    "input_tokens": 75693,
+    "output_tokens": 1946,
+    "llm_seconds": 53.7,
+    "list_price_usd": 0.02757
+  },
+  "wall_seconds": 53.7,
+  "model": "gemini-3.5-flash-lite",
+  "agent_version": "v1"
+}

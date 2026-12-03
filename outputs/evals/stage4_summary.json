@@ -1,0 +1,59 @@
+{
+  "v0": {
+    "claims": 113,
+    "supported": 100,
+    "partial": 10,
+    "unsupported": 3,
+    "contradicted": 0,
+    "hallucination_rate": 0.027,
+    "any_error_rate": 0.115,
+    "citation_errors": 10,
+    "unsupported_content": 3,
+    "content_error_rate": 0.027,
+    "numbers": 186,
+    "number_grounding_rate": 0.9677,
+    "gold_checked": 67,
+    "gold_accuracy": 1.0,
+    "gold_coverage": 0.5417,
+    "flagged_by_section": {
+      "qoq_changes": 1,
+      "management_tone": 7,
+      "guidance": 2,
+      "risks": 2,
+      "margins": 1
+    },
+    "usd_per_note": 0.01211,
+    "median_s": 7.5
+  },
+  "v1": {
+    "claims": 100,
+    "supported": 92,
+    "partial": 5,
+    "unsupported": 3,
+    "contradicted": 0,
+    "hallucination_rate": 0.03,
+    "any_error_rate": 0.08,
+    "citation_errors": 5,
+    "unsupported_content": 3,
+    "content_error_rate": 0.03,
+    "numbers": 184,
+    "number_grounding_rate": 0.9946,
+    "gold_checked": 67,
+    "gold_accuracy": 1.0,
+    "gold_coverage": 0.5417,
+    "flagged_by_section": {
+      "qoq_changes": 2,
+      "management_tone": 5,
+      "margins": 1
+    },
+    "usd_per_note": 0.01433,
+    "median_s": 15.9
+  },
+  "judge_calibration": {
+    "sample": "all 21 judge-flagged claims + 19 random judge-supported claims (seed 7), labelled by hand against the cited text",
+    "agreement": "39/40",
+    "judge_false_flags": 1,
+    "judge_missed_errors_in_supported_sample": 0,
+    "false_flag_example": "v1 TCS Q1FY27 management_tone: judge said 'strong deal wins' unsupported; cited chunk TCS-Q1FY27-T-092 says 'a very strong TCV of US$9.5 billion'"
+  }
+}

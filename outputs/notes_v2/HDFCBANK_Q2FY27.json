@@ -1,0 +1,582 @@
+{
+  "note": {
+    "company": "HDFC Bank",
+    "quarter": "Q2FY27",
+    "headline": {
+      "text": "For the quarter ended September 30, 2026, Net interest income grew by 9.7% to ₹ 346.2 billion, and Profit after tax (PAT) for the quarter was at ₹ 195.1 billion, a growth of 4.7% over the quarter ended September 30, 2025.",
+      "numbers": [
+        {
+          "metric": "net interest income",
+          "value": 346.2,
+          "unit": "billion INR",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "net interest income growth",
+          "value": 9.7,
+          "unit": "%",
+          "period": "Q2FY27 vs Q2FY26"
+        },
+        {
+          "metric": "profit after tax PAT standalone",
+          "value": 195.1,
+          "unit": "billion INR",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "profit after tax PAT standalone growth",
+          "value": 4.7,
+          "unit": "%",
+          "period": "Q2FY27 vs Q2FY26"
+        }
+      ],
+      "source_ids": [
+        "HDFCBANK-Q2FY27-R-p01-1",
+        "HDFCBANK-Q2FY27-R-p02-1"
+      ]
+    },
+    "guidance": [],
+    "margins": [
+      {
+        "text": "Net interest margin was at 3.16% on total assets, and 3.32% based on interest earning assets.",
+        "numbers": [
+          {
+            "metric": "net interest margin NIM",
+            "value": 3.16,
+            "unit": "%",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q2FY27-R-p01-1"
+        ]
+      },
+      {
+        "text": "The cost-to-income ratio for the quarter was at 39.1%.",
+        "numbers": [
+          {
+            "metric": "cost to income ratio",
+            "value": 39.1,
+            "unit": "%",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q2FY27-R-p01-2"
+        ]
+      },
+      {
+        "text": "The total credit cost ratio was at 0.44% for the quarter ended September 30, 2026.",
+        "numbers": [
+          {
+            "metric": "credit cost",
+            "value": 0.44,
+            "unit": "%",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q2FY27-R-p01-2"
+        ]
+      },
+      {
+        "text": "Gross non-performing assets were at 1.11% of gross advances as on September 30, 2026, and Net non-performing assets were at 0.37% of net advances as on September 30, 2026.",
+        "numbers": [
+          {
+            "metric": "gross NPA GNPA",
+            "value": 1.11,
+            "unit": "%",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "net NPA NNPA",
+            "value": 0.37,
+            "unit": "%",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q2FY27-R-p03-2"
+        ]
+      },
+      {
+        "text": "The Bank's total Capital Adequacy Ratio (CAR) as per Basel III guidelines was at 18.9% as on September 30, 2026.",
+        "numbers": [
+          {
+            "metric": "capital adequacy ratio",
+            "value": 18.9,
+            "unit": "%",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q2FY27-R-p03-1"
+        ]
+      }
+    ],
+    "qoq_changes": [
+      {
+        "text": "The Bank's average deposits grew by 5.1% over ₹ 30,115 billion for the June 2026 quarter, and average CASA deposits grew by 1.5% over ₹ 9,570 billion for the June 2026 quarter.",
+        "numbers": [
+          {
+            "metric": "deposits growth",
+            "value": 5.1,
+            "unit": "%",
+            "period": "Q2FY27 vs Q1FY27"
+          },
+          {
+            "metric": "CASA ratio",
+            "value": 1.5,
+            "unit": "%",
+            "period": "Q2FY27 vs Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q2FY27-R-p02-1"
+        ]
+      },
+      {
+        "text": "The Bank's average advances under management grew by a growth of 4.9% over ₹ 30,386 billion for the June 2026 quarter.",
+        "numbers": [
+          {
+            "metric": "advances growth",
+            "value": 4.9,
+            "unit": "%",
+            "period": "Q2FY27 vs Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q2FY27-R-p02-2"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "text": "Management noted that there has been a shortfall in the monsoon, which has not been very uniform given the peninsula as well as Northern India.",
+        "numbers": [],
+        "source_ids": [
+          "HDFCBANK-Q2FY27-T-024"
+        ]
+      }
+    ],
+    "management_tone": {
+      "label": "cautiously positive",
+      "rationale": {
+        "text": "Management expressed a cautiously positive tone, highlighting better-than-anticipated GDP growth, robust retail consumption with strong vehicle sales, and pristine asset quality with a year-on-year reduction in GNPA.",
+        "numbers": [
+          {
+            "metric": "gross NPA GNPA",
+            "value": 1.11,
+            "unit": "%",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q2FY27-T-003",
+          "HDFCBANK-Q2FY27-T-007"
+        ]
+      },
+      "evidence_quotes": [
+        {
+          "chunk_id": "HDFCBANK-Q2FY27-T-003",
+          "quote": "The GDP growth in Q2 FY27 has been better than anticipated and high performance indicators such as industrial production, strong e-way bill, cargo activity, credit growth reflects sustained momentum."
+        },
+        {
+          "chunk_id": "HDFCBANK-Q2FY27-T-003",
+          "quote": "Retail consumption growth has also been robust with passenger vehicles, 2-wheeler sales all growing upwards of 30-plus percentage."
+        },
+        {
+          "chunk_id": "HDFCBANK-Q2FY27-T-007",
+          "quote": "Our asset quality remains pristine, with GNPA at 1.11%, 13 basis points lower than year-on-year."
+        }
+      ]
+    }
+  },
+  "markdown": "# HDFC Bank — Q2FY27 research note\n\n**Headline.** For the quarter ended September 30, 2026, Net interest income grew by 9.7% to ₹ 346.2 billion, and Profit after tax (PAT) for the quarter was at ₹ 195.1 billion, a growth of 4.7% over the quarter ended September 30, 2025.\n<sub>sources: HDFCBANK-Q2FY27-R-p01-1, HDFCBANK-Q2FY27-R-p02-1</sub>\n\n## Guidance\n\n## Margins\n- Net interest margin was at 3.16% on total assets, and 3.32% based on interest earning assets.  \n  <sub>sources: HDFCBANK-Q2FY27-R-p01-1</sub>\n- The cost-to-income ratio for the quarter was at 39.1%.  \n  <sub>sources: HDFCBANK-Q2FY27-R-p01-2</sub>\n- The total credit cost ratio was at 0.44% for the quarter ended September 30, 2026.  \n  <sub>sources: HDFCBANK-Q2FY27-R-p01-2</sub>\n- Gross non-performing assets were at 1.11% of gross advances as on September 30, 2026, and Net non-performing assets were at 0.37% of net advances as on September 30, 2026.  \n  <sub>sources: HDFCBANK-Q2FY27-R-p03-2</sub>\n- The Bank's total Capital Adequacy Ratio (CAR) as per Basel III guidelines was at 18.9% as on September 30, 2026.  \n  <sub>sources: HDFCBANK-Q2FY27-R-p03-1</sub>\n\n## Quarter-on-quarter changes\n- The Bank's average deposits grew by 5.1% over ₹ 30,115 billion for the June 2026 quarter, and average CASA deposits grew by 1.5% over ₹ 9,570 billion for the June 2026 quarter.  \n  <sub>sources: HDFCBANK-Q2FY27-R-p02-1</sub>\n- The Bank's average advances under management grew by a growth of 4.9% over ₹ 30,386 billion for the June 2026 quarter.  \n  <sub>sources: HDFCBANK-Q2FY27-R-p02-2</sub>\n\n## Risks\n- Management noted that there has been a shortfall in the monsoon, which has not been very uniform given the peninsula as well as Northern India.  \n  <sub>sources: HDFCBANK-Q2FY27-T-024</sub>\n\n## Management tone\n**cautiously positive** — Management expressed a cautiously positive tone, highlighting better-than-anticipated GDP growth, robust retail consumption with strong vehicle sales, and pristine asset quality with a year-on-year reduction in GNPA.\n<sub>sources: HDFCBANK-Q2FY27-T-003, HDFCBANK-Q2FY27-T-007</sub>\n> \"The GDP growth in Q2 FY27 has been better than anticipated and high performance indicators such as industrial production, strong e-way bill, cargo activity, credit growth reflects sustained momentum.\" <sub>(HDFCBANK-Q2FY27-T-003)</sub>\n> \"Retail consumption growth has also been robust with passenger vehicles, 2-wheeler sales all growing upwards of 30-plus percentage.\" <sub>(HDFCBANK-Q2FY27-T-003)</sub>\n> \"Our asset quality remains pristine, with GNPA at 1.11%, 13 basis points lower than year-on-year.\" <sub>(HDFCBANK-Q2FY27-T-007)</sub>",
+  "trace": [
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q2FY27",
+        "company": "HDFCBANK",
+        "metric_query": "Net Interest Income"
+      },
+      "returned": [
+        "HDFCBANK-Q2FY27-R-p01-1",
+        "HDFCBANK-Q2FY27-R-p03-1",
+        "HDFCBANK-Q2FY27-R-p05-3",
+        "HDFCBANK-Q2FY27-R-p06-2"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "Net Interest Income",
+        "quarter": "Q1FY27",
+        "company": "HDFCBANK"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-R-p01-1",
+        "HDFCBANK-Q1FY27-R-p01-2",
+        "HDFCBANK-Q1FY27-R-p05-3",
+        "HDFCBANK-Q1FY27-R-p05-4"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q2FY27",
+        "metric_query": "NIM",
+        "company": "HDFCBANK"
+      },
+      "returned": [
+        "HDFCBANK-Q2FY27-R-p01-1",
+        "HDFCBANK-Q2FY27-R-p01-2",
+        "HDFCBANK-Q2FY27-R-p02-1",
+        "HDFCBANK-Q2FY27-R-p02-2"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "NIM",
+        "company": "HDFCBANK",
+        "quarter": "Q1FY27"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-R-p01-1",
+        "HDFCBANK-Q1FY27-R-p01-2",
+        "HDFCBANK-Q1FY27-R-p02-1",
+        "HDFCBANK-Q1FY27-R-p02-2"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q2FY27",
+        "metric_query": "Profit after tax PAT",
+        "company": "HDFCBANK"
+      },
+      "returned": [
+        "HDFCBANK-Q2FY27-R-p02-1",
+        "HDFCBANK-Q2FY27-R-p04-3",
+        "HDFCBANK-Q2FY27-R-p04-2",
+        "HDFCBANK-Q2FY27-R-p04-1"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q1FY27",
+        "company": "HDFCBANK",
+        "metric_query": "Profit after tax PAT"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-R-p02-1",
+        "HDFCBANK-Q1FY27-R-p04-2",
+        "HDFCBANK-Q1FY27-R-p04-1",
+        "HDFCBANK-Q1FY27-R-p03-2"
+      ]
+    },
+    {
+      "step": 2,
+      "tool": "get_metric",
+      "args": {
+        "company": "HDFCBANK",
+        "quarter": "Q2FY27",
+        "metric_query": "consolidated profit after tax"
+      },
+      "returned": [
+        "HDFCBANK-Q2FY27-R-p05-1",
+        "HDFCBANK-Q2FY27-R-p04-3",
+        "HDFCBANK-Q2FY27-R-p04-2",
+        "HDFCBANK-Q2FY27-R-p04-1"
+      ]
+    },
+    {
+      "step": 2,
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "consolidated profit after tax",
+        "company": "HDFCBANK",
+        "quarter": "Q1FY27"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-R-p04-2",
+        "HDFCBANK-Q1FY27-R-p04-1",
+        "HDFCBANK-Q1FY27-R-p02-1",
+        "HDFCBANK-Q1FY27-R-p03-2"
+      ]
+    },
+    {
+      "step": 2,
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "cost to income ratio",
+        "company": "HDFCBANK",
+        "quarter": "Q2FY27"
+      },
+      "returned": [
+        "HDFCBANK-Q2FY27-R-p01-2",
+        "HDFCBANK-Q2FY27-R-p03-1",
+        "HDFCBANK-Q2FY27-R-p05-2",
+        "HDFCBANK-Q2FY27-R-p01-1"
+      ]
+    },
+    {
+      "step": 2,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q1FY27",
+        "company": "HDFCBANK",
+        "metric_query": "cost to income ratio"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-R-p01-2",
+        "HDFCBANK-Q1FY27-R-p02-1",
+        "HDFCBANK-Q1FY27-R-p05-2",
+        "HDFCBANK-Q1FY27-R-p03-1"
+      ]
+    },
+    {
+      "step": 2,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q2FY27",
+        "company": "HDFCBANK",
+        "metric_query": "credit cost"
+      },
+      "returned": [
+        "HDFCBANK-Q2FY27-R-p01-2",
+        "HDFCBANK-Q2FY27-R-p05-2",
+        "HDFCBANK-Q2FY27-R-p01-1",
+        "HDFCBANK-Q2FY27-R-p02-1"
+      ]
+    },
+    {
+      "step": 3,
+      "tool": "get_metric",
+      "args": {
+        "company": "HDFCBANK",
+        "quarter": "Q2FY27",
+        "metric_query": "Gross non-performing assets GNPA"
+      },
+      "returned": [
+        "HDFCBANK-Q2FY27-R-p03-2",
+        "HDFCBANK-Q2FY27-R-p05-2",
+        "HDFCBANK-Q2FY27-R-p04-1",
+        "HDFCBANK-Q2FY27-R-p01-1"
+      ]
+    },
+    {
+      "step": 3,
+      "tool": "get_metric",
+      "args": {
+        "company": "HDFCBANK",
+        "metric_query": "Gross non-performing assets GNPA",
+        "quarter": "Q1FY27"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-R-p03-2",
+        "HDFCBANK-Q1FY27-R-p05-2",
+        "HDFCBANK-Q1FY27-R-p01-2",
+        "HDFCBANK-Q1FY27-R-p04-1"
+      ]
+    },
+    {
+      "step": 3,
+      "tool": "get_metric",
+      "args": {
+        "company": "HDFCBANK",
+        "metric_query": "Net non-performing assets NNPA",
+        "quarter": "Q2FY27"
+      },
+      "returned": [
+        "HDFCBANK-Q2FY27-R-p03-2",
+        "HDFCBANK-Q2FY27-R-p05-2",
+        "HDFCBANK-Q2FY27-R-p01-1",
+        "HDFCBANK-Q2FY27-R-p04-1"
+      ]
+    },
+    {
+      "step": 3,
+      "tool": "get_metric",
+      "args": {
+        "company": "HDFCBANK",
+        "quarter": "Q1FY27",
+        "metric_query": "Net non-performing assets NNPA"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-R-p03-2",
+        "HDFCBANK-Q1FY27-R-p05-2",
+        "HDFCBANK-Q1FY27-R-p01-2",
+        "HDFCBANK-Q1FY27-R-p01-1"
+      ]
+    },
+    {
+      "step": 3,
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "CASA ratio",
+        "company": "HDFCBANK",
+        "quarter": "Q2FY27"
+      },
+      "returned": [
+        "HDFCBANK-Q2FY27-R-p01-2",
+        "HDFCBANK-Q2FY27-R-p02-2",
+        "HDFCBANK-Q2FY27-R-p03-1",
+        "HDFCBANK-Q2FY27-R-p02-1"
+      ]
+    },
+    {
+      "step": 4,
+      "tool": "get_metric",
+      "args": {
+        "company": "HDFCBANK",
+        "quarter": "Q2FY27",
+        "metric_query": "Capital adequacy ratio Total CAR"
+      },
+      "returned": [
+        "HDFCBANK-Q2FY27-R-p03-1",
+        "HDFCBANK-Q2FY27-R-p01-2",
+        "HDFCBANK-Q2FY27-R-p04-1",
+        "HDFCBANK-Q2FY27-R-p05-2"
+      ]
+    },
+    {
+      "step": 4,
+      "tool": "get_metric",
+      "args": {
+        "company": "HDFCBANK",
+        "metric_query": "Capital adequacy ratio Total CAR",
+        "quarter": "Q1FY27"
+      },
+      "returned": [
+        "HDFCBANK-Q1FY27-R-p03-1",
+        "HDFCBANK-Q1FY27-R-p04-1",
+        "HDFCBANK-Q1FY27-R-p05-2",
+        "HDFCBANK-Q1FY27-R-p02-1"
+      ]
+    },
+    {
+      "step": 4,
+      "tool": "search_transcript",
+      "args": {
+        "company": "HDFCBANK",
+        "speaker_role": "management",
+        "query": "guidance outlook",
+        "quarter": "Q2FY27"
+      },
+      "returned": [
+        "HDFCBANK-Q2FY27-T-009",
+        "HDFCBANK-Q2FY27-T-002",
+        "HDFCBANK-Q2FY27-T-003",
+        "HDFCBANK-Q2FY27-T-004",
+        "HDFCBANK-Q2FY27-T-005",
+        "HDFCBANK-Q2FY27-T-006"
+      ]
+    },
+    {
+      "step": 4,
+      "tool": "search_transcript",
+      "args": {
+        "company": "HDFCBANK",
+        "quarter": "Q2FY27",
+        "query": "risks concern outlook",
+        "speaker_role": "any"
+      },
+      "returned": [
+        "HDFCBANK-Q2FY27-T-064",
+        "HDFCBANK-Q2FY27-T-024",
+        "HDFCBANK-Q2FY27-T-009",
+        "HDFCBANK-Q2FY27-T-001",
+        "HDFCBANK-Q2FY27-T-002",
+        "HDFCBANK-Q2FY27-T-003"
+      ]
+    },
+    {
+      "step": 4,
+      "tool": "get_management_remarks",
+      "args": {
+        "company": "HDFCBANK",
+        "quarter": "Q2FY27"
+      },
+      "returned": [
+        "HDFCBANK-Q2FY27-T-002",
+        "HDFCBANK-Q2FY27-T-003",
+        "HDFCBANK-Q2FY27-T-004",
+        "HDFCBANK-Q2FY27-T-005",
+        "HDFCBANK-Q2FY27-T-006",
+        "HDFCBANK-Q2FY27-T-007",
+        "HDFCBANK-Q2FY27-T-008",
+        "HDFCBANK-Q2FY27-T-009",
+        "HDFCBANK-Q2FY27-T-010",
+        "HDFCBANK-Q2FY27-T-011",
+        "HDFCBANK-Q2FY27-T-012",
+        "HDFCBANK-Q2FY27-T-013",
+        "HDFCBANK-Q2FY27-T-014",
+        "HDFCBANK-Q2FY27-T-015"
+      ]
+    }
+  ],
+  "evidence_ids": [
+    "HDFCBANK-Q2FY27-R-p01-1",
+    "HDFCBANK-Q2FY27-R-p03-1",
+    "HDFCBANK-Q2FY27-R-p05-3",
+    "HDFCBANK-Q2FY27-R-p06-2",
+    "HDFCBANK-Q1FY27-R-p01-1",
+    "HDFCBANK-Q1FY27-R-p01-2",
+    "HDFCBANK-Q1FY27-R-p05-3",
+    "HDFCBANK-Q1FY27-R-p05-4",
+    "HDFCBANK-Q2FY27-R-p01-2",
+    "HDFCBANK-Q2FY27-R-p02-1",
+    "HDFCBANK-Q2FY27-R-p02-2",
+    "HDFCBANK-Q1FY27-R-p02-1",
+    "HDFCBANK-Q1FY27-R-p02-2",
+    "HDFCBANK-Q2FY27-R-p04-3",
+    "HDFCBANK-Q2FY27-R-p04-2",
+    "HDFCBANK-Q2FY27-R-p04-1",
+    "HDFCBANK-Q1FY27-R-p04-2",
+    "HDFCBANK-Q1FY27-R-p04-1",
+    "HDFCBANK-Q1FY27-R-p03-2",
+    "HDFCBANK-Q2FY27-R-p05-1",
+    "HDFCBANK-Q2FY27-R-p05-2",
+    "HDFCBANK-Q1FY27-R-p05-2",
+    "HDFCBANK-Q1FY27-R-p03-1",
+    "HDFCBANK-Q2FY27-R-p03-2",
+    "HDFCBANK-Q2FY27-T-009",
+    "HDFCBANK-Q2FY27-T-002",
+    "HDFCBANK-Q2FY27-T-003",
+    "HDFCBANK-Q2FY27-T-004",
+    "HDFCBANK-Q2FY27-T-005",
+    "HDFCBANK-Q2FY27-T-006",
+    "HDFCBANK-Q2FY27-T-064",
+    "HDFCBANK-Q2FY27-T-024",
+    "HDFCBANK-Q2FY27-T-001",
+    "HDFCBANK-Q2FY27-T-007",
+    "HDFCBANK-Q2FY27-T-008",
+    "HDFCBANK-Q2FY27-T-010",
+    "HDFCBANK-Q2FY27-T-011",
+    "HDFCBANK-Q2FY27-T-012",
+    "HDFCBANK-Q2FY27-T-013",
+    "HDFCBANK-Q2FY27-T-014",
+    "HDFCBANK-Q2FY27-T-015"
+  ],
+  "repair_log": [],
+  "usage": {
+    "calls": 7,
+    "input_tokens": 110446,
+    "output_tokens": 2838,
+    "llm_seconds": 27.8,
+    "list_price_usd": 0.04023
+  },
+  "wall_seconds": 27.8,
+  "model": "gemini-3.5-flash-lite",
+  "agent_version": "v2"
+}

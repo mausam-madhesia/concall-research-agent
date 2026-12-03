@@ -1,0 +1,38 @@
+# Data sources
+
+All documents are public filings downloaded on 3 Dec 2026 from each company's own investor-relations website.
+Quarter = Indian fiscal year (Q1 FY27 = Apr–Jun 2026, Q2 FY27 = Jul–Sep 2026). The date is the earnings call / results release date, as printed in the document itself.
+ICICI Bank was the original second bank; its results page returned server errors on 3 Dec 2026, so Kotak Mahindra Bank replaced it.
+
+| File | Company | Quarter | Type | Call / release date | SHA-256 (first 12) | Source URL |
+|---|---|---|---|---|---|---|
+| INFY_Q1FY27_transcript.pdf | Infosys | Q1FY27 | transcript | 23 Jul 2026 | `a7be1c05b4f5` | [link](https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q1/documents/transcripts/earningscall.pdf) |
+| INFY_Q1FY27_results.pdf | Infosys | Q1FY27 | results_press_release | 23 Jul 2026 | `417a69774f09` | [link](https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q1/documents/ifrs-inr-press-release.pdf) |
+| INFY_Q1FY27_factsheet.pdf | Infosys | Q1FY27 | fact_sheet | 23 Jul 2026 | `310ec0c7b5ea` | [link](https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q1/documents/fact-sheet.pdf) |
+| INFY_Q2FY27_transcript.pdf | Infosys | Q2FY27 | transcript | 23 Oct 2026 | `20038fc7761c` | [link](https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q2/documents/transcripts/earningscall.pdf) |
+| INFY_Q2FY27_results.pdf | Infosys | Q2FY27 | results_press_release | 23 Oct 2026 | `daa1e9630414` | [link](https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q2/documents/ifrs-inr-press-release.pdf) |
+| INFY_Q2FY27_factsheet.pdf | Infosys | Q2FY27 | fact_sheet | 23 Oct 2026 | `f1747a54c5f8` | [link](https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q2/documents/fact-sheet.pdf) |
+| TCS_Q1FY27_transcript.pdf | TCS | Q1FY27 | transcript | 9 Jul 2026 | `89eeeb8cbb13` | [link](https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q1/Management%20Commentary/Transcript%20of%20the%20Q1%202026-27%20Earnings%20Conference%20Call%20held%20on%20Jul%209,%202026.pdf) |
+| TCS_Q1FY27_results.pdf | TCS | Q1FY27 | results_press_release | 9 Jul 2026 | `80ce98d2c228` | [link](https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q1/IND%20AS/Press%20Release%20-%20INR.pdf) |
+| TCS_Q1FY27_factsheet.pdf | TCS | Q1FY27 | fact_sheet | 9 Jul 2026 | `2cb4d08de3aa` | [link](https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q1/Presentations/Q1%202026-27%20Fact%20Sheet.pdf) |
+| TCS_Q2FY27_transcript.pdf | TCS | Q2FY27 | transcript | 8 Oct 2026 | `6aace3adfc0b` | [link](https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q2/Management%20Commentary/Transcript%20of%20the%20Q2%202026-27%20Earnings%20Conference%20Call%20held%20on%20Oct%208,%202026.pdf) |
+| TCS_Q2FY27_results.pdf | TCS | Q2FY27 | results_press_release | 8 Oct 2026 | `eb85ca37e8eb` | [link](https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q2/IND%20AS/Press%20Release%20-%20INR.pdf) |
+| TCS_Q2FY27_factsheet.pdf | TCS | Q2FY27 | fact_sheet | 8 Oct 2026 | `36ce5157cf2f` | [link](https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q2/Presentations/Q2%202026-27%20Fact%20Sheet.pdf) |
+| HDFCBANK_Q1FY27_transcript.pdf | HDFC Bank | Q1FY27 | transcript | 18 Jul 2026 | `80be1ce802f4` | [link](https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2026-2027/quarter-1/hdfc-bank-earnings-jul18-2026.pdf) |
+| HDFCBANK_Q1FY27_results.pdf | HDFC Bank | Q1FY27 | results_press_release | 18 Jul 2026 | `3f8acd5bf3bf` | [link](https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2026-2027/quarter-1/press-release-june-2026.pdf) |
+| HDFCBANK_Q2FY27_transcript.pdf | HDFC Bank | Q2FY27 | transcript | 17 Oct 2026 | `cb41b74ecaa0` | [link](https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2026-2027/quarter-2/HDFCB-Transcript-Oct17-2026-vF.pdf) |
+| HDFCBANK_Q2FY27_results.pdf | HDFC Bank | Q2FY27 | results_press_release | 17 Oct 2026 | `f98c9279d2f5` | [link](https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2026-2027/quarter-2/press-release-sep-2026.pdf) |
+| KOTAKBANK_Q1FY27_transcript.pdf | Kotak Mahindra Bank | Q1FY27 | transcript | 18 Jul 2026 | `4f605a1de398` | [link](https://www.kotak.bank.in/content/dam/Kotak/investor-relation/Financial-Result/QuarterlyReport/FY-2027/q1/transcript/Q1FY27-Transcript.pdf) |
+| KOTAKBANK_Q1FY27_results.pdf | Kotak Mahindra Bank | Q1FY27 | results_press_release | 18 Jul 2026 | `54adb21b7e35` | [link](https://www.kotak.bank.in/content/dam/Kotak/investor-relation/Financial-Result/QuarterlyReport/FY-2027/q1/PressRelease/Q1-FY27_Press-Release.pdf) |
+| KOTAKBANK_Q2FY27_transcript.pdf | Kotak Mahindra Bank | Q2FY27 | transcript | 24 Oct 2026 | `e4e2977b94c1` | [link](https://www.kotak.bank.in/content/dam/Kotak/investor-relation/Financial-Result/QuarterlyReport/FY-2027/q2/Transcript/Q2FY27-Transcript.pdf) |
+| KOTAKBANK_Q2FY27_results.pdf | Kotak Mahindra Bank | Q2FY27 | results_press_release | 24 Oct 2026 | `2ead06de6baa` | [link](https://www.kotak.bank.in/content/dam/Kotak/investor-relation/Financial-Result/QuarterlyReport/FY-2027/q2/PressRelease/Q2FY27-Press-Release.pdf) |
+| HUL_Q1FY27_transcript.pdf | Hindustan Unilever | Q1FY27 | transcript | 28 Jul 2026 | `a4bf4c1a0259` | [link](https://www.hul.co.in/files/jq26-earnings-call-transcript.pdf) |
+| HUL_Q1FY27_results.pdf | Hindustan Unilever | Q1FY27 | results_filing | 28 Jul 2026 | `707e215f1d49` | [link](https://www.hul.co.in/files/hul-jq-26-results.pdf) |
+| HUL_Q1FY27_presentation.pdf | Hindustan Unilever | Q1FY27 | results_presentation | 28 Jul 2026 | `e5d2de83d362` | [link](https://www.hul.co.in/files/hul-jq-26-results-presentation.pdf) |
+| HUL_Q2FY27_transcript.pdf | Hindustan Unilever | Q2FY27 | transcript | 28 Oct 2026 | `0775024bbb90` | [link](https://www.hul.co.in/files/hul-sq-26-earnings-call-transcript.pdf) |
+| HUL_Q2FY27_results.pdf | Hindustan Unilever | Q2FY27 | results_filing | 28 Oct 2026 | `287b875db757` | [link](https://www.hul.co.in/files/hul-sq-26-results.pdf) |
+| HUL_Q2FY27_presentation.pdf | Hindustan Unilever | Q2FY27 | results_presentation | 28 Oct 2026 | `f45e70a5b478` | [link](https://www.hul.co.in/files/hul-sq-26-results-presentation.pdf) |
+| ASIANPAINT_Q1FY27_transcript.pdf | Asian Paints | Q1FY27 | transcript | 29 Jul 2026 | `38d5d9eac50f` | [link](https://www.asianpaints.com/content/dam/asianpaints/website/secondary-navigation/investors/financial-results-2/2026-2027/Q1/Earnings-Conference-Call-Transcript-Q1-FY2027.pdf) |
+| ASIANPAINT_Q1FY27_results.pdf | Asian Paints | Q1FY27 | results_filing | 29 Jul 2026 | `3b11c119e70e` | [link](https://www.asianpaints.com/content/dam/asianpaints/website/secondary-navigation/investors/financial-results-2/2026-2027/Q1/APL-Q1FY27-Results.pdf) |
+| ASIANPAINT_Q2FY27_transcript.pdf | Asian Paints | Q2FY27 | transcript | 29 Oct 2026 | `3ba66446a353` | [link](https://www.asianpaints.com/content/dam/asianpaints/website/secondary-navigation/investors/financial-results-2/2026-2027/Q2/Earnings-Conference-Call-Transcript-Q2-and-H1-FY2027.pdf) |
+| ASIANPAINT_Q2FY27_results.pdf | Asian Paints | Q2FY27 | results_filing | 29 Oct 2026 | `380ef3db627e` | [link](https://www.asianpaints.com/content/dam/asianpaints/website/secondary-navigation/investors/financial-results-2/2026-2027/Q2/APL-Q2-and-H1-FY27-Results.pdf) |

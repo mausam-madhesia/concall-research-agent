@@ -1,0 +1,323 @@
+{
+  "note": {
+    "company": "HDFC Bank",
+    "quarter": "Q2FY27",
+    "headline": {
+      "text": "For the quarter ended September 30, 2026, HDFC Bank reported total net revenue of 484.5 billion rupees and a net profit after tax of 195.1 billion rupees, representing a 4.7% growth over the corresponding quarter of the previous year.",
+      "numbers": [
+        {
+          "metric": "net revenue",
+          "value": 484.5,
+          "unit": "billion rupees",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "profit after tax",
+          "value": 195.1,
+          "unit": "billion rupees",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "profit after tax growth",
+          "value": 4.7,
+          "unit": "percent",
+          "period": "Q2FY27"
+        }
+      ],
+      "source_ids": [
+        "HDFCBANK-Q2FY27-R-p01-1",
+        "HDFCBANK-Q2FY27-R-p02-1"
+      ]
+    },
+    "guidance": [
+      {
+        "text": "Management noted that the bank prefers to operate its Liquidity Coverage Ratio (LCR) between 110% and 120%, with a target around 115% to support ongoing credit expansion.",
+        "numbers": [
+          {
+            "metric": "liquidity coverage ratio lower bound",
+            "value": 110.0,
+            "unit": "percent",
+            "period": "target"
+          },
+          {
+            "metric": "liquidity coverage ratio upper bound",
+            "value": 120.0,
+            "unit": "percent",
+            "period": "target"
+          },
+          {
+            "metric": "liquidity coverage ratio target",
+            "value": 115.0,
+            "unit": "percent",
+            "period": "target"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q2FY27-T-091"
+        ]
+      }
+    ],
+    "margins": [
+      {
+        "text": "For the quarter ended September 30, 2026, the net interest margin was reported at 3.16% on total assets and 3.32% based on interest-earning assets.",
+        "numbers": [
+          {
+            "metric": "net interest margin on total assets",
+            "value": 3.16,
+            "unit": "percent",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "net interest margin on interest earning assets",
+            "value": 3.32,
+            "unit": "percent",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q2FY27-R-p01-1"
+        ]
+      },
+      {
+        "text": "The cost-to-income ratio for the quarter ended September 30, 2026 stood at 39.1%.",
+        "numbers": [
+          {
+            "metric": "cost to income ratio",
+            "value": 39.1,
+            "unit": "percent",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q2FY27-R-p02-1"
+        ]
+      }
+    ],
+    "qoq_changes": [
+      {
+        "text": "Average deposits grew by 5.1% quarter-on-quarter to reach 31,664 billion rupees for the September 2026 quarter compared to 30,115 billion rupees in the June 2026 quarter.",
+        "numbers": [
+          {
+            "metric": "average deposits sequential growth",
+            "value": 5.1,
+            "unit": "percent",
+            "period": "Q2FY27 vs Q1FY27"
+          },
+          {
+            "metric": "average deposits",
+            "value": 31664.0,
+            "unit": "billion rupees",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "average deposits",
+            "value": 30115.0,
+            "unit": "billion rupees",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q2FY27-R-p02-1"
+        ]
+      },
+      {
+        "text": "Average CASA deposits grew by 1.5% sequentially from 9,570 billion rupees in the June 2026 quarter to 9,712 billion rupees in the September 2026 quarter.",
+        "numbers": [
+          {
+            "metric": "average CASA deposits sequential growth",
+            "value": 1.5,
+            "unit": "percent",
+            "period": "Q2FY27 vs Q1FY27"
+          },
+          {
+            "metric": "average CASA deposits",
+            "value": 9570.0,
+            "unit": "billion rupees",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "average CASA deposits",
+            "value": 9712.0,
+            "unit": "billion rupees",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q2FY27-R-p02-1"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "text": "Gross non-performing assets (GNPA) stood at 1.11% of gross advances as of September 30, 2026, or 0.87% excluding NPAs in the agricultural segment.",
+        "numbers": [
+          {
+            "metric": "gross non performing assets ratio",
+            "value": 1.11,
+            "unit": "percent",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "gross non performing assets ratio excluding agriculture",
+            "value": 0.87,
+            "unit": "percent",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "HDFCBANK-Q2FY27-R-p03-2"
+        ]
+      },
+      {
+        "text": "Draft insurance norms proposed by regulators could potentially introduce a high impact on bancassurance commission rates and fee streams.",
+        "numbers": [],
+        "source_ids": [
+          "HDFCBANK-Q2FY27-T-092",
+          "HDFCBANK-Q2FY27-T-094"
+        ]
+      }
+    ],
+    "management_tone": {
+      "label": "cautiously positive",
+      "rationale": {
+        "text": "Management expressed optimism regarding healthy underlying retail momentum, robust economic indicators, and an expected reversal in net interest margins heading into an upward rate cycle, while acknowledging near-term structural funding headwinds.",
+        "numbers": [],
+        "source_ids": [
+          "HDFCBANK-Q2FY27-T-003",
+          "HDFCBANK-Q2FY27-T-010"
+        ]
+      }
+    }
+  },
+  "markdown": "# HDFC Bank — Q2FY27 research note\n\n**Headline.** For the quarter ended September 30, 2026, HDFC Bank reported total net revenue of 484.5 billion rupees and a net profit after tax of 195.1 billion rupees, representing a 4.7% growth over the corresponding quarter of the previous year.\n<sub>sources: HDFCBANK-Q2FY27-R-p01-1, HDFCBANK-Q2FY27-R-p02-1</sub>\n\n## Guidance\n- Management noted that the bank prefers to operate its Liquidity Coverage Ratio (LCR) between 110% and 120%, with a target around 115% to support ongoing credit expansion.  \n  <sub>sources: HDFCBANK-Q2FY27-T-091</sub>\n\n## Margins\n- For the quarter ended September 30, 2026, the net interest margin was reported at 3.16% on total assets and 3.32% based on interest-earning assets.  \n  <sub>sources: HDFCBANK-Q2FY27-R-p01-1</sub>\n- The cost-to-income ratio for the quarter ended September 30, 2026 stood at 39.1%.  \n  <sub>sources: HDFCBANK-Q2FY27-R-p02-1</sub>\n\n## Quarter-on-quarter changes\n- Average deposits grew by 5.1% quarter-on-quarter to reach 31,664 billion rupees for the September 2026 quarter compared to 30,115 billion rupees in the June 2026 quarter.  \n  <sub>sources: HDFCBANK-Q2FY27-R-p02-1</sub>\n- Average CASA deposits grew by 1.5% sequentially from 9,570 billion rupees in the June 2026 quarter to 9,712 billion rupees in the September 2026 quarter.  \n  <sub>sources: HDFCBANK-Q2FY27-R-p02-1</sub>\n\n## Risks\n- Gross non-performing assets (GNPA) stood at 1.11% of gross advances as of September 30, 2026, or 0.87% excluding NPAs in the agricultural segment.  \n  <sub>sources: HDFCBANK-Q2FY27-R-p03-2</sub>\n- Draft insurance norms proposed by regulators could potentially introduce a high impact on bancassurance commission rates and fee streams.  \n  <sub>sources: HDFCBANK-Q2FY27-T-092, HDFCBANK-Q2FY27-T-094</sub>\n\n## Management tone\n**cautiously positive** — Management expressed optimism regarding healthy underlying retail momentum, robust economic indicators, and an expected reversal in net interest margins heading into an upward rate cycle, while acknowledging near-term structural funding headwinds.\n<sub>sources: HDFCBANK-Q2FY27-T-003, HDFCBANK-Q2FY27-T-010</sub>",
+  "trace": [],
+  "evidence_ids": [
+    "HDFCBANK-Q2FY27-T-001",
+    "HDFCBANK-Q2FY27-T-002",
+    "HDFCBANK-Q2FY27-T-003",
+    "HDFCBANK-Q2FY27-T-004",
+    "HDFCBANK-Q2FY27-T-005",
+    "HDFCBANK-Q2FY27-T-006",
+    "HDFCBANK-Q2FY27-T-007",
+    "HDFCBANK-Q2FY27-T-008",
+    "HDFCBANK-Q2FY27-T-009",
+    "HDFCBANK-Q2FY27-T-010",
+    "HDFCBANK-Q2FY27-T-011",
+    "HDFCBANK-Q2FY27-T-012",
+    "HDFCBANK-Q2FY27-T-013",
+    "HDFCBANK-Q2FY27-T-014",
+    "HDFCBANK-Q2FY27-T-015",
+    "HDFCBANK-Q2FY27-T-016",
+    "HDFCBANK-Q2FY27-T-017",
+    "HDFCBANK-Q2FY27-T-018",
+    "HDFCBANK-Q2FY27-T-019",
+    "HDFCBANK-Q2FY27-T-020",
+    "HDFCBANK-Q2FY27-T-021",
+    "HDFCBANK-Q2FY27-T-022",
+    "HDFCBANK-Q2FY27-T-023",
+    "HDFCBANK-Q2FY27-T-024",
+    "HDFCBANK-Q2FY27-T-025",
+    "HDFCBANK-Q2FY27-T-026",
+    "HDFCBANK-Q2FY27-T-027",
+    "HDFCBANK-Q2FY27-T-028",
+    "HDFCBANK-Q2FY27-T-029",
+    "HDFCBANK-Q2FY27-T-030",
+    "HDFCBANK-Q2FY27-T-031",
+    "HDFCBANK-Q2FY27-T-032",
+    "HDFCBANK-Q2FY27-T-033",
+    "HDFCBANK-Q2FY27-T-034",
+    "HDFCBANK-Q2FY27-T-035",
+    "HDFCBANK-Q2FY27-T-036",
+    "HDFCBANK-Q2FY27-T-037",
+    "HDFCBANK-Q2FY27-T-038",
+    "HDFCBANK-Q2FY27-T-039",
+    "HDFCBANK-Q2FY27-T-040",
+    "HDFCBANK-Q2FY27-T-041",
+    "HDFCBANK-Q2FY27-T-042",
+    "HDFCBANK-Q2FY27-T-043",
+    "HDFCBANK-Q2FY27-T-044",
+    "HDFCBANK-Q2FY27-T-045",
+    "HDFCBANK-Q2FY27-T-046",
+    "HDFCBANK-Q2FY27-T-047",
+    "HDFCBANK-Q2FY27-T-048",
+    "HDFCBANK-Q2FY27-T-049",
+    "HDFCBANK-Q2FY27-T-050",
+    "HDFCBANK-Q2FY27-T-051",
+    "HDFCBANK-Q2FY27-T-052",
+    "HDFCBANK-Q2FY27-T-053",
+    "HDFCBANK-Q2FY27-T-054",
+    "HDFCBANK-Q2FY27-T-055",
+    "HDFCBANK-Q2FY27-T-056",
+    "HDFCBANK-Q2FY27-T-057",
+    "HDFCBANK-Q2FY27-T-058",
+    "HDFCBANK-Q2FY27-T-059",
+    "HDFCBANK-Q2FY27-T-060",
+    "HDFCBANK-Q2FY27-T-061",
+    "HDFCBANK-Q2FY27-T-062",
+    "HDFCBANK-Q2FY27-T-063",
+    "HDFCBANK-Q2FY27-T-064",
+    "HDFCBANK-Q2FY27-T-065",
+    "HDFCBANK-Q2FY27-T-066",
+    "HDFCBANK-Q2FY27-T-067",
+    "HDFCBANK-Q2FY27-T-068",
+    "HDFCBANK-Q2FY27-T-069",
+    "HDFCBANK-Q2FY27-T-070",
+    "HDFCBANK-Q2FY27-T-071",
+    "HDFCBANK-Q2FY27-T-072",
+    "HDFCBANK-Q2FY27-T-073",
+    "HDFCBANK-Q2FY27-T-074",
+    "HDFCBANK-Q2FY27-T-075",
+    "HDFCBANK-Q2FY27-T-076",
+    "HDFCBANK-Q2FY27-T-077",
+    "HDFCBANK-Q2FY27-T-078",
+    "HDFCBANK-Q2FY27-T-079",
+    "HDFCBANK-Q2FY27-T-080",
+    "HDFCBANK-Q2FY27-T-081",
+    "HDFCBANK-Q2FY27-T-082",
+    "HDFCBANK-Q2FY27-T-083",
+    "HDFCBANK-Q2FY27-T-084",
+    "HDFCBANK-Q2FY27-T-085",
+    "HDFCBANK-Q2FY27-T-086",
+    "HDFCBANK-Q2FY27-T-087",
+    "HDFCBANK-Q2FY27-T-088",
+    "HDFCBANK-Q2FY27-T-089",
+    "HDFCBANK-Q2FY27-T-090",
+    "HDFCBANK-Q2FY27-T-091",
+    "HDFCBANK-Q2FY27-T-092",
+    "HDFCBANK-Q2FY27-T-093",
+    "HDFCBANK-Q2FY27-T-094",
+    "HDFCBANK-Q2FY27-T-095",
+    "HDFCBANK-Q2FY27-T-096",
+    "HDFCBANK-Q2FY27-T-097",
+    "HDFCBANK-Q2FY27-T-098",
+    "HDFCBANK-Q2FY27-T-099",
+    "HDFCBANK-Q2FY27-T-100",
+    "HDFCBANK-Q2FY27-T-101",
+    "HDFCBANK-Q2FY27-T-102",
+    "HDFCBANK-Q2FY27-R-p01-1",
+    "HDFCBANK-Q2FY27-R-p01-2",
+    "HDFCBANK-Q2FY27-R-p02-1",
+    "HDFCBANK-Q2FY27-R-p02-2",
+    "HDFCBANK-Q2FY27-R-p03-1",
+    "HDFCBANK-Q2FY27-R-p03-2",
+    "HDFCBANK-Q2FY27-R-p04-1",
+    "HDFCBANK-Q2FY27-R-p04-2",
+    "HDFCBANK-Q2FY27-R-p04-3",
+    "HDFCBANK-Q2FY27-R-p05-1",
+    "HDFCBANK-Q2FY27-R-p05-2",
+    "HDFCBANK-Q2FY27-R-p05-3",
+    "HDFCBANK-Q2FY27-R-p06-1",
+    "HDFCBANK-Q2FY27-R-p06-2",
+    "HDFCBANK-Q2FY27-R-p06-3"
+  ],
+  "usage": {
+    "calls": 1,
+    "input_tokens": 19168,
+    "output_tokens": 1864,
+    "llm_seconds": 8.0,
+    "list_price_usd": 0.01041
+  },
+  "wall_seconds": 8.0,
+  "model": "gemini-3.5-flash-lite",
+  "agent_version": "v0"
+}

@@ -1,0 +1,8 @@
+{
+  "note": "Gold-matcher flags reviewed by hand after the final matcher run. 'label_error' = claim text is correct but the structured metric label is wrong; 'label_ambiguous' = label too vague for the matcher, value correct in context.",
+  "v2": [
+    {"company": "HDFCBANK", "quarter": "Q1FY27", "value": 4.2, "verdict": "label_error", "detail": "Text correctly says average CASA deposits grew 4.2% QoQ; structured label says 'CASA ratio' (actual CASA ratio is 32.3%)."},
+    {"company": "HDFCBANK", "quarter": "Q1FY27", "value": 3.4, "verdict": "label_ambiguous", "detail": "Text correctly says 3.40% NIM on interest-earning assets; label just 'NIM', so matcher compared it with NIM on total assets (3.26%)."},
+    {"company": "HDFCBANK", "quarter": "Q1FY27", "value": 2.5, "verdict": "label_ambiguous", "detail": "Text correctly says average advances grew 2.5% QoQ; label 'advances growth' lacks 'QoQ', so matcher compared it with 15.4% YoY gross advances growth."}
+  ]
+}

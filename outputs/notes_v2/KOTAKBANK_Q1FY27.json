@@ -1,0 +1,606 @@
+{
+  "note": {
+    "company": "Kotak Mahindra Bank",
+    "quarter": "Q1FY27",
+    "headline": {
+      "text": "Kotak Mahindra Bank reported standalone PAT of INR 4,123 crore for Q1FY27, up 26% YoY, and consolidated PAT of INR 5,480 crore, up 23% YoY.",
+      "numbers": [
+        {
+          "metric": "Standalone PAT",
+          "value": 4123.0,
+          "unit": "INR cr",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "Standalone PAT YoY growth",
+          "value": 26.0,
+          "unit": "%",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "Consolidated PAT",
+          "value": 5480.0,
+          "unit": "INR cr",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "Consolidated PAT YoY growth",
+          "value": 23.0,
+          "unit": "%",
+          "period": "Q1FY27"
+        }
+      ],
+      "source_ids": [
+        "KOTAKBANK-Q1FY27-R-p01-1"
+      ]
+    },
+    "guidance": [
+      {
+        "text": "Management stated they will deliver over the system kind of growth rates on advances, both secured and unsecured, and maintain the market share.",
+        "numbers": [],
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-T-026",
+          "KOTAKBANK-Q1FY27-T-044"
+        ]
+      }
+    ],
+    "margins": [
+      {
+        "text": "Net Interest Income (NII) for Q1FY27 was INR 7,928 crore, up 9% YoY, while Net Interest Margin (NIM) stood at 4.53%.",
+        "numbers": [
+          {
+            "metric": "Net Interest Income NII",
+            "value": 7928.0,
+            "unit": "INR cr",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Net Interest Income NII YoY growth",
+            "value": 9.0,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Net Interest Margin NIM",
+            "value": 4.53,
+            "unit": "%",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-R-p01-1",
+          "KOTAKBANK-Q1FY27-T-007"
+        ]
+      },
+      {
+        "text": "Cost to assets improved to 2.66% for Q1FY27, and cost of funds was 4.46%.",
+        "numbers": [
+          {
+            "metric": "Cost to assets",
+            "value": 2.66,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Cost of funds",
+            "value": 4.46,
+            "unit": "%",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-R-p01-1",
+          "KOTAKBANK-Q1FY27-R-p01-2",
+          "KOTAKBANK-Q1FY27-T-007"
+        ]
+      },
+      {
+        "text": "Credit cost (annualised) for Q1FY27 stood at 0.46% (46 bps), and Provision Coverage Ratio stood at 78%.",
+        "numbers": [
+          {
+            "metric": "Credit cost",
+            "value": 0.46,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Provision Coverage Ratio",
+            "value": 78.0,
+            "unit": "%",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-R-p01-2",
+          "KOTAKBANK-Q1FY27-R-p02-1"
+        ]
+      },
+      {
+        "text": "Gross NPA was 1.18% and Net NPA was 0.27% as at June 30, 2026.",
+        "numbers": [
+          {
+            "metric": "GNPA",
+            "value": 1.18,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "NNPA",
+            "value": 0.27,
+            "unit": "%",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-R-p02-1"
+        ]
+      },
+      {
+        "text": "Capital Adequacy Ratio of the Bank as at June 30, 2026 was 22.8%.",
+        "numbers": [
+          {
+            "metric": "Capital Adequacy Ratio",
+            "value": 22.8,
+            "unit": "%",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-R-p02-1"
+        ]
+      },
+      {
+        "text": "CASA ratio as at June 30, 2026 stood at 40.3%, while Net Advances increased 15% YoY to ₹ 512,249 crore and total period-end Deposits grew 12% YoY to ₹ 572,820 crore.",
+        "numbers": [
+          {
+            "metric": "CASA ratio",
+            "value": 40.3,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Advances growth YoY",
+            "value": 15.0,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Net Advances",
+            "value": 512249.0,
+            "unit": "INR cr",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Deposits growth YoY",
+            "value": 12.0,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Total period-end Deposits",
+            "value": 572820.0,
+            "unit": "INR cr",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-R-p01-2",
+          "KOTAKBANK-Q1FY27-R-p03-1",
+          "KOTAKBANK-Q1FY27-R-p01-3"
+        ]
+      }
+    ],
+    "qoq_changes": [
+      {
+        "text": "Standalone PAT changed by 2% QoQ from ₹ 4,027 crore in Q4FY26 to ₹ 4,123 crore in Q1FY27.",
+        "numbers": [
+          {
+            "metric": "Standalone PAT",
+            "value": 2.0,
+            "unit": "%",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-R-p01-1"
+        ]
+      },
+      {
+        "text": "Net Interest Income increased by 1% QoQ from ₹ 7,876 crore in Q4FY26 to ₹ 7,928 crore in Q1FY27.",
+        "numbers": [
+          {
+            "metric": "Net Interest Income NII",
+            "value": 1.0,
+            "unit": "%",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-R-p01-1"
+        ]
+      },
+      {
+        "text": "Operating expenses were flat QoQ, standing at ₹ 5,135 crore in Q1FY27 compared to ₹ 5,137 crore in Q4FY26.",
+        "numbers": [
+          {
+            "metric": "Operating expenses",
+            "value": 5135.0,
+            "unit": "INR cr",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-R-p01-1"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "text": "Management noted that increase in credit cost and slippages was largely driven by commercial vehicle and tractor finance portfolio, reflecting seasonal trends on expected lines.",
+        "numbers": [],
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-T-009"
+        ]
+      }
+    ],
+    "management_tone": {
+      "label": "cautiously positive",
+      "rationale": {
+        "text": "Management highlighted positive drivers like NII growth of 9%, fee income growth of 11%, cost to asset improvement to 2.66%, credit cost reduction to 46 bps, stable margins, and improving operating efficiency.",
+        "numbers": [
+          {
+            "metric": "Net Interest Income NII growth",
+            "value": 9.0,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Fee income growth",
+            "value": 11.0,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Cost to asset",
+            "value": 2.66,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Credit cost",
+            "value": 46.0,
+            "unit": "bps",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-T-007",
+          "KOTAKBANK-Q1FY27-T-009"
+        ]
+      },
+      "evidence_quotes": [
+        {
+          "chunk_id": "KOTAKBANK-Q1FY27-T-007",
+          "quote": "The key contributors to profitability are NII growth of 9%; fee income growth of 11%; consistent improvement in cost to asset which reduced from 2.83% to 2.66%; reduction in credit cost from 93 bps in Q1 last year to 46 bps in this quarter."
+        },
+        {
+          "chunk_id": "KOTAKBANK-Q1FY27-T-009",
+          "quote": "To sum up, the quarter performance reflects stable margin, continuing improvement in the operating efficiency and normalization of credit cost."
+        }
+      ]
+    }
+  },
+  "markdown": "# Kotak Mahindra Bank — Q1FY27 research note\n\n**Headline.** Kotak Mahindra Bank reported standalone PAT of INR 4,123 crore for Q1FY27, up 26% YoY, and consolidated PAT of INR 5,480 crore, up 23% YoY.\n<sub>sources: KOTAKBANK-Q1FY27-R-p01-1</sub>\n\n## Guidance\n- Management stated they will deliver over the system kind of growth rates on advances, both secured and unsecured, and maintain the market share.  \n  <sub>sources: KOTAKBANK-Q1FY27-T-026, KOTAKBANK-Q1FY27-T-044</sub>\n\n## Margins\n- Net Interest Income (NII) for Q1FY27 was INR 7,928 crore, up 9% YoY, while Net Interest Margin (NIM) stood at 4.53%.  \n  <sub>sources: KOTAKBANK-Q1FY27-R-p01-1, KOTAKBANK-Q1FY27-T-007</sub>\n- Cost to assets improved to 2.66% for Q1FY27, and cost of funds was 4.46%.  \n  <sub>sources: KOTAKBANK-Q1FY27-R-p01-1, KOTAKBANK-Q1FY27-R-p01-2, KOTAKBANK-Q1FY27-T-007</sub>\n- Credit cost (annualised) for Q1FY27 stood at 0.46% (46 bps), and Provision Coverage Ratio stood at 78%.  \n  <sub>sources: KOTAKBANK-Q1FY27-R-p01-2, KOTAKBANK-Q1FY27-R-p02-1</sub>\n- Gross NPA was 1.18% and Net NPA was 0.27% as at June 30, 2026.  \n  <sub>sources: KOTAKBANK-Q1FY27-R-p02-1</sub>\n- Capital Adequacy Ratio of the Bank as at June 30, 2026 was 22.8%.  \n  <sub>sources: KOTAKBANK-Q1FY27-R-p02-1</sub>\n- CASA ratio as at June 30, 2026 stood at 40.3%, while Net Advances increased 15% YoY to ₹ 512,249 crore and total period-end Deposits grew 12% YoY to ₹ 572,820 crore.  \n  <sub>sources: KOTAKBANK-Q1FY27-R-p01-2, KOTAKBANK-Q1FY27-R-p03-1, KOTAKBANK-Q1FY27-R-p01-3</sub>\n\n## Quarter-on-quarter changes\n- Standalone PAT changed by 2% QoQ from ₹ 4,027 crore in Q4FY26 to ₹ 4,123 crore in Q1FY27.  \n  <sub>sources: KOTAKBANK-Q1FY27-R-p01-1</sub>\n- Net Interest Income increased by 1% QoQ from ₹ 7,876 crore in Q4FY26 to ₹ 7,928 crore in Q1FY27.  \n  <sub>sources: KOTAKBANK-Q1FY27-R-p01-1</sub>\n- Operating expenses were flat QoQ, standing at ₹ 5,135 crore in Q1FY27 compared to ₹ 5,137 crore in Q4FY26.  \n  <sub>sources: KOTAKBANK-Q1FY27-R-p01-1</sub>\n\n## Risks\n- Management noted that increase in credit cost and slippages was largely driven by commercial vehicle and tractor finance portfolio, reflecting seasonal trends on expected lines.  \n  <sub>sources: KOTAKBANK-Q1FY27-T-009</sub>\n\n## Management tone\n**cautiously positive** — Management highlighted positive drivers like NII growth of 9%, fee income growth of 11%, cost to asset improvement to 2.66%, credit cost reduction to 46 bps, stable margins, and improving operating efficiency.\n<sub>sources: KOTAKBANK-Q1FY27-T-007, KOTAKBANK-Q1FY27-T-009</sub>\n> \"The key contributors to profitability are NII growth of 9%; fee income growth of 11%; consistent improvement in cost to asset which reduced from 2.83% to 2.66%; reduction in credit cost from 93 bps in Q1 last year to 46 bps in this quarter.\" <sub>(KOTAKBANK-Q1FY27-T-007)</sub>\n> \"To sum up, the quarter performance reflects stable margin, continuing improvement in the operating efficiency and normalization of credit cost.\" <sub>(KOTAKBANK-Q1FY27-T-009)</sub>",
+  "trace": [
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "Net Interest Income NII",
+        "quarter": "Q1FY27",
+        "company": "KOTAKBANK"
+      },
+      "returned": [
+        "KOTAKBANK-Q1FY27-R-p01-1",
+        "KOTAKBANK-Q1FY27-R-p01-2",
+        "KOTAKBANK-Q1FY27-R-p01-3",
+        "KOTAKBANK-Q1FY27-R-p02-1"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q1FY27",
+        "company": "KOTAKBANK",
+        "metric_query": "Net Interest Margin NIM"
+      },
+      "returned": [
+        "KOTAKBANK-Q1FY27-R-p01-1",
+        "KOTAKBANK-Q1FY27-R-p01-2",
+        "KOTAKBANK-Q1FY27-R-p01-3",
+        "KOTAKBANK-Q1FY27-R-p02-1"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "company": "KOTAKBANK",
+        "quarter": "Q1FY27",
+        "metric_query": "Profit After Tax PAT standalone consolidated"
+      },
+      "returned": [
+        "KOTAKBANK-Q1FY27-R-p01-1",
+        "KOTAKBANK-Q1FY27-R-p02-1",
+        "KOTAKBANK-Q1FY27-R-p04-2",
+        "KOTAKBANK-Q1FY27-R-p02-2"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "Cost to Income ratio",
+        "quarter": "Q1FY27",
+        "company": "KOTAKBANK"
+      },
+      "returned": [
+        "KOTAKBANK-Q1FY27-R-p01-1",
+        "KOTAKBANK-Q1FY27-R-p01-2",
+        "KOTAKBANK-Q1FY27-R-p02-1",
+        "KOTAKBANK-Q1FY27-R-p02-3"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "company": "KOTAKBANK",
+        "metric_query": "Credit cost",
+        "quarter": "Q1FY27"
+      },
+      "returned": [
+        "KOTAKBANK-Q1FY27-R-p01-2",
+        "KOTAKBANK-Q1FY27-R-p01-1",
+        "KOTAKBANK-Q1FY27-R-p02-1",
+        "KOTAKBANK-Q1FY27-R-p02-2"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "Gross NPA GNPA Net NPA NNPA",
+        "quarter": "Q1FY27",
+        "company": "KOTAKBANK"
+      },
+      "returned": [
+        "KOTAKBANK-Q1FY27-R-p02-1",
+        "KOTAKBANK-Q1FY27-R-p01-1",
+        "KOTAKBANK-Q1FY27-R-p01-2",
+        "KOTAKBANK-Q1FY27-R-p01-3"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "CASA ratio",
+        "quarter": "Q1FY27",
+        "company": "KOTAKBANK"
+      },
+      "returned": [
+        "KOTAKBANK-Q1FY27-R-p01-3",
+        "KOTAKBANK-Q1FY27-R-p02-3",
+        "KOTAKBANK-Q1FY27-R-p02-1",
+        "KOTAKBANK-Q1FY27-R-p01-1"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "company": "KOTAKBANK",
+        "quarter": "Q1FY27",
+        "metric_query": "Advances growth deposits growth"
+      },
+      "returned": [
+        "KOTAKBANK-Q1FY27-R-p03-2",
+        "KOTAKBANK-Q1FY27-R-p01-2",
+        "KOTAKBANK-Q1FY27-R-p01-3",
+        "KOTAKBANK-Q1FY27-R-p02-2"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q1FY27",
+        "metric_query": "Capital adequacy ratio",
+        "company": "KOTAKBANK"
+      },
+      "returned": [
+        "KOTAKBANK-Q1FY27-R-p02-3",
+        "KOTAKBANK-Q1FY27-R-p02-1",
+        "KOTAKBANK-Q1FY27-R-p01-3",
+        "KOTAKBANK-Q1FY27-R-p02-2"
+      ]
+    },
+    {
+      "step": 2,
+      "tool": "compare_quarters",
+      "args": {
+        "current_source_id": "KOTAKBANK-Q1FY27-R-p01-1",
+        "previous_source_id": "KOTAKBANK-Q1FY27-R-p01-1",
+        "current_value": 4123,
+        "metric": "Standalone PAT",
+        "previous_value": 4027,
+        "unit": "INR cr"
+      },
+      "returned": {
+        "metric": "Standalone PAT",
+        "previous": 4027,
+        "current": 4123,
+        "unit": "INR cr",
+        "absolute_change": 96,
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-R-p01-1",
+          "KOTAKBANK-Q1FY27-R-p01-1"
+        ],
+        "pct_change": 2.38,
+        "direction": "up"
+      }
+    },
+    {
+      "step": 2,
+      "tool": "compare_quarters",
+      "args": {
+        "previous_source_id": "KOTAKBANK-Q1FY27-R-p01-1",
+        "current_value": 7928,
+        "metric": "Net Interest Income NII",
+        "previous_value": 7876,
+        "current_source_id": "KOTAKBANK-Q1FY27-R-p01-1",
+        "unit": "INR cr"
+      },
+      "returned": {
+        "metric": "Net Interest Income NII",
+        "previous": 7876,
+        "current": 7928,
+        "unit": "INR cr",
+        "absolute_change": 52,
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-R-p01-1",
+          "KOTAKBANK-Q1FY27-R-p01-1"
+        ],
+        "pct_change": 0.66,
+        "direction": "up"
+      }
+    },
+    {
+      "step": 2,
+      "tool": "compare_quarters",
+      "args": {
+        "metric": "Net Interest Margin NIM",
+        "current_source_id": "KOTAKBANK-Q1FY27-R-p01-1",
+        "previous_source_id": "KOTAKBANK-Q1FY27-R-p01-1",
+        "current_value": 4.53,
+        "unit": "%",
+        "previous_value": 4.67
+      },
+      "returned": {
+        "metric": "Net Interest Margin NIM",
+        "previous": 4.67,
+        "current": 4.53,
+        "unit": "%",
+        "absolute_change": -0.14,
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-R-p01-1",
+          "KOTAKBANK-Q1FY27-R-p01-1"
+        ],
+        "change_bps": -14.0,
+        "note": "For % metrics, change is in percentage points / basis points, not % growth.",
+        "direction": "down"
+      }
+    },
+    {
+      "step": 2,
+      "tool": "compare_quarters",
+      "args": {
+        "current_source_id": "KOTAKBANK-Q1FY27-R-p01-1",
+        "unit": "INR cr",
+        "previous_source_id": "KOTAKBANK-Q1FY27-R-p01-1",
+        "metric": "Operating expenses",
+        "previous_value": 5137,
+        "current_value": 5135
+      },
+      "returned": {
+        "metric": "Operating expenses",
+        "previous": 5137,
+        "current": 5135,
+        "unit": "INR cr",
+        "absolute_change": -2,
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-R-p01-1",
+          "KOTAKBANK-Q1FY27-R-p01-1"
+        ],
+        "pct_change": -0.04,
+        "direction": "down"
+      }
+    },
+    {
+      "step": 3,
+      "tool": "search_transcript",
+      "args": {
+        "quarter": "Q1FY27",
+        "speaker_role": "management",
+        "company": "KOTAKBANK",
+        "query": "guidance outlook growth"
+      },
+      "returned": [
+        "KOTAKBANK-Q1FY27-T-026",
+        "KOTAKBANK-Q1FY27-T-054",
+        "KOTAKBANK-Q1FY27-T-116",
+        "KOTAKBANK-Q1FY27-T-044",
+        "KOTAKBANK-Q1FY27-T-055",
+        "KOTAKBANK-Q1FY27-T-052"
+      ]
+    },
+    {
+      "step": 3,
+      "tool": "search_transcript",
+      "args": {
+        "speaker_role": "management",
+        "company": "KOTAKBANK",
+        "quarter": "Q1FY27",
+        "query": "margin NIM credit cost asset quality risks"
+      },
+      "returned": [
+        "KOTAKBANK-Q1FY27-T-007",
+        "KOTAKBANK-Q1FY27-T-008",
+        "KOTAKBANK-Q1FY27-T-052",
+        "KOTAKBANK-Q1FY27-T-055",
+        "KOTAKBANK-Q1FY27-T-009",
+        "KOTAKBANK-Q1FY27-T-067"
+      ]
+    }
+  ],
+  "evidence_ids": [
+    "KOTAKBANK-Q1FY27-R-p01-1",
+    "KOTAKBANK-Q1FY27-R-p01-2",
+    "KOTAKBANK-Q1FY27-R-p01-3",
+    "KOTAKBANK-Q1FY27-R-p02-1",
+    "KOTAKBANK-Q1FY27-R-p04-2",
+    "KOTAKBANK-Q1FY27-R-p02-2",
+    "KOTAKBANK-Q1FY27-R-p02-3",
+    "KOTAKBANK-Q1FY27-R-p03-2",
+    "KOTAKBANK-Q1FY27-T-026",
+    "KOTAKBANK-Q1FY27-T-054",
+    "KOTAKBANK-Q1FY27-T-116",
+    "KOTAKBANK-Q1FY27-T-044",
+    "KOTAKBANK-Q1FY27-T-055",
+    "KOTAKBANK-Q1FY27-T-052",
+    "KOTAKBANK-Q1FY27-T-007",
+    "KOTAKBANK-Q1FY27-T-008",
+    "KOTAKBANK-Q1FY27-T-009",
+    "KOTAKBANK-Q1FY27-T-067"
+  ],
+  "repair_log": [
+    {
+      "fix": "F2_citation_added",
+      "section": "margins",
+      "number": 40.3,
+      "added": "KOTAKBANK-Q1FY27-R-p01-3"
+    }
+  ],
+  "usage": {
+    "calls": 6,
+    "input_tokens": 67944,
+    "output_tokens": 3665,
+    "llm_seconds": 32.0,
+    "list_price_usd": 0.02955
+  },
+  "wall_seconds": 32.0,
+  "model": "gemini-3.5-flash-lite",
+  "agent_version": "v2"
+}

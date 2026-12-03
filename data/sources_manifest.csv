@@ -1,0 +1,31 @@
+file,company,quarter,doc_type,url
+INFY_Q1FY27_transcript.pdf,Infosys,Q1FY27,transcript,https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q1/documents/transcripts/earningscall.pdf
+INFY_Q1FY27_results.pdf,Infosys,Q1FY27,results_press_release,https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q1/documents/ifrs-inr-press-release.pdf
+INFY_Q1FY27_factsheet.pdf,Infosys,Q1FY27,fact_sheet,https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q1/documents/fact-sheet.pdf
+INFY_Q2FY27_transcript.pdf,Infosys,Q2FY27,transcript,https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q2/documents/transcripts/earningscall.pdf
+INFY_Q2FY27_results.pdf,Infosys,Q2FY27,results_press_release,https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q2/documents/ifrs-inr-press-release.pdf
+INFY_Q2FY27_factsheet.pdf,Infosys,Q2FY27,fact_sheet,https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q2/documents/fact-sheet.pdf
+TCS_Q1FY27_transcript.pdf,TCS,Q1FY27,transcript,"https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q1/Management%20Commentary/Transcript%20of%20the%20Q1%202026-27%20Earnings%20Conference%20Call%20held%20on%20Jul%209,%202026.pdf"
+TCS_Q1FY27_results.pdf,TCS,Q1FY27,results_press_release,https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q1/IND%20AS/Press%20Release%20-%20INR.pdf
+TCS_Q1FY27_factsheet.pdf,TCS,Q1FY27,fact_sheet,https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q1/Presentations/Q1%202026-27%20Fact%20Sheet.pdf
+TCS_Q2FY27_transcript.pdf,TCS,Q2FY27,transcript,"https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q2/Management%20Commentary/Transcript%20of%20the%20Q2%202026-27%20Earnings%20Conference%20Call%20held%20on%20Oct%208,%202026.pdf"
+TCS_Q2FY27_results.pdf,TCS,Q2FY27,results_press_release,https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q2/IND%20AS/Press%20Release%20-%20INR.pdf
+TCS_Q2FY27_factsheet.pdf,TCS,Q2FY27,fact_sheet,https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q2/Presentations/Q2%202026-27%20Fact%20Sheet.pdf
+HDFCBANK_Q1FY27_transcript.pdf,HDFC Bank,Q1FY27,transcript,https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2026-2027/quarter-1/hdfc-bank-earnings-jul18-2026.pdf
+HDFCBANK_Q1FY27_results.pdf,HDFC Bank,Q1FY27,results_press_release,https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2026-2027/quarter-1/press-release-june-2026.pdf
+HDFCBANK_Q2FY27_transcript.pdf,HDFC Bank,Q2FY27,transcript,https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2026-2027/quarter-2/HDFCB-Transcript-Oct17-2026-vF.pdf
+HDFCBANK_Q2FY27_results.pdf,HDFC Bank,Q2FY27,results_press_release,https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2026-2027/quarter-2/press-release-sep-2026.pdf
+KOTAKBANK_Q1FY27_transcript.pdf,Kotak Mahindra Bank,Q1FY27,transcript,https://www.kotak.bank.in/content/dam/Kotak/investor-relation/Financial-Result/QuarterlyReport/FY-2027/q1/transcript/Q1FY27-Transcript.pdf
+KOTAKBANK_Q1FY27_results.pdf,Kotak Mahindra Bank,Q1FY27,results_press_release,https://www.kotak.bank.in/content/dam/Kotak/investor-relation/Financial-Result/QuarterlyReport/FY-2027/q1/PressRelease/Q1-FY27_Press-Release.pdf
+KOTAKBANK_Q2FY27_transcript.pdf,Kotak Mahindra Bank,Q2FY27,transcript,https://www.kotak.bank.in/content/dam/Kotak/investor-relation/Financial-Result/QuarterlyReport/FY-2027/q2/Transcript/Q2FY27-Transcript.pdf
+KOTAKBANK_Q2FY27_results.pdf,Kotak Mahindra Bank,Q2FY27,results_press_release,https://www.kotak.bank.in/content/dam/Kotak/investor-relation/Financial-Result/QuarterlyReport/FY-2027/q2/PressRelease/Q2FY27-Press-Release.pdf
+HUL_Q1FY27_transcript.pdf,Hindustan Unilever,Q1FY27,transcript,https://www.hul.co.in/files/jq26-earnings-call-transcript.pdf
+HUL_Q1FY27_results.pdf,Hindustan Unilever,Q1FY27,results_filing,https://www.hul.co.in/files/hul-jq-26-results.pdf
+HUL_Q1FY27_presentation.pdf,Hindustan Unilever,Q1FY27,results_presentation,https://www.hul.co.in/files/hul-jq-26-results-presentation.pdf
+HUL_Q2FY27_transcript.pdf,Hindustan Unilever,Q2FY27,transcript,https://www.hul.co.in/files/hul-sq-26-earnings-call-transcript.pdf
+HUL_Q2FY27_results.pdf,Hindustan Unilever,Q2FY27,results_filing,https://www.hul.co.in/files/hul-sq-26-results.pdf
+HUL_Q2FY27_presentation.pdf,Hindustan Unilever,Q2FY27,results_presentation,https://www.hul.co.in/files/hul-sq-26-results-presentation.pdf
+ASIANPAINT_Q1FY27_transcript.pdf,Asian Paints,Q1FY27,transcript,https://www.asianpaints.com/content/dam/asianpaints/website/secondary-navigation/investors/financial-results-2/2026-2027/Q1/Earnings-Conference-Call-Transcript-Q1-FY2027.pdf
+ASIANPAINT_Q1FY27_results.pdf,Asian Paints,Q1FY27,results_filing,https://www.asianpaints.com/content/dam/asianpaints/website/secondary-navigation/investors/financial-results-2/2026-2027/Q1/APL-Q1FY27-Results.pdf
+ASIANPAINT_Q2FY27_transcript.pdf,Asian Paints,Q2FY27,transcript,https://www.asianpaints.com/content/dam/asianpaints/website/secondary-navigation/investors/financial-results-2/2026-2027/Q2/Earnings-Conference-Call-Transcript-Q2-and-H1-FY2027.pdf
+ASIANPAINT_Q2FY27_results.pdf,Asian Paints,Q2FY27,results_filing,https://www.asianpaints.com/content/dam/asianpaints/website/secondary-navigation/investors/financial-results-2/2026-2027/Q2/APL-Q2-and-H1-FY27-Results.pdf

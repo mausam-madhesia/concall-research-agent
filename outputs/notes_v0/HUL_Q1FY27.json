@@ -1,0 +1,328 @@
+{
+  "note": {
+    "company": "Hindustan Unilever",
+    "quarter": "Q1FY27",
+    "headline": {
+      "text": "Hindustan Unilever delivered turnover of INR17,184 crores with an Underlying Sales Growth of 10% in Q1FY27, representing the highest growth in 13 quarters.",
+      "numbers": [
+        {
+          "metric": "turnover",
+          "value": 17184.0,
+          "unit": "INR crores",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "Underlying Sales Growth",
+          "value": 10.0,
+          "unit": "percent",
+          "period": "Q1FY27"
+        }
+      ],
+      "source_ids": [
+        "HUL-Q1FY27-T-004",
+        "HUL-Q1FY27-R-p14-1"
+      ]
+    },
+    "guidance": [
+      {
+        "text": "Management remains confident that FY27 will be better than FY26 backed by continued action on market development, channel expansion, and portfolio transformation.",
+        "numbers": [],
+        "source_ids": [
+          "HUL-Q1FY27-T-013"
+        ]
+      },
+      {
+        "text": "The company expects EBITDA margin to remain around the current guided range despite elevated commodities and currencies.",
+        "numbers": [],
+        "source_ids": [
+          "HUL-Q1FY27-T-013"
+        ]
+      }
+    ],
+    "margins": [
+      {
+        "text": "The company delivered an EBITDA margin of 23% during the quarter, which was within the guided range.",
+        "numbers": [
+          {
+            "metric": "EBITDA margin",
+            "value": 23.0,
+            "unit": "percent",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "HUL-Q1FY27-T-009"
+        ]
+      },
+      {
+        "text": "Absolute EBITDA grew 8% year-on-year to INR3,947 crores.",
+        "numbers": [
+          {
+            "metric": "EBITDA growth",
+            "value": 8.0,
+            "unit": "percent",
+            "period": "Q1FY27 YoY"
+          },
+          {
+            "metric": "EBITDA",
+            "value": 3947.0,
+            "unit": "INR crores",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "HUL-Q1FY27-T-009"
+        ]
+      }
+    ],
+    "qoq_changes": [
+      {
+        "text": "The growth trajectory strengthened from 3% in the first half of FY26 to 10% in this quarter.",
+        "numbers": [
+          {
+            "metric": "Underlying Sales Growth",
+            "value": 3.0,
+            "unit": "percent",
+            "period": "H1FY26"
+          },
+          {
+            "metric": "Underlying Sales Growth",
+            "value": 10.0,
+            "unit": "percent",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "HUL-Q1FY27-T-004"
+        ]
+      },
+      {
+        "text": "In June quarter, A&P spends were stepped up sequentially to INR1,657 crores, the highest in 11 quarters.",
+        "numbers": [
+          {
+            "metric": "Advertising and Promotion spends",
+            "value": 1657.0,
+            "unit": "INR crores",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "HUL-Q1FY27-T-005"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "text": "The operating environment is shaped by an increasingly uncertain global environment, characterized by geopolitical tensions, volatile commodity markets, and currency fluctuations.",
+        "numbers": [],
+        "source_ids": [
+          "HUL-Q1FY27-T-003"
+        ]
+      },
+      {
+        "text": "The business continues to see inflation in crude-linked derivatives and palm oil inflation persisting for the second consecutive year.",
+        "numbers": [],
+        "source_ids": [
+          "HUL-Q1FY27-T-010",
+          "HUL-Q1FY27-T-011"
+        ]
+      }
+    ],
+    "management_tone": {
+      "label": "cautiously positive",
+      "rationale": {
+        "text": "Management highlights progressive performance improvement with 10% USG and resilient consumer demand, while remaining watchful of geopolitical tensions, monsoons, and elevated commodity volatility.",
+        "numbers": [
+          {
+            "metric": "Underlying Sales Growth",
+            "value": 10.0,
+            "unit": "percent",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "HUL-Q1FY27-T-003",
+          "HUL-Q1FY27-T-013"
+        ]
+      }
+    }
+  },
+  "markdown": "# Hindustan Unilever — Q1FY27 research note\n\n**Headline.** Hindustan Unilever delivered turnover of INR17,184 crores with an Underlying Sales Growth of 10% in Q1FY27, representing the highest growth in 13 quarters.\n<sub>sources: HUL-Q1FY27-T-004, HUL-Q1FY27-R-p14-1</sub>\n\n## Guidance\n- Management remains confident that FY27 will be better than FY26 backed by continued action on market development, channel expansion, and portfolio transformation.  \n  <sub>sources: HUL-Q1FY27-T-013</sub>\n- The company expects EBITDA margin to remain around the current guided range despite elevated commodities and currencies.  \n  <sub>sources: HUL-Q1FY27-T-013</sub>\n\n## Margins\n- The company delivered an EBITDA margin of 23% during the quarter, which was within the guided range.  \n  <sub>sources: HUL-Q1FY27-T-009</sub>\n- Absolute EBITDA grew 8% year-on-year to INR3,947 crores.  \n  <sub>sources: HUL-Q1FY27-T-009</sub>\n\n## Quarter-on-quarter changes\n- The growth trajectory strengthened from 3% in the first half of FY26 to 10% in this quarter.  \n  <sub>sources: HUL-Q1FY27-T-004</sub>\n- In June quarter, A&P spends were stepped up sequentially to INR1,657 crores, the highest in 11 quarters.  \n  <sub>sources: HUL-Q1FY27-T-005</sub>\n\n## Risks\n- The operating environment is shaped by an increasingly uncertain global environment, characterized by geopolitical tensions, volatile commodity markets, and currency fluctuations.  \n  <sub>sources: HUL-Q1FY27-T-003</sub>\n- The business continues to see inflation in crude-linked derivatives and palm oil inflation persisting for the second consecutive year.  \n  <sub>sources: HUL-Q1FY27-T-010, HUL-Q1FY27-T-011</sub>\n\n## Management tone\n**cautiously positive** — Management highlights progressive performance improvement with 10% USG and resilient consumer demand, while remaining watchful of geopolitical tensions, monsoons, and elevated commodity volatility.\n<sub>sources: HUL-Q1FY27-T-003, HUL-Q1FY27-T-013</sub>",
+  "trace": [],
+  "evidence_ids": [
+    "HUL-Q1FY27-T-001",
+    "HUL-Q1FY27-T-002",
+    "HUL-Q1FY27-T-003",
+    "HUL-Q1FY27-T-004",
+    "HUL-Q1FY27-T-005",
+    "HUL-Q1FY27-T-006",
+    "HUL-Q1FY27-T-007",
+    "HUL-Q1FY27-T-008",
+    "HUL-Q1FY27-T-009",
+    "HUL-Q1FY27-T-010",
+    "HUL-Q1FY27-T-011",
+    "HUL-Q1FY27-T-012",
+    "HUL-Q1FY27-T-013",
+    "HUL-Q1FY27-T-014",
+    "HUL-Q1FY27-T-015",
+    "HUL-Q1FY27-T-016",
+    "HUL-Q1FY27-T-017",
+    "HUL-Q1FY27-T-018",
+    "HUL-Q1FY27-T-019",
+    "HUL-Q1FY27-T-020",
+    "HUL-Q1FY27-T-021",
+    "HUL-Q1FY27-T-022",
+    "HUL-Q1FY27-T-023",
+    "HUL-Q1FY27-T-024",
+    "HUL-Q1FY27-T-025",
+    "HUL-Q1FY27-T-026",
+    "HUL-Q1FY27-T-027",
+    "HUL-Q1FY27-T-028",
+    "HUL-Q1FY27-T-029",
+    "HUL-Q1FY27-T-030",
+    "HUL-Q1FY27-T-031",
+    "HUL-Q1FY27-T-032",
+    "HUL-Q1FY27-T-033",
+    "HUL-Q1FY27-T-034",
+    "HUL-Q1FY27-T-035",
+    "HUL-Q1FY27-T-036",
+    "HUL-Q1FY27-T-037",
+    "HUL-Q1FY27-T-038",
+    "HUL-Q1FY27-T-039",
+    "HUL-Q1FY27-T-040",
+    "HUL-Q1FY27-T-041",
+    "HUL-Q1FY27-T-042",
+    "HUL-Q1FY27-T-043",
+    "HUL-Q1FY27-T-044",
+    "HUL-Q1FY27-T-045",
+    "HUL-Q1FY27-T-046",
+    "HUL-Q1FY27-T-047",
+    "HUL-Q1FY27-T-048",
+    "HUL-Q1FY27-T-049",
+    "HUL-Q1FY27-T-050",
+    "HUL-Q1FY27-T-051",
+    "HUL-Q1FY27-T-052",
+    "HUL-Q1FY27-T-053",
+    "HUL-Q1FY27-T-054",
+    "HUL-Q1FY27-T-055",
+    "HUL-Q1FY27-T-056",
+    "HUL-Q1FY27-T-057",
+    "HUL-Q1FY27-T-058",
+    "HUL-Q1FY27-T-059",
+    "HUL-Q1FY27-T-060",
+    "HUL-Q1FY27-T-061",
+    "HUL-Q1FY27-T-062",
+    "HUL-Q1FY27-T-063",
+    "HUL-Q1FY27-T-064",
+    "HUL-Q1FY27-T-065",
+    "HUL-Q1FY27-T-066",
+    "HUL-Q1FY27-T-067",
+    "HUL-Q1FY27-T-068",
+    "HUL-Q1FY27-T-069",
+    "HUL-Q1FY27-T-070",
+    "HUL-Q1FY27-T-071",
+    "HUL-Q1FY27-T-072",
+    "HUL-Q1FY27-T-073",
+    "HUL-Q1FY27-T-074",
+    "HUL-Q1FY27-T-075",
+    "HUL-Q1FY27-T-076",
+    "HUL-Q1FY27-T-077",
+    "HUL-Q1FY27-T-078",
+    "HUL-Q1FY27-T-079",
+    "HUL-Q1FY27-T-080",
+    "HUL-Q1FY27-T-081",
+    "HUL-Q1FY27-T-082",
+    "HUL-Q1FY27-T-083",
+    "HUL-Q1FY27-T-084",
+    "HUL-Q1FY27-T-085",
+    "HUL-Q1FY27-T-086",
+    "HUL-Q1FY27-T-087",
+    "HUL-Q1FY27-T-088",
+    "HUL-Q1FY27-T-089",
+    "HUL-Q1FY27-T-090",
+    "HUL-Q1FY27-T-091",
+    "HUL-Q1FY27-T-092",
+    "HUL-Q1FY27-T-093",
+    "HUL-Q1FY27-T-094",
+    "HUL-Q1FY27-T-095",
+    "HUL-Q1FY27-T-096",
+    "HUL-Q1FY27-T-097",
+    "HUL-Q1FY27-R-p01-1",
+    "HUL-Q1FY27-R-p02-1",
+    "HUL-Q1FY27-R-p03-1",
+    "HUL-Q1FY27-R-p03-2",
+    "HUL-Q1FY27-R-p03-3",
+    "HUL-Q1FY27-R-p04-1",
+    "HUL-Q1FY27-R-p04-2",
+    "HUL-Q1FY27-R-p05-1",
+    "HUL-Q1FY27-R-p05-2",
+    "HUL-Q1FY27-R-p06-1",
+    "HUL-Q1FY27-R-p06-2",
+    "HUL-Q1FY27-R-p07-1",
+    "HUL-Q1FY27-R-p07-2",
+    "HUL-Q1FY27-R-p08-1",
+    "HUL-Q1FY27-R-p08-2",
+    "HUL-Q1FY27-R-p09-1",
+    "HUL-Q1FY27-R-p09-2",
+    "HUL-Q1FY27-R-p10-1",
+    "HUL-Q1FY27-R-p11-1",
+    "HUL-Q1FY27-R-p11-2",
+    "HUL-Q1FY27-R-p12-1",
+    "HUL-Q1FY27-R-p12-2",
+    "HUL-Q1FY27-R-p13-1",
+    "HUL-Q1FY27-R-p13-2",
+    "HUL-Q1FY27-R-p14-1",
+    "HUL-Q1FY27-R-p14-2",
+    "HUL-Q1FY27-R-p14-3",
+    "HUL-Q1FY27-R-p14-4",
+    "HUL-Q1FY27-R-p15-1",
+    "HUL-Q1FY27-R-p16-1",
+    "HUL-Q1FY27-R-p16-2",
+    "HUL-Q1FY27-R-p17-1",
+    "HUL-Q1FY27-R-p18-1",
+    "HUL-Q1FY27-R-p19-1",
+    "HUL-Q1FY27-R-p20-1",
+    "HUL-Q1FY27-R-p21-1",
+    "HUL-Q1FY27-R-p22-1",
+    "HUL-Q1FY27-R-p23-1",
+    "HUL-Q1FY27-R-p24-1",
+    "HUL-Q1FY27-R-p25-1",
+    "HUL-Q1FY27-R-p26-1",
+    "HUL-Q1FY27-R-p27-1",
+    "HUL-Q1FY27-R-p28-1",
+    "HUL-Q1FY27-R-p29-1",
+    "HUL-Q1FY27-R-p30-1",
+    "HUL-Q1FY27-P-p01-1",
+    "HUL-Q1FY27-P-p02-1",
+    "HUL-Q1FY27-P-p02-2",
+    "HUL-Q1FY27-P-p02-3",
+    "HUL-Q1FY27-P-p02-4",
+    "HUL-Q1FY27-P-p03-1",
+    "HUL-Q1FY27-P-p04-1",
+    "HUL-Q1FY27-P-p04-2",
+    "HUL-Q1FY27-P-p05-1",
+    "HUL-Q1FY27-P-p06-1",
+    "HUL-Q1FY27-P-p07-1",
+    "HUL-Q1FY27-P-p08-1",
+    "HUL-Q1FY27-P-p09-1",
+    "HUL-Q1FY27-P-p10-1",
+    "HUL-Q1FY27-P-p11-1",
+    "HUL-Q1FY27-P-p12-1",
+    "HUL-Q1FY27-P-p13-1",
+    "HUL-Q1FY27-P-p14-1",
+    "HUL-Q1FY27-P-p15-1",
+    "HUL-Q1FY27-P-p16-1",
+    "HUL-Q1FY27-P-p17-1",
+    "HUL-Q1FY27-P-p18-1"
+  ],
+  "usage": {
+    "calls": 1,
+    "input_tokens": 32466,
+    "output_tokens": 1325,
+    "llm_seconds": 5.6,
+    "list_price_usd": 0.01305
+  },
+  "wall_seconds": 5.6,
+  "model": "gemini-3.5-flash-lite",
+  "agent_version": "v0"
+}

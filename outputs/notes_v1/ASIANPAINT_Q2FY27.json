@@ -1,0 +1,351 @@
+{
+  "note": {
+    "company": "Asian Paints",
+    "quarter": "Q2FY27",
+    "headline": {
+      "text": "In Q2 FY27, overall domestic coatings business grew by 16.4% with a volume growth of 6.8%, while standalone net sales increased by 14.8% to INR 8,423.6 crore.",
+      "numbers": [
+        {
+          "metric": "domestic coatings business value growth",
+          "value": 16.4,
+          "unit": "%",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "domestic coatings business volume growth",
+          "value": 6.8,
+          "unit": "%",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "Standalone Net Sales",
+          "value": 8423.6,
+          "unit": "INR crore",
+          "period": "Q2FY27"
+        }
+      ],
+      "source_ids": [
+        "ASIANPAINT-Q2FY27-R-p17-3",
+        "ASIANPAINT-Q2FY27-R-p18-2"
+      ]
+    },
+    "guidance": [
+      {
+        "text": "Management expects that Q3 will benefit from Diwali and the wedding season, with continued brand building, innovation, and realization of VAE benefits to help balance inflation.",
+        "numbers": [],
+        "source_ids": [
+          "ASIANPAINT-Q2FY27-T-029"
+        ]
+      },
+      {
+        "text": "Management expects PBT margins to get lifted in quarter three and quarter four as overall price increase benefits are realized.",
+        "numbers": [],
+        "source_ids": [
+          "ASIANPAINT-Q2FY27-T-024"
+        ]
+      }
+    ],
+    "margins": [
+      {
+        "text": "Standalone EBITDA margins stood at 17.1% in Q2, while PBDIT margin as a percentage of net sales decreased to 17.1% from 18.5% in the previous year.",
+        "numbers": [
+          {
+            "metric": "standalone EBITDA margin",
+            "value": 17.1,
+            "unit": "%",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "PBDIT Margin as % to Net Sales",
+            "value": 17.1,
+            "unit": "%",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "PBDIT Margin as % to Net Sales",
+            "value": 18.5,
+            "unit": "%",
+            "period": "Q2FY25"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q2FY27-R-p17-3",
+          "ASIANPAINT-Q2FY27-R-p18-2"
+        ]
+      },
+      {
+        "text": "Gross margins dipped despite taking a 7% price increase in quarter one and about a 5% price increase in quarter two, alongside a 3% inflation in quarter two.",
+        "numbers": [
+          {
+            "metric": "price increase",
+            "value": 7.0,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "price increase",
+            "value": 5.0,
+            "unit": "%",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "inflation",
+            "value": 3.0,
+            "unit": "%",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q2FY27-T-024"
+        ]
+      }
+    ],
+    "qoq_changes": [
+      {
+        "text": "Consolidated Net Sales decreased sequentially by 5.39% from INR 10,521.44 crore in Q1 FY27 to INR 9,953.89 crore in Q2 FY27.",
+        "numbers": [
+          {
+            "metric": "Consolidated Net Sales",
+            "value": 5.39,
+            "unit": "%",
+            "period": "QoQ Q2FY27"
+          },
+          {
+            "metric": "Consolidated Net Sales",
+            "value": 10521.44,
+            "unit": "INR crore",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Consolidated Net Sales",
+            "value": 9953.89,
+            "unit": "INR crore",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "calc:Consolidated Net Sales (INR cr)"
+        ]
+      },
+      {
+        "text": "Consolidated Net Profit after minority interest decreased by 30.64% sequentially from INR 1,539.3 crore to INR 1,067.6 crore.",
+        "numbers": [
+          {
+            "metric": "Consolidated Net Profit after minority interest",
+            "value": 30.64,
+            "unit": "%",
+            "period": "QoQ Q2FY27"
+          },
+          {
+            "metric": "Consolidated Net Profit after minority interest",
+            "value": 1539.3,
+            "unit": "INR crore",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Consolidated Net Profit after minority interest",
+            "value": 1067.6,
+            "unit": "INR crore",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "calc:Consolidated Net Profit after minority interest (INR cr)",
+          "ASIANPAINT-Q2FY27-R-p18-2"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "text": "The operating environment has been impacted by sharp raw material inflation and material availability constraints driven by geopolitical disruptions.",
+        "numbers": [],
+        "source_ids": [
+          "ASIANPAINT-Q2FY27-R-p17-3"
+        ]
+      },
+      {
+        "text": "Competitive intensity in the market is very strong and challenging, with upcoming challenges like the Anti-Dumping Duty on TiO₂ announced effectively from October 24th.",
+        "numbers": [
+          {
+            "metric": "Anti-Dumping Duty effective date",
+            "value": 24.0,
+            "unit": "day",
+            "period": "October 2026"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q2FY27-T-028"
+        ]
+      }
+    ],
+    "management_tone": {
+      "label": "cautiously positive",
+      "rationale": {
+        "text": "Management acknowledged a resilient performance with strong value and volume growth in key segments despite a seasonally softer quarter and margin pressures from raw material inflation, while expressing optimism for upcoming festive demand.",
+        "numbers": [],
+        "source_ids": [
+          "ASIANPAINT-Q2FY27-R-p17-3",
+          "ASIANPAINT-Q2FY27-T-028"
+        ]
+      }
+    }
+  },
+  "markdown": "# Asian Paints — Q2FY27 research note\n\n**Headline.** In Q2 FY27, overall domestic coatings business grew by 16.4% with a volume growth of 6.8%, while standalone net sales increased by 14.8% to INR 8,423.6 crore.\n<sub>sources: ASIANPAINT-Q2FY27-R-p17-3, ASIANPAINT-Q2FY27-R-p18-2</sub>\n\n## Guidance\n- Management expects that Q3 will benefit from Diwali and the wedding season, with continued brand building, innovation, and realization of VAE benefits to help balance inflation.  \n  <sub>sources: ASIANPAINT-Q2FY27-T-029</sub>\n- Management expects PBT margins to get lifted in quarter three and quarter four as overall price increase benefits are realized.  \n  <sub>sources: ASIANPAINT-Q2FY27-T-024</sub>\n\n## Margins\n- Standalone EBITDA margins stood at 17.1% in Q2, while PBDIT margin as a percentage of net sales decreased to 17.1% from 18.5% in the previous year.  \n  <sub>sources: ASIANPAINT-Q2FY27-R-p17-3, ASIANPAINT-Q2FY27-R-p18-2</sub>\n- Gross margins dipped despite taking a 7% price increase in quarter one and about a 5% price increase in quarter two, alongside a 3% inflation in quarter two.  \n  <sub>sources: ASIANPAINT-Q2FY27-T-024</sub>\n\n## Quarter-on-quarter changes\n- Consolidated Net Sales decreased sequentially by 5.39% from INR 10,521.44 crore in Q1 FY27 to INR 9,953.89 crore in Q2 FY27.  \n  <sub>sources: calc:Consolidated Net Sales (INR cr)</sub>\n- Consolidated Net Profit after minority interest decreased by 30.64% sequentially from INR 1,539.3 crore to INR 1,067.6 crore.  \n  <sub>sources: calc:Consolidated Net Profit after minority interest (INR cr), ASIANPAINT-Q2FY27-R-p18-2</sub>\n\n## Risks\n- The operating environment has been impacted by sharp raw material inflation and material availability constraints driven by geopolitical disruptions.  \n  <sub>sources: ASIANPAINT-Q2FY27-R-p17-3</sub>\n- Competitive intensity in the market is very strong and challenging, with upcoming challenges like the Anti-Dumping Duty on TiO₂ announced effectively from October 24th.  \n  <sub>sources: ASIANPAINT-Q2FY27-T-028</sub>\n\n## Management tone\n**cautiously positive** — Management acknowledged a resilient performance with strong value and volume growth in key segments despite a seasonally softer quarter and margin pressures from raw material inflation, while expressing optimism for upcoming festive demand.\n<sub>sources: ASIANPAINT-Q2FY27-R-p17-3, ASIANPAINT-Q2FY27-T-028</sub>",
+  "trace": [
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q2FY27",
+        "company": "ASIANPAINT",
+        "metric_query": "revenue net profit EBITDA margins"
+      },
+      "returned": [
+        "ASIANPAINT-Q2FY27-R-p17-3",
+        "ASIANPAINT-Q2FY27-R-p05-1",
+        "ASIANPAINT-Q2FY27-R-p12-2",
+        "ASIANPAINT-Q2FY27-R-p18-2"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "revenue net profit EBITDA margins",
+        "quarter": "Q1FY27",
+        "company": "ASIANPAINT"
+      },
+      "returned": [
+        "ASIANPAINT-Q1FY27-R-p10-1",
+        "ASIANPAINT-Q1FY27-R-p05-1",
+        "ASIANPAINT-Q1FY27-R-p13-1",
+        "ASIANPAINT-Q1FY27-R-p13-2"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q1FY27",
+        "company": "ASIANPAINT",
+        "metric_query": "Consolidated Net Sales PBDIT Net Profit Q1 FY27"
+      },
+      "returned": [
+        "ASIANPAINT-Q1FY27-R-p12-1",
+        "ASIANPAINT-Q1FY27-R-p13-1",
+        "ASIANPAINT-Q1FY27-R-p12-2",
+        "ASIANPAINT-Q1FY27-R-p13-2"
+      ]
+    },
+    {
+      "step": 2,
+      "tool": "compare_quarters",
+      "args": {
+        "unit": "INR cr",
+        "previous_value": 10521.44,
+        "metric": "Consolidated Net Sales (INR cr)",
+        "current_value": 9953.89
+      },
+      "returned": {
+        "metric": "Consolidated Net Sales (INR cr)",
+        "previous": 10521.44,
+        "current": 9953.89,
+        "unit": "INR cr",
+        "absolute_change": -567.55,
+        "pct_change": -5.39,
+        "direction": "down"
+      }
+    },
+    {
+      "step": 2,
+      "tool": "compare_quarters",
+      "args": {
+        "current_value": 1067.6,
+        "unit": "INR cr",
+        "metric": "Consolidated Net Profit after minority interest (INR cr)",
+        "previous_value": 1539.3
+      },
+      "returned": {
+        "metric": "Consolidated Net Profit after minority interest (INR cr)",
+        "previous": 1539.3,
+        "current": 1067.6,
+        "unit": "INR cr",
+        "absolute_change": -471.7,
+        "pct_change": -30.64,
+        "direction": "down"
+      }
+    },
+    {
+      "step": 2,
+      "tool": "search_transcript",
+      "args": {
+        "query": "guidance outlook raw material margins demand inflation",
+        "quarter": "Q2FY27",
+        "company": "ASIANPAINT",
+        "speaker_role": "management"
+      },
+      "returned": [
+        "ASIANPAINT-Q2FY27-T-027",
+        "ASIANPAINT-Q2FY27-T-029",
+        "ASIANPAINT-Q2FY27-T-064",
+        "ASIANPAINT-Q2FY27-T-017",
+        "ASIANPAINT-Q2FY27-T-024",
+        "ASIANPAINT-Q2FY27-T-028"
+      ]
+    },
+    {
+      "step": 3,
+      "tool": "search_transcript",
+      "args": {
+        "quarter": "Q2FY27",
+        "speaker_role": "analyst",
+        "company": "ASIANPAINT",
+        "query": "risks competitive intensity anti dumping duty raw material inflation analysts"
+      },
+      "returned": [
+        "ASIANPAINT-Q2FY27-T-055",
+        "ASIANPAINT-Q2FY27-T-060",
+        "ASIANPAINT-Q2FY27-T-063",
+        "ASIANPAINT-Q2FY27-T-066",
+        "ASIANPAINT-Q2FY27-T-033",
+        "ASIANPAINT-Q2FY27-T-035"
+      ]
+    }
+  ],
+  "evidence_ids": [
+    "ASIANPAINT-Q2FY27-R-p17-3",
+    "ASIANPAINT-Q2FY27-R-p05-1",
+    "ASIANPAINT-Q2FY27-R-p12-2",
+    "ASIANPAINT-Q2FY27-R-p18-2",
+    "ASIANPAINT-Q1FY27-R-p10-1",
+    "ASIANPAINT-Q1FY27-R-p05-1",
+    "ASIANPAINT-Q1FY27-R-p13-1",
+    "ASIANPAINT-Q1FY27-R-p13-2",
+    "ASIANPAINT-Q1FY27-R-p12-1",
+    "ASIANPAINT-Q1FY27-R-p12-2",
+    "calc:Consolidated Net Sales (INR cr)",
+    "calc:Consolidated Net Profit after minority interest (INR cr)",
+    "ASIANPAINT-Q2FY27-T-027",
+    "ASIANPAINT-Q2FY27-T-029",
+    "ASIANPAINT-Q2FY27-T-064",
+    "ASIANPAINT-Q2FY27-T-017",
+    "ASIANPAINT-Q2FY27-T-024",
+    "ASIANPAINT-Q2FY27-T-028",
+    "ASIANPAINT-Q2FY27-T-055",
+    "ASIANPAINT-Q2FY27-T-060",
+    "ASIANPAINT-Q2FY27-T-063",
+    "ASIANPAINT-Q2FY27-T-066",
+    "ASIANPAINT-Q2FY27-T-033",
+    "ASIANPAINT-Q2FY27-T-035"
+  ],
+  "usage": {
+    "calls": 6,
+    "input_tokens": 37591,
+    "output_tokens": 2178,
+    "llm_seconds": 31.3,
+    "list_price_usd": 0.01672
+  },
+  "wall_seconds": 31.3,
+  "model": "gemini-3.5-flash-lite",
+  "agent_version": "v1"
+}

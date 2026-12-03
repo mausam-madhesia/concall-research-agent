@@ -1,0 +1,427 @@
+{
+  "note": {
+    "company": "Infosys",
+    "quarter": "Q2FY27",
+    "headline": {
+      "text": "Infosys delivered Q2 revenues of $5,145 million, representing a year-on-year growth of 1.5% and sequential growth of 1.2% in constant currency. Reported revenues reached ‹49,244 crore, up 10.7% year-on-year. Operating margin remained stable at 21.0%. Large deal TCV stood at $5.2 billion with 62% net new, and AI revenue reached 10.5% of total revenue. Net profit was ‹7,823 crore with basic EPS at ‹19.32, marking an 8.7% increase year-on-year.",
+      "numbers": [
+        {
+          "metric": "Revenue",
+          "value": 5145.0,
+          "unit": "USD million",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "Constant Currency Revenue Growth YoY",
+          "value": 1.5,
+          "unit": "%",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "Constant Currency Revenue Growth QoQ",
+          "value": 1.2,
+          "unit": "%",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "Revenue",
+          "value": 49244.0,
+          "unit": "INR crore",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "Operating Margin",
+          "value": 21.0,
+          "unit": "%",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "Large Deal TCV",
+          "value": 5.2,
+          "unit": "USD billion",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "AI Revenue Share",
+          "value": 10.5,
+          "unit": "%",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "Net Profit",
+          "value": 7823.0,
+          "unit": "INR crore",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "Basic EPS",
+          "value": 19.32,
+          "unit": "INR",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "Basic EPS YoY Growth",
+          "value": 8.7,
+          "unit": "%",
+          "period": "Q2FY27"
+        }
+      ],
+      "source_ids": [
+        "INFY-Q2FY27-R-p01-1",
+        "INFY-Q2FY27-R-p01-3",
+        "INFY-Q2FY27-F-p04-1"
+      ]
+    },
+    "guidance": [
+      {
+        "text": "Infosys revised its FY 27 revenue growth guidance to 1%-2% in constant currency and retained its operating margin guidance at 20%-22%.",
+        "numbers": [
+          {
+            "metric": "Revenue Growth Guidance",
+            "value": 1.0,
+            "unit": "%",
+            "period": "FY27"
+          },
+          {
+            "metric": "Revenue Growth Guidance",
+            "value": 2.0,
+            "unit": "%",
+            "period": "FY27"
+          },
+          {
+            "metric": "Operating Margin Guidance",
+            "value": 20.0,
+            "unit": "%",
+            "period": "FY27"
+          },
+          {
+            "metric": "Operating Margin Guidance",
+            "value": 22.0,
+            "unit": "%",
+            "period": "FY27"
+          }
+        ],
+        "source_ids": [
+          "INFY-Q2FY27-R-p01-3",
+          "INFY-Q2FY27-R-p01-2"
+        ]
+      }
+    ],
+    "margins": [
+      {
+        "text": "Operating margin for Q2FY27 was stable at 21.0% amidst heightened volatility and cost measures.",
+        "numbers": [
+          {
+            "metric": "Operating Margin",
+            "value": 21.0,
+            "unit": "%",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "INFY-Q2FY27-R-p01-3",
+          "INFY-Q2FY27-R-p01-2"
+        ]
+      }
+    ],
+    "qoq_changes": [
+      {
+        "text": "Revenues grew by 1.2% sequentially in constant currency terms, while AI revenues grew by 29% quarter-on-quarter.",
+        "numbers": [
+          {
+            "metric": "Constant Currency Revenue Growth QoQ",
+            "value": 1.2,
+            "unit": "%",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "AI Revenue Growth QoQ",
+            "value": 29.0,
+            "unit": "%",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "INFY-Q2FY27-R-p01-3",
+          "INFY-Q2FY27-R-p01-1"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "text": "Client spending remains cautious, reflecting geopolitical tensions, inflationary pressures, and shifting technology priorities, while pricing pressures increased due to higher competitive intensity.",
+        "numbers": [],
+        "source_ids": [
+          "INFY-Q2FY27-T-020",
+          "INFY-Q2FY27-T-039"
+        ]
+      }
+    ],
+    "management_tone": {
+      "label": "cautiously positive",
+      "rationale": {
+        "text": "Management highlights strong large deal wins and stable operating margins amidst heightened volatility, while noting a revised revenue growth guidance of 1% to 2% YoY in constant currency terms.",
+        "numbers": [
+          {
+            "metric": "Large Deal TCV",
+            "value": 5.2,
+            "unit": "USD billion",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "Operating Margin",
+            "value": 21.0,
+            "unit": "%",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "Revenue Growth Guidance",
+            "value": 1.0,
+            "unit": "%",
+            "period": "FY27"
+          },
+          {
+            "metric": "Revenue Growth Guidance",
+            "value": 2.0,
+            "unit": "%",
+            "period": "FY27"
+          },
+          {
+            "metric": "Operating Margin Guidance",
+            "value": 20.0,
+            "unit": "%",
+            "period": "FY27"
+          },
+          {
+            "metric": "Operating Margin Guidance",
+            "value": 22.0,
+            "unit": "%",
+            "period": "FY27"
+          }
+        ],
+        "source_ids": [
+          "INFY-Q2FY27-R-p01-1",
+          "INFY-Q2FY27-R-p01-2",
+          "INFY-Q2FY27-T-019"
+        ]
+      },
+      "evidence_quotes": [
+        {
+          "chunk_id": "INFY-Q2FY27-R-p01-1",
+          "quote": "We had strong large deals of $5.2 billion, including a mega deal of over $2 billion, reinforcing our position as a trusted partner in the marketplace when clients embark on large and complex transformation programs."
+        },
+        {
+          "chunk_id": "INFY-Q2FY27-R-p01-2",
+          "quote": "\"We delivered operating margins of 21.0% in Q2 amidst heightened volatility. Focus on cost and operational efficiency measures while making the required investments, have led to stable margins,\" said Jayesh Sanghrajka, CFO."
+        },
+        {
+          "chunk_id": "INFY-Q2FY27-T-019",
+          "quote": "Based on our Q2 performance and revised outlook for the rest of the year, our revenue growth guidance is 1% to 2% YoY in constant currency terms. Our operating margin guidance remains the same at 20% to 22%."
+        }
+      ]
+    }
+  },
+  "markdown": "# Infosys — Q2FY27 research note\n\n**Headline.** Infosys delivered Q2 revenues of $5,145 million, representing a year-on-year growth of 1.5% and sequential growth of 1.2% in constant currency. Reported revenues reached ‹49,244 crore, up 10.7% year-on-year. Operating margin remained stable at 21.0%. Large deal TCV stood at $5.2 billion with 62% net new, and AI revenue reached 10.5% of total revenue. Net profit was ‹7,823 crore with basic EPS at ‹19.32, marking an 8.7% increase year-on-year.\n<sub>sources: INFY-Q2FY27-R-p01-1, INFY-Q2FY27-R-p01-3, INFY-Q2FY27-F-p04-1</sub>\n\n## Guidance\n- Infosys revised its FY 27 revenue growth guidance to 1%-2% in constant currency and retained its operating margin guidance at 20%-22%.  \n  <sub>sources: INFY-Q2FY27-R-p01-3, INFY-Q2FY27-R-p01-2</sub>\n\n## Margins\n- Operating margin for Q2FY27 was stable at 21.0% amidst heightened volatility and cost measures.  \n  <sub>sources: INFY-Q2FY27-R-p01-3, INFY-Q2FY27-R-p01-2</sub>\n\n## Quarter-on-quarter changes\n- Revenues grew by 1.2% sequentially in constant currency terms, while AI revenues grew by 29% quarter-on-quarter.  \n  <sub>sources: INFY-Q2FY27-R-p01-3, INFY-Q2FY27-R-p01-1</sub>\n\n## Risks\n- Client spending remains cautious, reflecting geopolitical tensions, inflationary pressures, and shifting technology priorities, while pricing pressures increased due to higher competitive intensity.  \n  <sub>sources: INFY-Q2FY27-T-020, INFY-Q2FY27-T-039</sub>\n\n## Management tone\n**cautiously positive** — Management highlights strong large deal wins and stable operating margins amidst heightened volatility, while noting a revised revenue growth guidance of 1% to 2% YoY in constant currency terms.\n<sub>sources: INFY-Q2FY27-R-p01-1, INFY-Q2FY27-R-p01-2, INFY-Q2FY27-T-019</sub>\n> \"We had strong large deals of $5.2 billion, including a mega deal of over $2 billion, reinforcing our position as a trusted partner in the marketplace when clients embark on large and complex transformation programs.\" <sub>(INFY-Q2FY27-R-p01-1)</sub>\n> \"\"We delivered operating margins of 21.0% in Q2 amidst heightened volatility. Focus on cost and operational efficiency measures while making the required investments, have led to stable margins,\" said Jayesh Sanghrajka, CFO.\" <sub>(INFY-Q2FY27-R-p01-2)</sub>\n> \"Based on our Q2 performance and revised outlook for the rest of the year, our revenue growth guidance is 1% to 2% YoY in constant currency terms. Our operating margin guidance remains the same at 20% to 22%.\" <sub>(INFY-Q2FY27-T-019)</sub>",
+  "trace": [
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "company": "INFY",
+        "quarter": "Q2FY27",
+        "metric_query": "revenue INR USD constant currency YoY QoQ operating margin TCV large deal AI revenue net profit attrition headcount guidance"
+      },
+      "returned": [
+        "INFY-Q2FY27-R-p01-3",
+        "INFY-Q2FY27-R-p01-1",
+        "INFY-Q2FY27-F-p01-1",
+        "INFY-Q2FY27-R-p01-2"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q1FY27",
+        "metric_query": "revenue INR USD constant currency YoY QoQ operating margin TCV large deal AI revenue net profit attrition headcount guidance",
+        "company": "INFY"
+      },
+      "returned": [
+        "INFY-Q1FY27-R-p01-3",
+        "INFY-Q1FY27-F-p01-1",
+        "INFY-Q1FY27-R-p01-1",
+        "INFY-Q1FY27-R-p01-2"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "net profit INR crore Q2FY27 Q1FY27",
+        "quarter": "Q2FY27",
+        "company": "INFY"
+      },
+      "returned": [
+        "INFY-Q2FY27-R-p01-2",
+        "INFY-Q2FY27-R-p01-3",
+        "INFY-Q2FY27-F-p01-1",
+        "INFY-Q2FY27-F-p04-1"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q1FY27",
+        "metric_query": "net profit INR crore Q1FY27",
+        "company": "INFY"
+      },
+      "returned": [
+        "INFY-Q1FY27-R-p01-3",
+        "INFY-Q1FY27-F-p03-2",
+        "INFY-Q1FY27-R-p07-1",
+        "INFY-Q1FY27-F-p03-1"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "headcount attrition Q2FY27 Q1FY27",
+        "company": "INFY",
+        "quarter": "Q2FY27"
+      },
+      "returned": [
+        "INFY-Q2FY27-R-p01-2",
+        "INFY-Q2FY27-R-p01-3",
+        "INFY-Q2FY27-F-p01-1",
+        "INFY-Q2FY27-F-p02-1"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "compare_quarters",
+      "args": {
+        "current_source_id": "INFY-Q2FY27-R-p01-3",
+        "previous_source_id": "INFY-Q1FY27-R-p01-3",
+        "unit": "%",
+        "metric": "Operating Margin",
+        "previous_value": 21.1,
+        "current_value": 21
+      },
+      "returned": {
+        "metric": "Operating Margin",
+        "previous": 21.1,
+        "current": 21,
+        "unit": "%",
+        "absolute_change": -0.1,
+        "source_ids": [
+          "INFY-Q1FY27-R-p01-3",
+          "INFY-Q2FY27-R-p01-3"
+        ],
+        "change_bps": -10.0,
+        "note": "For % metrics, change is in percentage points / basis points, not % growth.",
+        "direction": "down"
+      }
+    },
+    {
+      "step": 2,
+      "tool": "get_management_remarks",
+      "args": {
+        "company": "INFY",
+        "quarter": "Q2FY27"
+      },
+      "returned": [
+        "INFY-Q2FY27-T-001",
+        "INFY-Q2FY27-T-002",
+        "INFY-Q2FY27-T-003"
+      ]
+    },
+    {
+      "step": 2,
+      "tool": "search_transcript",
+      "args": {
+        "query": "guidance revenue margin demand environment outlook AI",
+        "speaker_role": "management",
+        "company": "INFY",
+        "quarter": "Q2FY27"
+      },
+      "returned": [
+        "INFY-Q2FY27-T-019",
+        "INFY-Q2FY27-T-073",
+        "INFY-Q2FY27-T-020",
+        "INFY-Q2FY27-T-026",
+        "INFY-Q2FY27-T-025",
+        "INFY-Q2FY27-T-048"
+      ]
+    },
+    {
+      "step": 2,
+      "tool": "search_transcript",
+      "args": {
+        "company": "INFY",
+        "quarter": "Q2FY27",
+        "query": "risks concerns macro discretionary pricing wage attrition",
+        "speaker_role": "any"
+      },
+      "returned": [
+        "INFY-Q2FY27-T-026",
+        "INFY-Q2FY27-T-056",
+        "INFY-Q2FY27-T-068",
+        "INFY-Q2FY27-T-065",
+        "INFY-Q2FY27-T-039",
+        "INFY-Q2FY27-T-025"
+      ]
+    },
+    {
+      "step": "checklist",
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "net profit"
+      },
+      "returned": [
+        "INFY-Q2FY27-F-p03-2"
+      ]
+    }
+  ],
+  "evidence_ids": [
+    "INFY-Q2FY27-R-p01-3",
+    "INFY-Q2FY27-R-p01-1",
+    "INFY-Q2FY27-F-p01-1",
+    "INFY-Q2FY27-R-p01-2",
+    "INFY-Q1FY27-R-p01-3",
+    "INFY-Q1FY27-F-p01-1",
+    "INFY-Q1FY27-R-p01-1",
+    "INFY-Q1FY27-R-p01-2",
+    "INFY-Q2FY27-F-p04-1",
+    "INFY-Q1FY27-F-p03-2",
+    "INFY-Q1FY27-R-p07-1",
+    "INFY-Q1FY27-F-p03-1",
+    "INFY-Q2FY27-F-p02-1",
+    "INFY-Q2FY27-T-001",
+    "INFY-Q2FY27-T-002",
+    "INFY-Q2FY27-T-003",
+    "INFY-Q2FY27-T-019",
+    "INFY-Q2FY27-T-073",
+    "INFY-Q2FY27-T-020",
+    "INFY-Q2FY27-T-026",
+    "INFY-Q2FY27-T-025",
+    "INFY-Q2FY27-T-048",
+    "INFY-Q2FY27-T-056",
+    "INFY-Q2FY27-T-068",
+    "INFY-Q2FY27-T-065",
+    "INFY-Q2FY27-T-039",
+    "INFY-Q2FY27-F-p03-2"
+  ],
+  "repair_log": [],
+  "usage": {
+    "calls": 5,
+    "input_tokens": 51671,
+    "output_tokens": 2643,
+    "llm_seconds": 9.0,
+    "list_price_usd": 0.02211
+  },
+  "wall_seconds": 9.0,
+  "model": "gemini-3.5-flash-lite",
+  "agent_version": "v2"
+}

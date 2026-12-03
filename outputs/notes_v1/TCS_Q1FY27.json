@@ -1,0 +1,398 @@
+{
+  "note": {
+    "company": "TCS",
+    "quarter": "Q1FY27",
+    "headline": {
+      "text": "TCS reported Q1 FY27 revenue of ₹72,275 crore, representing a 2.2% increase QoQ and 13.9% increase YoY, alongside a total contract value (TCV) of $9.5 billion.",
+      "numbers": [
+        {
+          "metric": "Revenue",
+          "value": 72275.0,
+          "unit": "INR crore",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "Revenue Growth QoQ",
+          "value": 2.2,
+          "unit": "%",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "Revenue Growth YoY",
+          "value": 13.9,
+          "unit": "%",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "Total Contract Value (TCV)",
+          "value": 9.5,
+          "unit": "USD billion",
+          "period": "Q1FY27"
+        }
+      ],
+      "source_ids": [
+        "TCS-Q1FY27-R-p01-1"
+      ]
+    },
+    "guidance": [
+      {
+        "text": "Management noted that TCS does not provide any specific revenue or earnings guidance.",
+        "numbers": [],
+        "source_ids": [
+          "TCS-Q1FY27-T-010"
+        ]
+      }
+    ],
+    "margins": [
+      {
+        "text": "For Q1 FY27, the operating margin stood at 24.0% and the net margin was 19.2%.",
+        "numbers": [
+          {
+            "metric": "Operating Margin",
+            "value": 24.0,
+            "unit": "%",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Net Margin",
+            "value": 19.2,
+            "unit": "%",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "TCS-Q1FY27-R-p01-1"
+        ]
+      }
+    ],
+    "qoq_changes": [
+      {
+        "text": "Constant currency revenue grew by 0.4% QoQ in Q1 FY27.",
+        "numbers": [
+          {
+            "metric": "Constant Currency Revenue Growth QoQ",
+            "value": 0.4,
+            "unit": "%",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "TCS-Q1FY27-R-p01-1"
+        ]
+      },
+      {
+        "text": "Operating margin decreased by 130 basis points sequentially, impacted by annual wage hikes of 170 basis points.",
+        "numbers": [
+          {
+            "metric": "Operating Margin Change QoQ",
+            "value": -130.0,
+            "unit": "bps",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Wage Hike Impact on Operating Margin",
+            "value": 170.0,
+            "unit": "bps",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "TCS-Q1FY27-T-012",
+          "TCS-Q1FY27-T-014"
+        ]
+      },
+      {
+        "text": "Annualized AI revenue reached $2.6 billion in Q1 FY27, up 13.6% QoQ.",
+        "numbers": [
+          {
+            "metric": "Annualized AI Revenue",
+            "value": 2.6,
+            "unit": "USD billion",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Annualized AI Revenue Growth QoQ",
+            "value": 13.6,
+            "unit": "%",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "TCS-Q1FY27-R-p01-1",
+          "TCS-Q1FY27-T-011"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "text": "Management highlighted ongoing macroeconomic and geopolitical uncertainties, which led some clients to defer projects during the quarter.",
+        "numbers": [],
+        "source_ids": [
+          "TCS-Q1FY27-T-011",
+          "TCS-Q1FY27-T-027"
+        ]
+      },
+      {
+        "text": "The Consumer Business Group experienced headwinds from inflationary pressures and geopolitical uncertainties impacting discretionary spend.",
+        "numbers": [],
+        "source_ids": [
+          "TCS-Q1FY27-T-022"
+        ]
+      },
+      {
+        "text": "Manufacturing faced softness in segments like auto, with decision-making influenced by tariff pressure, macro uncertainty, EV recalibration, and supply chain challenges.",
+        "numbers": [],
+        "source_ids": [
+          "TCS-Q1FY27-T-022"
+        ]
+      }
+    ],
+    "management_tone": {
+      "label": "cautiously positive",
+      "rationale": {
+        "text": "Management expressed optimism regarding demand resumption in Q2 due to pent-up technology backlogs and strong deal wins, despite current macroeconomic and geopolitical headwinds.",
+        "numbers": [],
+        "source_ids": [
+          "TCS-Q1FY27-T-027",
+          "TCS-Q1FY27-T-092"
+        ]
+      }
+    }
+  },
+  "markdown": "# TCS — Q1FY27 research note\n\n**Headline.** TCS reported Q1 FY27 revenue of ₹72,275 crore, representing a 2.2% increase QoQ and 13.9% increase YoY, alongside a total contract value (TCV) of $9.5 billion.\n<sub>sources: TCS-Q1FY27-R-p01-1</sub>\n\n## Guidance\n- Management noted that TCS does not provide any specific revenue or earnings guidance.  \n  <sub>sources: TCS-Q1FY27-T-010</sub>\n\n## Margins\n- For Q1 FY27, the operating margin stood at 24.0% and the net margin was 19.2%.  \n  <sub>sources: TCS-Q1FY27-R-p01-1</sub>\n\n## Quarter-on-quarter changes\n- Constant currency revenue grew by 0.4% QoQ in Q1 FY27.  \n  <sub>sources: TCS-Q1FY27-R-p01-1</sub>\n- Operating margin decreased by 130 basis points sequentially, impacted by annual wage hikes of 170 basis points.  \n  <sub>sources: TCS-Q1FY27-T-012, TCS-Q1FY27-T-014</sub>\n- Annualized AI revenue reached $2.6 billion in Q1 FY27, up 13.6% QoQ.  \n  <sub>sources: TCS-Q1FY27-R-p01-1, TCS-Q1FY27-T-011</sub>\n\n## Risks\n- Management highlighted ongoing macroeconomic and geopolitical uncertainties, which led some clients to defer projects during the quarter.  \n  <sub>sources: TCS-Q1FY27-T-011, TCS-Q1FY27-T-027</sub>\n- The Consumer Business Group experienced headwinds from inflationary pressures and geopolitical uncertainties impacting discretionary spend.  \n  <sub>sources: TCS-Q1FY27-T-022</sub>\n- Manufacturing faced softness in segments like auto, with decision-making influenced by tariff pressure, macro uncertainty, EV recalibration, and supply chain challenges.  \n  <sub>sources: TCS-Q1FY27-T-022</sub>\n\n## Management tone\n**cautiously positive** — Management expressed optimism regarding demand resumption in Q2 due to pent-up technology backlogs and strong deal wins, despite current macroeconomic and geopolitical headwinds.\n<sub>sources: TCS-Q1FY27-T-027, TCS-Q1FY27-T-092</sub>",
+  "trace": [
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q1FY27",
+        "metric_query": "revenue net profit margin",
+        "company": "TCS"
+      },
+      "returned": [
+        "TCS-Q1FY27-F-p04-1",
+        "TCS-Q1FY27-R-p01-1",
+        "TCS-Q1FY27-F-p21-1",
+        "TCS-Q1FY27-R-p10-1"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_management_remarks",
+      "args": {
+        "company": "TCS",
+        "quarter": "Q1FY27"
+      },
+      "returned": [
+        "TCS-Q1FY27-T-002",
+        "TCS-Q1FY27-T-003",
+        "TCS-Q1FY27-T-004",
+        "TCS-Q1FY27-T-005",
+        "TCS-Q1FY27-T-006",
+        "TCS-Q1FY27-T-007",
+        "TCS-Q1FY27-T-008",
+        "TCS-Q1FY27-T-009",
+        "TCS-Q1FY27-T-010",
+        "TCS-Q1FY27-T-011",
+        "TCS-Q1FY27-T-012",
+        "TCS-Q1FY27-T-013",
+        "TCS-Q1FY27-T-014",
+        "TCS-Q1FY27-T-015"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "search_transcript",
+      "args": {
+        "quarter": "Q1FY27",
+        "query": "guidance outlook demand",
+        "speaker_role": "management",
+        "company": "TCS"
+      },
+      "returned": [
+        "TCS-Q1FY27-T-010",
+        "TCS-Q1FY27-T-022",
+        "TCS-Q1FY27-T-027",
+        "TCS-Q1FY27-T-092",
+        "TCS-Q1FY27-T-013",
+        "TCS-Q1FY27-T-024"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "search_transcript",
+      "args": {
+        "query": "margin operating margin currency headwinds",
+        "quarter": "Q1FY27",
+        "speaker_role": "management",
+        "company": "TCS"
+      },
+      "returned": [
+        "TCS-Q1FY27-T-092",
+        "TCS-Q1FY27-T-014",
+        "TCS-Q1FY27-T-015",
+        "TCS-Q1FY27-T-004",
+        "TCS-Q1FY27-T-023",
+        "TCS-Q1FY27-T-011"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "search_transcript",
+      "args": {
+        "quarter": "Q1FY27",
+        "speaker_role": "any",
+        "query": "risks concerns macro headwinds discretionary spend",
+        "company": "TCS"
+      },
+      "returned": [
+        "TCS-Q1FY27-T-022",
+        "TCS-Q1FY27-T-026",
+        "TCS-Q1FY27-T-010",
+        "TCS-Q1FY27-T-087",
+        "TCS-Q1FY27-T-064",
+        "TCS-Q1FY27-T-023"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "compare_quarters",
+      "args": {
+        "unit": "INR cr",
+        "metric": "Revenue (INR cr)",
+        "previous_value": 70698,
+        "current_value": 72275
+      },
+      "returned": {
+        "metric": "Revenue (INR cr)",
+        "previous": 70698,
+        "current": 72275,
+        "unit": "INR cr",
+        "absolute_change": 1577,
+        "pct_change": 2.23,
+        "direction": "up"
+      }
+    },
+    {
+      "step": 1,
+      "tool": "compare_quarters",
+      "args": {
+        "unit": "USD $M",
+        "metric": "USD Revenue ($M)",
+        "previous_value": 7624,
+        "current_value": 7624
+      },
+      "returned": {
+        "metric": "USD Revenue ($M)",
+        "previous": 7624,
+        "current": 7624,
+        "unit": "USD $M",
+        "absolute_change": 0,
+        "pct_change": 0.0,
+        "direction": "flat"
+      }
+    },
+    {
+      "step": 1,
+      "tool": "compare_quarters",
+      "args": {
+        "metric": "Net Profit (INR cr)",
+        "current_value": 13849,
+        "previous_value": 13718,
+        "unit": "INR cr"
+      },
+      "returned": {
+        "metric": "Net Profit (INR cr)",
+        "previous": 13718,
+        "current": 13849,
+        "unit": "INR cr",
+        "absolute_change": 131,
+        "pct_change": 0.95,
+        "direction": "up"
+      }
+    },
+    {
+      "step": 1,
+      "tool": "compare_quarters",
+      "args": {
+        "metric": "Operating Margin %",
+        "unit": "%",
+        "previous_value": 25.3,
+        "current_value": 24
+      },
+      "returned": {
+        "metric": "Operating Margin %",
+        "previous": 25.3,
+        "current": 24,
+        "unit": "%",
+        "absolute_change": -1.3,
+        "change_bps": -130.0,
+        "note": "For % metrics, change is in percentage points / basis points, not % growth.",
+        "direction": "down"
+      }
+    },
+    {
+      "step": 1,
+      "tool": "compare_quarters",
+      "args": {
+        "previous_value": 19.4,
+        "metric": "Net Margin %",
+        "current_value": 19.2,
+        "unit": "%"
+      },
+      "returned": {
+        "metric": "Net Margin %",
+        "previous": 19.4,
+        "current": 19.2,
+        "unit": "%",
+        "absolute_change": -0.2,
+        "change_bps": -20.0,
+        "note": "For % metrics, change is in percentage points / basis points, not % growth.",
+        "direction": "down"
+      }
+    }
+  ],
+  "evidence_ids": [
+    "TCS-Q1FY27-F-p04-1",
+    "TCS-Q1FY27-R-p01-1",
+    "TCS-Q1FY27-F-p21-1",
+    "TCS-Q1FY27-R-p10-1",
+    "TCS-Q1FY27-T-002",
+    "TCS-Q1FY27-T-003",
+    "TCS-Q1FY27-T-004",
+    "TCS-Q1FY27-T-005",
+    "TCS-Q1FY27-T-006",
+    "TCS-Q1FY27-T-007",
+    "TCS-Q1FY27-T-008",
+    "TCS-Q1FY27-T-009",
+    "TCS-Q1FY27-T-010",
+    "TCS-Q1FY27-T-011",
+    "TCS-Q1FY27-T-012",
+    "TCS-Q1FY27-T-013",
+    "TCS-Q1FY27-T-014",
+    "TCS-Q1FY27-T-015",
+    "TCS-Q1FY27-T-022",
+    "TCS-Q1FY27-T-027",
+    "TCS-Q1FY27-T-092",
+    "TCS-Q1FY27-T-024",
+    "TCS-Q1FY27-T-023",
+    "TCS-Q1FY27-T-026",
+    "TCS-Q1FY27-T-087",
+    "TCS-Q1FY27-T-064",
+    "calc:Revenue (INR cr)",
+    "calc:USD Revenue ($M)",
+    "calc:Net Profit (INR cr)",
+    "calc:Operating Margin %",
+    "calc:Net Margin %"
+  ],
+  "usage": {
+    "calls": 4,
+    "input_tokens": 25882,
+    "output_tokens": 1873,
+    "llm_seconds": 9.9,
+    "list_price_usd": 0.01245
+  },
+  "wall_seconds": 9.9,
+  "model": "gemini-3.5-flash-lite",
+  "agent_version": "v1"
+}

@@ -1,0 +1,384 @@
+{
+  "note": {
+    "company": "Kotak Mahindra Bank",
+    "quarter": "Q1FY27",
+    "headline": {
+      "text": "Kotak Mahindra Bank delivered standalone PAT of INR 4,123 crore, up 26% year-on-year, while consolidated PAT reached INR 5,480 crore, representing a 23% year-on-year increase.",
+      "numbers": [
+        {
+          "metric": "Standalone PAT",
+          "value": 4123.0,
+          "unit": "INR crore",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "Standalone PAT YoY growth",
+          "value": 26.0,
+          "unit": "percent",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "Consolidated PAT",
+          "value": 5480.0,
+          "unit": "INR crore",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "Consolidated PAT YoY growth",
+          "value": 23.0,
+          "unit": "percent",
+          "period": "Q1FY27"
+        }
+      ],
+      "source_ids": [
+        "KOTAKBANK-Q1FY27-T-002",
+        "KOTAKBANK-Q1FY27-R-p01-1"
+      ]
+    },
+    "guidance": [
+      {
+        "text": "Management stated that the acquisition of Deutsche Bank's retail, private banking, and wealth businesses is expected to close in September 2027.",
+        "numbers": [],
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-T-004"
+        ]
+      },
+      {
+        "text": "The one-time impact of expected credit loss (ECL) transition is estimated to be less than 2% of the net worth.",
+        "numbers": [
+          {
+            "metric": "ECL transition impact on net worth",
+            "value": 2.0,
+            "unit": "percent",
+            "period": "ongoing"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-T-086"
+        ]
+      },
+      {
+        "text": "Upon implementation of ECL, ongoing credit costs are expected to increase by about 12 to 15 basis points.",
+        "numbers": [
+          {
+            "metric": "expected credit cost increase",
+            "value": 12.0,
+            "unit": "bps",
+            "period": "steady state"
+          },
+          {
+            "metric": "expected credit cost increase upper bound",
+            "value": 15.0,
+            "unit": "bps",
+            "period": "steady state"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-T-086"
+        ]
+      }
+    ],
+    "margins": [
+      {
+        "text": "Net interest margin (NIM) for the standalone bank remained steady at 4.53% for Q1FY27.",
+        "numbers": [
+          {
+            "metric": "Net Interest Margin",
+            "value": 4.53,
+            "unit": "percent",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-T-003",
+          "KOTAKBANK-Q1FY27-T-007"
+        ]
+      },
+      {
+        "text": "Cost of funds remained stable at 4.46% during the quarter, comparable to previous quarters.",
+        "numbers": [
+          {
+            "metric": "Cost of funds",
+            "value": 4.46,
+            "unit": "percent",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-T-007"
+        ]
+      }
+    ],
+    "qoq_changes": [
+      {
+        "text": "Standalone customer assets grew by 5% on a sequential quarter-on-quarter basis.",
+        "numbers": [
+          {
+            "metric": "Customer assets QoQ growth",
+            "value": 5.0,
+            "unit": "percent",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-T-006"
+        ]
+      },
+      {
+        "text": "Standalone Profit Before Tax (PBT) grew by 2% sequentially, while operating profit increased by 5%.",
+        "numbers": [
+          {
+            "metric": "PBT QoQ growth",
+            "value": 2.0,
+            "unit": "percent",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Operating profit QoQ growth",
+            "value": 5.0,
+            "unit": "percent",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-T-007"
+        ]
+      },
+      {
+        "text": "Gross NPA slightly decreased to 1.18% from 1.20% on a sequential quarter basis.",
+        "numbers": [
+          {
+            "metric": "Gross NPA",
+            "value": 1.18,
+            "unit": "percent",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Prior quarter Gross NPA",
+            "value": 1.2,
+            "unit": "percent",
+            "period": "Q4FY26"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-T-008"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "text": "Management noted that geopolitical tensions and El Nino conditions pose potential seasonal and external risks to specific sectors like tractor finance and capital market businesses.",
+        "numbers": [],
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-T-005",
+          "KOTAKBANK-Q1FY27-T-013"
+        ]
+      },
+      {
+        "text": "Slippages increased to INR 1,321 crore from INR 1,018 crore in the previous quarter, driven largely by commercial vehicle and tractor finance portfolios.",
+        "numbers": [
+          {
+            "metric": "Slippages",
+            "value": 1321.0,
+            "unit": "INR crore",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Previous quarter slippages",
+            "value": 1018.0,
+            "unit": "INR crore",
+            "period": "Q4FY26"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-T-008",
+          "KOTAKBANK-Q1FY27-T-009"
+        ]
+      }
+    ],
+    "management_tone": {
+      "label": "cautiously positive",
+      "rationale": {
+        "text": "Management emphasizes steady NIMs of 4.53%, solid 23% YoY growth in consolidated PAT to INR 5,480 crore, and controlled credit costs at 46 bps, while remaining watchful of macroeconomic and geopolitical uncertainties.",
+        "numbers": [
+          {
+            "metric": "Net Interest Margin",
+            "value": 4.53,
+            "unit": "percent",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Consolidated PAT",
+            "value": 5480.0,
+            "unit": "INR crore",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Consolidated PAT YoY growth",
+            "value": 23.0,
+            "unit": "percent",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "Credit cost",
+            "value": 46.0,
+            "unit": "bps",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "KOTAKBANK-Q1FY27-T-003",
+          "KOTAKBANK-Q1FY27-T-004",
+          "KOTAKBANK-Q1FY27-T-010"
+        ]
+      }
+    }
+  },
+  "markdown": "# Kotak Mahindra Bank — Q1FY27 research note\n\n**Headline.** Kotak Mahindra Bank delivered standalone PAT of INR 4,123 crore, up 26% year-on-year, while consolidated PAT reached INR 5,480 crore, representing a 23% year-on-year increase.\n<sub>sources: KOTAKBANK-Q1FY27-T-002, KOTAKBANK-Q1FY27-R-p01-1</sub>\n\n## Guidance\n- Management stated that the acquisition of Deutsche Bank's retail, private banking, and wealth businesses is expected to close in September 2027.  \n  <sub>sources: KOTAKBANK-Q1FY27-T-004</sub>\n- The one-time impact of expected credit loss (ECL) transition is estimated to be less than 2% of the net worth.  \n  <sub>sources: KOTAKBANK-Q1FY27-T-086</sub>\n- Upon implementation of ECL, ongoing credit costs are expected to increase by about 12 to 15 basis points.  \n  <sub>sources: KOTAKBANK-Q1FY27-T-086</sub>\n\n## Margins\n- Net interest margin (NIM) for the standalone bank remained steady at 4.53% for Q1FY27.  \n  <sub>sources: KOTAKBANK-Q1FY27-T-003, KOTAKBANK-Q1FY27-T-007</sub>\n- Cost of funds remained stable at 4.46% during the quarter, comparable to previous quarters.  \n  <sub>sources: KOTAKBANK-Q1FY27-T-007</sub>\n\n## Quarter-on-quarter changes\n- Standalone customer assets grew by 5% on a sequential quarter-on-quarter basis.  \n  <sub>sources: KOTAKBANK-Q1FY27-T-006</sub>\n- Standalone Profit Before Tax (PBT) grew by 2% sequentially, while operating profit increased by 5%.  \n  <sub>sources: KOTAKBANK-Q1FY27-T-007</sub>\n- Gross NPA slightly decreased to 1.18% from 1.20% on a sequential quarter basis.  \n  <sub>sources: KOTAKBANK-Q1FY27-T-008</sub>\n\n## Risks\n- Management noted that geopolitical tensions and El Nino conditions pose potential seasonal and external risks to specific sectors like tractor finance and capital market businesses.  \n  <sub>sources: KOTAKBANK-Q1FY27-T-005, KOTAKBANK-Q1FY27-T-013</sub>\n- Slippages increased to INR 1,321 crore from INR 1,018 crore in the previous quarter, driven largely by commercial vehicle and tractor finance portfolios.  \n  <sub>sources: KOTAKBANK-Q1FY27-T-008, KOTAKBANK-Q1FY27-T-009</sub>\n\n## Management tone\n**cautiously positive** — Management emphasizes steady NIMs of 4.53%, solid 23% YoY growth in consolidated PAT to INR 5,480 crore, and controlled credit costs at 46 bps, while remaining watchful of macroeconomic and geopolitical uncertainties.\n<sub>sources: KOTAKBANK-Q1FY27-T-003, KOTAKBANK-Q1FY27-T-004, KOTAKBANK-Q1FY27-T-010</sub>",
+  "trace": [],
+  "evidence_ids": [
+    "KOTAKBANK-Q1FY27-T-001",
+    "KOTAKBANK-Q1FY27-T-002",
+    "KOTAKBANK-Q1FY27-T-003",
+    "KOTAKBANK-Q1FY27-T-004",
+    "KOTAKBANK-Q1FY27-T-005",
+    "KOTAKBANK-Q1FY27-T-006",
+    "KOTAKBANK-Q1FY27-T-007",
+    "KOTAKBANK-Q1FY27-T-008",
+    "KOTAKBANK-Q1FY27-T-009",
+    "KOTAKBANK-Q1FY27-T-010",
+    "KOTAKBANK-Q1FY27-T-011",
+    "KOTAKBANK-Q1FY27-T-012",
+    "KOTAKBANK-Q1FY27-T-013",
+    "KOTAKBANK-Q1FY27-T-014",
+    "KOTAKBANK-Q1FY27-T-015",
+    "KOTAKBANK-Q1FY27-T-016",
+    "KOTAKBANK-Q1FY27-T-017",
+    "KOTAKBANK-Q1FY27-T-018",
+    "KOTAKBANK-Q1FY27-T-019",
+    "KOTAKBANK-Q1FY27-T-020",
+    "KOTAKBANK-Q1FY27-T-021",
+    "KOTAKBANK-Q1FY27-T-022",
+    "KOTAKBANK-Q1FY27-T-023",
+    "KOTAKBANK-Q1FY27-T-024",
+    "KOTAKBANK-Q1FY27-T-025",
+    "KOTAKBANK-Q1FY27-T-026",
+    "KOTAKBANK-Q1FY27-T-027",
+    "KOTAKBANK-Q1FY27-T-028",
+    "KOTAKBANK-Q1FY27-T-029",
+    "KOTAKBANK-Q1FY27-T-030",
+    "KOTAKBANK-Q1FY27-T-031",
+    "KOTAKBANK-Q1FY27-T-032",
+    "KOTAKBANK-Q1FY27-T-033",
+    "KOTAKBANK-Q1FY27-T-034",
+    "KOTAKBANK-Q1FY27-T-035",
+    "KOTAKBANK-Q1FY27-T-036",
+    "KOTAKBANK-Q1FY27-T-037",
+    "KOTAKBANK-Q1FY27-T-038",
+    "KOTAKBANK-Q1FY27-T-039",
+    "KOTAKBANK-Q1FY27-T-040",
+    "KOTAKBANK-Q1FY27-T-041",
+    "KOTAKBANK-Q1FY27-T-042",
+    "KOTAKBANK-Q1FY27-T-043",
+    "KOTAKBANK-Q1FY27-T-044",
+    "KOTAKBANK-Q1FY27-T-045",
+    "KOTAKBANK-Q1FY27-T-046",
+    "KOTAKBANK-Q1FY27-T-047",
+    "KOTAKBANK-Q1FY27-T-048",
+    "KOTAKBANK-Q1FY27-T-049",
+    "KOTAKBANK-Q1FY27-T-050",
+    "KOTAKBANK-Q1FY27-T-051",
+    "KOTAKBANK-Q1FY27-T-052",
+    "KOTAKBANK-Q1FY27-T-053",
+    "KOTAKBANK-Q1FY27-T-054",
+    "KOTAKBANK-Q1FY27-T-055",
+    "KOTAKBANK-Q1FY27-T-056",
+    "KOTAKBANK-Q1FY27-T-057",
+    "KOTAKBANK-Q1FY27-T-058",
+    "KOTAKBANK-Q1FY27-T-059",
+    "KOTAKBANK-Q1FY27-T-060",
+    "KOTAKBANK-Q1FY27-T-061",
+    "KOTAKBANK-Q1FY27-T-062",
+    "KOTAKBANK-Q1FY27-T-063",
+    "KOTAKBANK-Q1FY27-T-064",
+    "KOTAKBANK-Q1FY27-T-065",
+    "KOTAKBANK-Q1FY27-T-066",
+    "KOTAKBANK-Q1FY27-T-067",
+    "KOTAKBANK-Q1FY27-T-068",
+    "KOTAKBANK-Q1FY27-T-069",
+    "KOTAKBANK-Q1FY27-T-070",
+    "KOTAKBANK-Q1FY27-T-071",
+    "KOTAKBANK-Q1FY27-T-072",
+    "KOTAKBANK-Q1FY27-T-073",
+    "KOTAKBANK-Q1FY27-T-074",
+    "KOTAKBANK-Q1FY27-T-075",
+    "KOTAKBANK-Q1FY27-T-076",
+    "KOTAKBANK-Q1FY27-T-077",
+    "KOTAKBANK-Q1FY27-T-078",
+    "KOTAKBANK-Q1FY27-T-079",
+    "KOTAKBANK-Q1FY27-T-080",
+    "KOTAKBANK-Q1FY27-T-081",
+    "KOTAKBANK-Q1FY27-T-082",
+    "KOTAKBANK-Q1FY27-T-083",
+    "KOTAKBANK-Q1FY27-T-084",
+    "KOTAKBANK-Q1FY27-T-085",
+    "KOTAKBANK-Q1FY27-T-086",
+    "KOTAKBANK-Q1FY27-T-087",
+    "KOTAKBANK-Q1FY27-T-088",
+    "KOTAKBANK-Q1FY27-T-089",
+    "KOTAKBANK-Q1FY27-T-090",
+    "KOTAKBANK-Q1FY27-T-091",
+    "KOTAKBANK-Q1FY27-T-092",
+    "KOTAKBANK-Q1FY27-T-093",
+    "KOTAKBANK-Q1FY27-T-094",
+    "KOTAKBANK-Q1FY27-T-095",
+    "KOTAKBANK-Q1FY27-T-096",
+    "KOTAKBANK-Q1FY27-T-097",
+    "KOTAKBANK-Q1FY27-T-098",
+    "KOTAKBANK-Q1FY27-T-099",
+    "KOTAKBANK-Q1FY27-T-100",
+    "KOTAKBANK-Q1FY27-T-101",
+    "KOTAKBANK-Q1FY27-T-102",
+    "KOTAKBANK-Q1FY27-T-103",
+    "KOTAKBANK-Q1FY27-T-104",
+    "KOTAKBANK-Q1FY27-T-105",
+    "KOTAKBANK-Q1FY27-T-106",
+    "KOTAKBANK-Q1FY27-T-107",
+    "KOTAKBANK-Q1FY27-T-108",
+    "KOTAKBANK-Q1FY27-T-109",
+    "KOTAKBANK-Q1FY27-T-110",
+    "KOTAKBANK-Q1FY27-T-111",
+    "KOTAKBANK-Q1FY27-T-112",
+    "KOTAKBANK-Q1FY27-T-113",
+    "KOTAKBANK-Q1FY27-T-114",
+    "KOTAKBANK-Q1FY27-T-115",
+    "KOTAKBANK-Q1FY27-T-116",
+    "KOTAKBANK-Q1FY27-T-117",
+    "KOTAKBANK-Q1FY27-T-118",
+    "KOTAKBANK-Q1FY27-T-119",
+    "KOTAKBANK-Q1FY27-T-120",
+    "KOTAKBANK-Q1FY27-T-121",
+    "KOTAKBANK-Q1FY27-T-122",
+    "KOTAKBANK-Q1FY27-R-p01-1",
+    "KOTAKBANK-Q1FY27-R-p01-2",
+    "KOTAKBANK-Q1FY27-R-p01-3",
+    "KOTAKBANK-Q1FY27-R-p02-1",
+    "KOTAKBANK-Q1FY27-R-p02-2",
+    "KOTAKBANK-Q1FY27-R-p02-3",
+    "KOTAKBANK-Q1FY27-R-p03-1",
+    "KOTAKBANK-Q1FY27-R-p03-2",
+    "KOTAKBANK-Q1FY27-R-p04-1",
+    "KOTAKBANK-Q1FY27-R-p04-2",
+    "KOTAKBANK-Q1FY27-R-p04-3"
+  ],
+  "usage": {
+    "calls": 1,
+    "input_tokens": 18007,
+    "output_tokens": 2131,
+    "llm_seconds": 16.7,
+    "list_price_usd": 0.01073
+  },
+  "wall_seconds": 16.7,
+  "model": "gemini-3.5-flash-lite",
+  "agent_version": "v0"
+}

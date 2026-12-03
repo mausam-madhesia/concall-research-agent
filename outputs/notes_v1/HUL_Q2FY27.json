@@ -1,0 +1,406 @@
+{
+  "note": {
+    "company": "Hindustan Unilever",
+    "quarter": "Q2FY27",
+    "headline": {
+      "text": "Hindustan Unilever reported a turnover of Rs. 18,071 crores in Q2FY27 with an Underlying Sales Growth of 15% and Underlying Volume Growth of 7%, while Profit After Tax before exceptional items grew 9% to Rs. 2,795 crores.",
+      "numbers": [
+        {
+          "metric": "Turnover",
+          "value": 18071.0,
+          "unit": "INR cr",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "Underlying Sales Growth",
+          "value": 15.0,
+          "unit": "%",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "Underlying Volume Growth",
+          "value": 7.0,
+          "unit": "%",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "PAT before exceptional items",
+          "value": 2795.0,
+          "unit": "INR cr",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "PAT before exceptional items growth",
+          "value": 9.0,
+          "unit": "%",
+          "period": "Q2FY27"
+        }
+      ],
+      "source_ids": [
+        "HUL-Q2FY27-T-003",
+        "HUL-Q2FY27-T-004",
+        "HUL-Q2FY27-T-008"
+      ]
+    },
+    "guidance": [
+      {
+        "text": "The company expects FY27 to be better than FY26 driven by portfolio and channel transformation under the WINI strategy.",
+        "numbers": [
+          {
+            "metric": "FY",
+            "value": 27.0,
+            "unit": "year",
+            "period": "FY27"
+          },
+          {
+            "metric": "FY",
+            "value": 26.0,
+            "unit": "year",
+            "period": "FY26"
+          }
+        ],
+        "source_ids": [
+          "HUL-Q2FY27-R-p34-1"
+        ]
+      },
+      {
+        "text": "Consolidated EBITDA Margin is expected to be within the current guided range of 22% to 24% for the medium term.",
+        "numbers": [
+          {
+            "metric": "Consolidated EBITDA Margin",
+            "value": 22.0,
+            "unit": "%",
+            "period": "medium term"
+          },
+          {
+            "metric": "Consolidated EBITDA Margin",
+            "value": 24.0,
+            "unit": "%",
+            "period": "medium term"
+          }
+        ],
+        "source_ids": [
+          "HUL-Q2FY27-R-p34-1",
+          "HUL-Q2FY27-T-013"
+        ]
+      }
+    ],
+    "margins": [
+      {
+        "text": "The company delivered an EBITDA Margin of 22.6% in Q2FY27, remaining well within the guided range.",
+        "numbers": [
+          {
+            "metric": "EBITDA Margin",
+            "value": 22.6,
+            "unit": "%",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "HUL-Q2FY27-T-008"
+        ]
+      }
+    ],
+    "qoq_changes": [
+      {
+        "text": "Home Care and Beauty & Wellbeing delivered strong double-digit USG driven by strong double-digit UVG, while Personal Care and Foods saw sequential step-ups delivering 9% USG each.",
+        "numbers": [
+          {
+            "metric": "Personal Care USG",
+            "value": 9.0,
+            "unit": "%",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "Foods USG",
+            "value": 9.0,
+            "unit": "%",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "HUL-Q2FY27-T-003",
+          "HUL-Q2FY27-T-004"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "text": "Commodity prices remained elevated and commodity inflation is expected to continue in the short term.",
+        "numbers": [],
+        "source_ids": [
+          "HUL-Q2FY27-R-p34-1",
+          "HUL-Q2FY27-T-003"
+        ]
+      },
+      {
+        "text": "The global geopolitical environment remained volatile during the quarter.",
+        "numbers": [],
+        "source_ids": [
+          "HUL-Q2FY27-T-003"
+        ]
+      }
+    ],
+    "management_tone": {
+      "label": "positive",
+      "rationale": {
+        "text": "Management expressed confidence backed by a robust 15% underlying sales growth, strong 7% underlying volume growth, and a resilient underlying demand environment.",
+        "numbers": [
+          {
+            "metric": "Underlying Sales Growth",
+            "value": 15.0,
+            "unit": "%",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "Underlying Volume Growth",
+            "value": 7.0,
+            "unit": "%",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "HUL-Q2FY27-T-003",
+          "HUL-Q2FY27-T-008",
+          "HUL-Q2FY27-T-012"
+        ]
+      }
+    }
+  },
+  "markdown": "# Hindustan Unilever — Q2FY27 research note\n\n**Headline.** Hindustan Unilever reported a turnover of Rs. 18,071 crores in Q2FY27 with an Underlying Sales Growth of 15% and Underlying Volume Growth of 7%, while Profit After Tax before exceptional items grew 9% to Rs. 2,795 crores.\n<sub>sources: HUL-Q2FY27-T-003, HUL-Q2FY27-T-004, HUL-Q2FY27-T-008</sub>\n\n## Guidance\n- The company expects FY27 to be better than FY26 driven by portfolio and channel transformation under the WINI strategy.  \n  <sub>sources: HUL-Q2FY27-R-p34-1</sub>\n- Consolidated EBITDA Margin is expected to be within the current guided range of 22% to 24% for the medium term.  \n  <sub>sources: HUL-Q2FY27-R-p34-1, HUL-Q2FY27-T-013</sub>\n\n## Margins\n- The company delivered an EBITDA Margin of 22.6% in Q2FY27, remaining well within the guided range.  \n  <sub>sources: HUL-Q2FY27-T-008</sub>\n\n## Quarter-on-quarter changes\n- Home Care and Beauty & Wellbeing delivered strong double-digit USG driven by strong double-digit UVG, while Personal Care and Foods saw sequential step-ups delivering 9% USG each.  \n  <sub>sources: HUL-Q2FY27-T-003, HUL-Q2FY27-T-004</sub>\n\n## Risks\n- Commodity prices remained elevated and commodity inflation is expected to continue in the short term.  \n  <sub>sources: HUL-Q2FY27-R-p34-1, HUL-Q2FY27-T-003</sub>\n- The global geopolitical environment remained volatile during the quarter.  \n  <sub>sources: HUL-Q2FY27-T-003</sub>\n\n## Management tone\n**positive** — Management expressed confidence backed by a robust 15% underlying sales growth, strong 7% underlying volume growth, and a resilient underlying demand environment.\n<sub>sources: HUL-Q2FY27-T-003, HUL-Q2FY27-T-008, HUL-Q2FY27-T-012</sub>",
+  "trace": [
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q2FY27",
+        "company": "HUL",
+        "metric_query": "revenue turnover net profit EBITDA margin Q2FY27"
+      },
+      "returned": [
+        "HUL-Q2FY27-R-p34-1",
+        "HUL-Q2FY27-P-p18-1",
+        "HUL-Q2FY27-R-p29-1",
+        "HUL-Q2FY27-P-p13-1"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "revenue turnover net profit EBITDA margin Q1FY27",
+        "quarter": "Q1FY27",
+        "company": "HUL"
+      },
+      "returned": [
+        "HUL-Q1FY27-R-p29-1",
+        "HUL-Q1FY27-P-p17-1",
+        "HUL-Q1FY27-R-p06-1",
+        "HUL-Q1FY27-R-p11-1"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_management_remarks",
+      "args": {
+        "company": "HUL",
+        "quarter": "Q2FY27"
+      },
+      "returned": [
+        "HUL-Q2FY27-T-002",
+        "HUL-Q2FY27-T-003",
+        "HUL-Q2FY27-T-004",
+        "HUL-Q2FY27-T-005",
+        "HUL-Q2FY27-T-006",
+        "HUL-Q2FY27-T-007",
+        "HUL-Q2FY27-T-008",
+        "HUL-Q2FY27-T-009",
+        "HUL-Q2FY27-T-010",
+        "HUL-Q2FY27-T-011",
+        "HUL-Q2FY27-T-012",
+        "HUL-Q2FY27-T-013",
+        "HUL-Q2FY27-T-014"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "search_transcript",
+      "args": {
+        "query": "guidance outlook demand margin growth",
+        "speaker_role": "management",
+        "company": "HUL",
+        "quarter": "Q2FY27"
+      },
+      "returned": [
+        "HUL-Q2FY27-T-079",
+        "HUL-Q2FY27-T-071",
+        "HUL-Q2FY27-T-017",
+        "HUL-Q2FY27-T-003",
+        "HUL-Q2FY27-T-012",
+        "HUL-Q2FY27-T-008"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "company": "HUL",
+        "metric_query": "Revenue from operations Q2FY27",
+        "quarter": "Q2FY27"
+      },
+      "returned": [
+        "HUL-Q2FY27-R-p29-1",
+        "HUL-Q2FY27-P-p13-1",
+        "HUL-Q2FY27-R-p14-1",
+        "HUL-Q2FY27-R-p15-1"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "company": "HUL",
+        "quarter": "Q1FY27",
+        "metric_query": "Revenue from operations Q1FY27"
+      },
+      "returned": [
+        "HUL-Q1FY27-R-p29-1",
+        "HUL-Q1FY27-P-p17-1",
+        "HUL-Q1FY27-R-p11-1",
+        "HUL-Q1FY27-R-p06-1"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q2FY27",
+        "metric_query": "Net Profit Q2FY27",
+        "company": "HUL"
+      },
+      "returned": [
+        "HUL-Q2FY27-R-p29-1",
+        "HUL-Q2FY27-P-p13-1",
+        "HUL-Q2FY27-R-p34-1",
+        "HUL-Q2FY27-P-p18-1"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "get_metric",
+      "args": {
+        "company": "HUL",
+        "quarter": "Q1FY27",
+        "metric_query": "Net Profit Q1FY27"
+      },
+      "returned": [
+        "HUL-Q1FY27-R-p06-1",
+        "HUL-Q1FY27-R-p11-1",
+        "HUL-Q1FY27-R-p29-1",
+        "HUL-Q1FY27-P-p17-1"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "compare_quarters",
+      "args": {
+        "previous_value": 16514,
+        "unit": "INR cr",
+        "current_value": 18071,
+        "metric": "Revenue from operations"
+      },
+      "returned": {
+        "metric": "Revenue from operations",
+        "previous": 16514,
+        "current": 18071,
+        "unit": "INR cr",
+        "absolute_change": 1557,
+        "pct_change": 9.43,
+        "direction": "up"
+      }
+    },
+    {
+      "step": 1,
+      "tool": "compare_quarters",
+      "args": {
+        "previous_value": 2631,
+        "unit": "INR cr",
+        "current_value": 2795,
+        "metric": "PAT before exceptional items"
+      },
+      "returned": {
+        "metric": "PAT before exceptional items",
+        "previous": 2631,
+        "current": 2795,
+        "unit": "INR cr",
+        "absolute_change": 164,
+        "pct_change": 6.23,
+        "direction": "up"
+      }
+    },
+    {
+      "step": 1,
+      "tool": "search_transcript",
+      "args": {
+        "query": "risk raw material commodity inflation margin pressure",
+        "company": "HUL",
+        "speaker_role": "analyst",
+        "quarter": "Q2FY27"
+      },
+      "returned": [
+        "HUL-Q2FY27-T-019",
+        "HUL-Q2FY27-T-023",
+        "HUL-Q2FY27-T-016",
+        "HUL-Q2FY27-T-028",
+        "HUL-Q2FY27-T-083",
+        "HUL-Q2FY27-T-086"
+      ]
+    }
+  ],
+  "evidence_ids": [
+    "HUL-Q2FY27-R-p34-1",
+    "HUL-Q2FY27-P-p18-1",
+    "HUL-Q2FY27-R-p29-1",
+    "HUL-Q2FY27-P-p13-1",
+    "HUL-Q1FY27-R-p29-1",
+    "HUL-Q1FY27-P-p17-1",
+    "HUL-Q1FY27-R-p06-1",
+    "HUL-Q1FY27-R-p11-1",
+    "HUL-Q2FY27-T-002",
+    "HUL-Q2FY27-T-003",
+    "HUL-Q2FY27-T-004",
+    "HUL-Q2FY27-T-005",
+    "HUL-Q2FY27-T-006",
+    "HUL-Q2FY27-T-007",
+    "HUL-Q2FY27-T-008",
+    "HUL-Q2FY27-T-009",
+    "HUL-Q2FY27-T-010",
+    "HUL-Q2FY27-T-011",
+    "HUL-Q2FY27-T-012",
+    "HUL-Q2FY27-T-013",
+    "HUL-Q2FY27-T-014",
+    "HUL-Q2FY27-T-079",
+    "HUL-Q2FY27-T-071",
+    "HUL-Q2FY27-T-017",
+    "HUL-Q2FY27-R-p14-1",
+    "HUL-Q2FY27-R-p15-1",
+    "calc:Revenue from operations",
+    "calc:PAT before exceptional items",
+    "HUL-Q2FY27-T-019",
+    "HUL-Q2FY27-T-023",
+    "HUL-Q2FY27-T-016",
+    "HUL-Q2FY27-T-028",
+    "HUL-Q2FY27-T-083",
+    "HUL-Q2FY27-T-086"
+  ],
+  "usage": {
+    "calls": 4,
+    "input_tokens": 42818,
+    "output_tokens": 1949,
+    "llm_seconds": 21.3,
+    "list_price_usd": 0.01772
+  },
+  "wall_seconds": 21.3,
+  "model": "gemini-3.5-flash-lite",
+  "agent_version": "v1"
+}

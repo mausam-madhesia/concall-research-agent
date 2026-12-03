@@ -1,0 +1,484 @@
+{
+  "note": {
+    "company": "TCS",
+    "quarter": "Q2FY27",
+    "headline": {
+      "text": "TCS reported Q2 FY27 revenue of ₹73,188 crore, up 1.3% QoQ and 11.2% YoY, with constant currency revenue growing 0.5% QoQ and 2.8% YoY, and an order book TCV of $9.6 billion.",
+      "numbers": [
+        {
+          "metric": "Revenue",
+          "value": 73188.0,
+          "unit": "INR cr",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "Revenue QoQ growth",
+          "value": 1.3,
+          "unit": "%",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "Revenue YoY growth",
+          "value": 11.2,
+          "unit": "%",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "Constant currency revenue QoQ growth",
+          "value": 0.5,
+          "unit": "%",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "Constant currency revenue YoY growth",
+          "value": 2.8,
+          "unit": "%",
+          "period": "Q2FY27"
+        },
+        {
+          "metric": "Total Contract Value",
+          "value": 9.6,
+          "unit": "$B",
+          "period": "Q2FY27"
+        }
+      ],
+      "source_ids": [
+        "TCS-Q2FY27-R-p01-1",
+        "TCS-Q2FY27-T-011",
+        "TCS-Q2FY27-T-014"
+      ]
+    },
+    "guidance": [
+      {
+        "text": "Management stated that the company does not provide specific revenue or earnings guidance.",
+        "numbers": [],
+        "source_ids": [
+          "TCS-Q2FY27-T-010"
+        ]
+      },
+      {
+        "text": "Looking ahead into the second half, management anticipates headwinds including acquisition-related dilution from MHP impacting by about 50 basis points, normal furlough seasonality, and continued ecosystem investments.",
+        "numbers": [
+          {
+            "metric": "MHP dilution impact",
+            "value": 50.0,
+            "unit": "bps",
+            "period": "H2FY27"
+          }
+        ],
+        "source_ids": [
+          "TCS-Q2FY27-T-046"
+        ]
+      }
+    ],
+    "margins": [
+      {
+        "text": "Operating margin for Q2 FY27 remained stable sequentially at 24.0%.",
+        "numbers": [
+          {
+            "metric": "Operating Margin",
+            "value": 24.0,
+            "unit": "%",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "TCS-Q2FY27-F-p04-1",
+          "TCS-Q2FY27-T-014"
+        ]
+      },
+      {
+        "text": "Net profit for Q2 FY27 was ₹13,884 crore with a net margin of 19.0%.",
+        "numbers": [
+          {
+            "metric": "Net Profit",
+            "value": 138840.0,
+            "unit": "INR Mn",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "Net Margin",
+            "value": 19.0,
+            "unit": "%",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "TCS-Q2FY27-R-p01-1",
+          "TCS-Q2FY27-F-p14-1"
+        ]
+      }
+    ],
+    "qoq_changes": [
+      {
+        "text": "USD revenue grew by 0.2% sequentially to $7,642 million in Q2 FY27.",
+        "numbers": [
+          {
+            "metric": "USD Revenue QoQ growth",
+            "value": 0.2,
+            "unit": "%",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "USD Revenue",
+            "value": 7642.0,
+            "unit": "$M",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "TCS-Q2FY27-F-p04-1"
+        ]
+      },
+      {
+        "text": "Closing headcount increased to 598,056 in Q2 FY27 from 593,798 in Q1 FY27.",
+        "numbers": [
+          {
+            "metric": "Closing headcount",
+            "value": 598056.0,
+            "unit": "employees",
+            "period": "Q2FY27"
+          },
+          {
+            "metric": "Closing headcount",
+            "value": 593798.0,
+            "unit": "employees",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "TCS-Q2FY27-F-p04-1",
+          "TCS-Q1FY27-F-p04-1"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "text": "Discretionary programs without near-term value remain under scrutiny in an environment that remains selective and uneven.",
+        "numbers": [],
+        "source_ids": [
+          "TCS-Q2FY27-T-011",
+          "TCS-Q2FY27-T-012"
+        ]
+      },
+      {
+        "text": "Near-term margin headwinds include subcontractor expenses, M&A initiatives, acquisition-related dilution, and normal furlough seasonality.",
+        "numbers": [],
+        "source_ids": [
+          "TCS-Q2FY27-T-046",
+          "TCS-Q2FY27-T-082"
+        ]
+      }
+    ],
+    "management_tone": {
+      "label": "cautiously positive",
+      "rationale": {
+        "text": "Management highlighted sustained growth momentum, robust large deals, and AI revenue crossing 10% of overall revenue at $3.1 billion, while acknowledging selective demand and near-term margin headwinds.",
+        "numbers": [
+          {
+            "metric": "Annualized AI Revenue",
+            "value": 3.1,
+            "unit": "$B",
+            "period": "Q2FY27"
+          }
+        ],
+        "source_ids": [
+          "TCS-Q2FY27-R-p01-1",
+          "TCS-Q2FY27-T-011",
+          "TCS-Q2FY27-T-012"
+        ]
+      }
+    }
+  },
+  "markdown": "# TCS — Q2FY27 research note\n\n**Headline.** TCS reported Q2 FY27 revenue of ₹73,188 crore, up 1.3% QoQ and 11.2% YoY, with constant currency revenue growing 0.5% QoQ and 2.8% YoY, and an order book TCV of $9.6 billion.\n<sub>sources: TCS-Q2FY27-R-p01-1, TCS-Q2FY27-T-011, TCS-Q2FY27-T-014</sub>\n\n## Guidance\n- Management stated that the company does not provide specific revenue or earnings guidance.  \n  <sub>sources: TCS-Q2FY27-T-010</sub>\n- Looking ahead into the second half, management anticipates headwinds including acquisition-related dilution from MHP impacting by about 50 basis points, normal furlough seasonality, and continued ecosystem investments.  \n  <sub>sources: TCS-Q2FY27-T-046</sub>\n\n## Margins\n- Operating margin for Q2 FY27 remained stable sequentially at 24.0%.  \n  <sub>sources: TCS-Q2FY27-F-p04-1, TCS-Q2FY27-T-014</sub>\n- Net profit for Q2 FY27 was ₹13,884 crore with a net margin of 19.0%.  \n  <sub>sources: TCS-Q2FY27-R-p01-1, TCS-Q2FY27-F-p14-1</sub>\n\n## Quarter-on-quarter changes\n- USD revenue grew by 0.2% sequentially to $7,642 million in Q2 FY27.  \n  <sub>sources: TCS-Q2FY27-F-p04-1</sub>\n- Closing headcount increased to 598,056 in Q2 FY27 from 593,798 in Q1 FY27.  \n  <sub>sources: TCS-Q2FY27-F-p04-1, TCS-Q1FY27-F-p04-1</sub>\n\n## Risks\n- Discretionary programs without near-term value remain under scrutiny in an environment that remains selective and uneven.  \n  <sub>sources: TCS-Q2FY27-T-011, TCS-Q2FY27-T-012</sub>\n- Near-term margin headwinds include subcontractor expenses, M&A initiatives, acquisition-related dilution, and normal furlough seasonality.  \n  <sub>sources: TCS-Q2FY27-T-046, TCS-Q2FY27-T-082</sub>\n\n## Management tone\n**cautiously positive** — Management highlighted sustained growth momentum, robust large deals, and AI revenue crossing 10% of overall revenue at $3.1 billion, while acknowledging selective demand and near-term margin headwinds.\n<sub>sources: TCS-Q2FY27-R-p01-1, TCS-Q2FY27-T-011, TCS-Q2FY27-T-012</sub>",
+  "trace": [
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q2FY27",
+        "metric_query": "revenue",
+        "company": "TCS"
+      },
+      "returned": [
+        "TCS-Q2FY27-F-p04-1",
+        "TCS-Q2FY27-R-p01-1",
+        "TCS-Q2FY27-F-p18-1",
+        "TCS-Q2FY27-F-p14-1"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "metric_query": "revenue",
+        "quarter": "Q1FY27",
+        "company": "TCS"
+      },
+      "returned": [
+        "TCS-Q1FY27-F-p04-1",
+        "TCS-Q1FY27-F-p18-1",
+        "TCS-Q1FY27-R-p01-1",
+        "TCS-Q1FY27-F-p14-1"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q2FY27",
+        "metric_query": "operating margin OR EBIT margin",
+        "company": "TCS"
+      },
+      "returned": [
+        "TCS-Q2FY27-F-p04-1",
+        "TCS-Q2FY27-F-p05-1",
+        "TCS-Q2FY27-F-p06-1",
+        "TCS-Q2FY27-R-p01-1"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_metric",
+      "args": {
+        "quarter": "Q1FY27",
+        "company": "TCS",
+        "metric_query": "operating margin OR EBIT margin"
+      },
+      "returned": [
+        "TCS-Q1FY27-R-p01-1",
+        "TCS-Q1FY27-F-p04-1",
+        "TCS-Q1FY27-F-p05-1",
+        "TCS-Q1FY27-F-p06-1"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "search_transcript",
+      "args": {
+        "company": "TCS",
+        "speaker_role": "management",
+        "query": "guidance outlook demand",
+        "quarter": "Q2FY27"
+      },
+      "returned": [
+        "TCS-Q2FY27-T-010",
+        "TCS-Q2FY27-T-095",
+        "TCS-Q2FY27-T-106",
+        "TCS-Q2FY27-T-013",
+        "TCS-Q2FY27-T-032",
+        "TCS-Q2FY27-T-076"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "search_transcript",
+      "args": {
+        "quarter": "Q2FY27",
+        "query": "risks headwinds concerns",
+        "speaker_role": "any",
+        "company": "TCS"
+      },
+      "returned": [
+        "TCS-Q2FY27-T-046",
+        "TCS-Q2FY27-T-010",
+        "TCS-Q2FY27-T-082",
+        "TCS-Q2FY27-T-014",
+        "TCS-Q2FY27-T-001",
+        "TCS-Q2FY27-T-002"
+      ]
+    },
+    {
+      "step": 0,
+      "tool": "get_management_remarks",
+      "args": {
+        "company": "TCS",
+        "quarter": "Q2FY27"
+      },
+      "returned": [
+        "TCS-Q2FY27-T-002",
+        "TCS-Q2FY27-T-003",
+        "TCS-Q2FY27-T-004",
+        "TCS-Q2FY27-T-005",
+        "TCS-Q2FY27-T-006",
+        "TCS-Q2FY27-T-007",
+        "TCS-Q2FY27-T-008",
+        "TCS-Q2FY27-T-009",
+        "TCS-Q2FY27-T-010",
+        "TCS-Q2FY27-T-011",
+        "TCS-Q2FY27-T-012",
+        "TCS-Q2FY27-T-013",
+        "TCS-Q2FY27-T-014",
+        "TCS-Q2FY27-T-015"
+      ]
+    },
+    {
+      "step": 1,
+      "tool": "compare_quarters",
+      "args": {
+        "metric": "INR Revenue (Mn)",
+        "current_value": 731880,
+        "previous_value": 722750,
+        "unit": "INR cr"
+      },
+      "returned": {
+        "metric": "INR Revenue (Mn)",
+        "previous": 722750,
+        "current": 731880,
+        "unit": "INR cr",
+        "absolute_change": 9130,
+        "pct_change": 1.26,
+        "direction": "up"
+      }
+    },
+    {
+      "step": 1,
+      "tool": "compare_quarters",
+      "args": {
+        "metric": "USD Revenue ($M)",
+        "previous_value": 7624,
+        "current_value": 7642,
+        "unit": "$M"
+      },
+      "returned": {
+        "metric": "USD Revenue ($M)",
+        "previous": 7624,
+        "current": 7642,
+        "unit": "$M",
+        "absolute_change": 18,
+        "pct_change": 0.24,
+        "direction": "up"
+      }
+    },
+    {
+      "step": 1,
+      "tool": "compare_quarters",
+      "args": {
+        "metric": "Operating Margin (%)",
+        "current_value": 24,
+        "previous_value": 24,
+        "unit": "%"
+      },
+      "returned": {
+        "metric": "Operating Margin (%)",
+        "previous": 24,
+        "current": 24,
+        "unit": "%",
+        "absolute_change": 0,
+        "change_bps": 0,
+        "note": "For % metrics, change is in percentage points / basis points, not % growth.",
+        "direction": "flat"
+      }
+    },
+    {
+      "step": 1,
+      "tool": "compare_quarters",
+      "args": {
+        "unit": "%",
+        "current_value": 19,
+        "metric": "Net Margin (%)",
+        "previous_value": 19.2
+      },
+      "returned": {
+        "metric": "Net Margin (%)",
+        "previous": 19.2,
+        "current": 19,
+        "unit": "%",
+        "absolute_change": -0.2,
+        "change_bps": -20.0,
+        "note": "For % metrics, change is in percentage points / basis points, not % growth.",
+        "direction": "down"
+      }
+    },
+    {
+      "step": 1,
+      "tool": "compare_quarters",
+      "args": {
+        "metric": "Net Income (Mn)",
+        "unit": "INR cr",
+        "previous_value": 138490,
+        "current_value": 138840
+      },
+      "returned": {
+        "metric": "Net Income (Mn)",
+        "previous": 138490,
+        "current": 138840,
+        "unit": "INR cr",
+        "absolute_change": 350,
+        "pct_change": 0.25,
+        "direction": "up"
+      }
+    },
+    {
+      "step": 1,
+      "tool": "search_transcript",
+      "args": {
+        "quarter": "Q2FY27",
+        "company": "TCS",
+        "query": "subcontractors headwinds risks margin MHP Best Buy",
+        "speaker_role": "any"
+      },
+      "returned": [
+        "TCS-Q2FY27-T-046",
+        "TCS-Q2FY27-T-045",
+        "TCS-Q2FY27-T-082",
+        "TCS-Q2FY27-T-085",
+        "TCS-Q2FY27-T-086",
+        "TCS-Q2FY27-T-014"
+      ]
+    }
+  ],
+  "evidence_ids": [
+    "TCS-Q2FY27-F-p04-1",
+    "TCS-Q2FY27-R-p01-1",
+    "TCS-Q2FY27-F-p18-1",
+    "TCS-Q2FY27-F-p14-1",
+    "TCS-Q1FY27-F-p04-1",
+    "TCS-Q1FY27-F-p18-1",
+    "TCS-Q1FY27-R-p01-1",
+    "TCS-Q1FY27-F-p14-1",
+    "TCS-Q2FY27-F-p05-1",
+    "TCS-Q2FY27-F-p06-1",
+    "TCS-Q1FY27-F-p05-1",
+    "TCS-Q1FY27-F-p06-1",
+    "TCS-Q2FY27-T-010",
+    "TCS-Q2FY27-T-095",
+    "TCS-Q2FY27-T-106",
+    "TCS-Q2FY27-T-013",
+    "TCS-Q2FY27-T-032",
+    "TCS-Q2FY27-T-076",
+    "TCS-Q2FY27-T-046",
+    "TCS-Q2FY27-T-082",
+    "TCS-Q2FY27-T-014",
+    "TCS-Q2FY27-T-001",
+    "TCS-Q2FY27-T-002",
+    "TCS-Q2FY27-T-003",
+    "TCS-Q2FY27-T-004",
+    "TCS-Q2FY27-T-005",
+    "TCS-Q2FY27-T-006",
+    "TCS-Q2FY27-T-007",
+    "TCS-Q2FY27-T-008",
+    "TCS-Q2FY27-T-009",
+    "TCS-Q2FY27-T-011",
+    "TCS-Q2FY27-T-012",
+    "TCS-Q2FY27-T-015",
+    "calc:INR Revenue (Mn)",
+    "calc:USD Revenue ($M)",
+    "calc:Operating Margin (%)",
+    "calc:Net Margin (%)",
+    "calc:Net Income (Mn)",
+    "TCS-Q2FY27-T-045",
+    "TCS-Q2FY27-T-085",
+    "TCS-Q2FY27-T-086"
+  ],
+  "usage": {
+    "calls": 4,
+    "input_tokens": 34811,
+    "output_tokens": 2317,
+    "llm_seconds": 16.1,
+    "list_price_usd": 0.01624
+  },
+  "wall_seconds": 16.1,
+  "model": "gemini-3.5-flash-lite",
+  "agent_version": "v1"
+}

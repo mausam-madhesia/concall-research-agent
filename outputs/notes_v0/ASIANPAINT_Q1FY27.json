@@ -1,0 +1,297 @@
+{
+  "note": {
+    "company": "Asian Paints",
+    "quarter": "Q1FY27",
+    "headline": {
+      "text": "Asian Paints reported a strong Q1FY27 with consolidated net sales increasing by 17.9% to INR 10,521.4 crore and standalone net sales growing 16.7% to INR 9,156.5 crore, supported by a 9.0% volume growth in the Indian decorative business.",
+      "numbers": [
+        {
+          "metric": "consolidated net sales growth",
+          "value": 17.9,
+          "unit": "percent",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "consolidated net sales",
+          "value": 10521.4,
+          "unit": "INR crore",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "standalone net sales growth",
+          "value": 16.7,
+          "unit": "percent",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "standalone net sales",
+          "value": 9156.5,
+          "unit": "INR crore",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "decorative volume growth",
+          "value": 9.0,
+          "unit": "percent",
+          "period": "Q1FY27"
+        },
+        {
+          "metric": "decorative value growth",
+          "value": 16.6,
+          "unit": "percent",
+          "period": "Q1FY27"
+        }
+      ],
+      "source_ids": [
+        "ASIANPAINT-Q1FY27-T-015",
+        "ASIANPAINT-Q1FY27-R-p12-1"
+      ]
+    },
+    "guidance": [
+      {
+        "text": "Management has provided a volume growth guidance band of 8% to 10% for the full financial year FY27 and expects consolidated PBDIT margins to remain within the 18% to 20% range.",
+        "numbers": [
+          {
+            "metric": "annual volume growth guidance",
+            "value": 8.0,
+            "unit": "percent",
+            "period": "FY27"
+          },
+          {
+            "metric": "annual volume growth guidance",
+            "value": 10.0,
+            "unit": "percent",
+            "period": "FY27"
+          },
+          {
+            "metric": "PBDIT margin guidance",
+            "value": 18.0,
+            "unit": "percent",
+            "period": "FY27"
+          },
+          {
+            "metric": "PBDIT margin guidance",
+            "value": 20.0,
+            "unit": "percent",
+            "period": "FY27"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q1FY27-T-035",
+          "ASIANPAINT-Q1FY27-T-037"
+        ]
+      }
+    ],
+    "margins": [
+      {
+        "text": "Consolidated PBDIT margin expanded by 240 basis points year-on-year to reach 20.6%, while standalone PBDIT margin improved to 22.0% up 259 basis points.",
+        "numbers": [
+          {
+            "metric": "consolidated PBDIT margin expansion",
+            "value": 240.0,
+            "unit": "basis points",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "consolidated PBDIT margin",
+            "value": 20.6,
+            "unit": "percent",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "standalone PBDIT margin",
+            "value": 22.0,
+            "unit": "percent",
+            "period": "Q1FY27"
+          },
+          {
+            "metric": "standalone PBDIT margin expansion",
+            "value": 259.0,
+            "unit": "basis points",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q1FY27-T-022",
+          "ASIANPAINT-Q1FY27-R-p12-1"
+        ]
+      }
+    ],
+    "qoq_changes": [
+      {
+        "text": "Standalone revenue from operations grew quarter-on-quarter from INR 7,920.24 crore in Q4FY26 to INR 9,183.44 crore in Q1FY27.",
+        "numbers": [
+          {
+            "metric": "standalone revenue from operations",
+            "value": 7920.24,
+            "unit": "INR crore",
+            "period": "Q4FY26"
+          },
+          {
+            "metric": "standalone revenue from operations",
+            "value": 9183.44,
+            "unit": "INR crore",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q1FY27-R-p05-1"
+        ]
+      }
+    ],
+    "risks": [
+      {
+        "text": "Management highlighted ongoing volatility in raw material and crude-derived prices, alongside intense competitive pressures across all segments as key risks.",
+        "numbers": [],
+        "source_ids": [
+          "ASIANPAINT-Q1FY27-T-023",
+          "ASIANPAINT-Q1FY27-T-081"
+        ]
+      }
+    ],
+    "management_tone": {
+      "label": "cautiously positive",
+      "rationale": {
+        "text": "Management expresses satisfaction with strong volume growth and margin expansion in Q1, but remains watchful of raw material volatility and intense competitive intensity going forward.",
+        "numbers": [
+          {
+            "metric": "volume growth",
+            "value": 9.0,
+            "unit": "percent",
+            "period": "Q1FY27"
+          }
+        ],
+        "source_ids": [
+          "ASIANPAINT-Q1FY27-T-015",
+          "ASIANPAINT-Q1FY27-T-023"
+        ]
+      }
+    }
+  },
+  "markdown": "# Asian Paints — Q1FY27 research note\n\n**Headline.** Asian Paints reported a strong Q1FY27 with consolidated net sales increasing by 17.9% to INR 10,521.4 crore and standalone net sales growing 16.7% to INR 9,156.5 crore, supported by a 9.0% volume growth in the Indian decorative business.\n<sub>sources: ASIANPAINT-Q1FY27-T-015, ASIANPAINT-Q1FY27-R-p12-1</sub>\n\n## Guidance\n- Management has provided a volume growth guidance band of 8% to 10% for the full financial year FY27 and expects consolidated PBDIT margins to remain within the 18% to 20% range.  \n  <sub>sources: ASIANPAINT-Q1FY27-T-035, ASIANPAINT-Q1FY27-T-037</sub>\n\n## Margins\n- Consolidated PBDIT margin expanded by 240 basis points year-on-year to reach 20.6%, while standalone PBDIT margin improved to 22.0% up 259 basis points.  \n  <sub>sources: ASIANPAINT-Q1FY27-T-022, ASIANPAINT-Q1FY27-R-p12-1</sub>\n\n## Quarter-on-quarter changes\n- Standalone revenue from operations grew quarter-on-quarter from INR 7,920.24 crore in Q4FY26 to INR 9,183.44 crore in Q1FY27.  \n  <sub>sources: ASIANPAINT-Q1FY27-R-p05-1</sub>\n\n## Risks\n- Management highlighted ongoing volatility in raw material and crude-derived prices, alongside intense competitive pressures across all segments as key risks.  \n  <sub>sources: ASIANPAINT-Q1FY27-T-023, ASIANPAINT-Q1FY27-T-081</sub>\n\n## Management tone\n**cautiously positive** — Management expresses satisfaction with strong volume growth and margin expansion in Q1, but remains watchful of raw material volatility and intense competitive intensity going forward.\n<sub>sources: ASIANPAINT-Q1FY27-T-015, ASIANPAINT-Q1FY27-T-023</sub>",
+  "trace": [],
+  "evidence_ids": [
+    "ASIANPAINT-Q1FY27-T-001",
+    "ASIANPAINT-Q1FY27-T-002",
+    "ASIANPAINT-Q1FY27-T-003",
+    "ASIANPAINT-Q1FY27-T-004",
+    "ASIANPAINT-Q1FY27-T-005",
+    "ASIANPAINT-Q1FY27-T-006",
+    "ASIANPAINT-Q1FY27-T-007",
+    "ASIANPAINT-Q1FY27-T-008",
+    "ASIANPAINT-Q1FY27-T-009",
+    "ASIANPAINT-Q1FY27-T-010",
+    "ASIANPAINT-Q1FY27-T-011",
+    "ASIANPAINT-Q1FY27-T-012",
+    "ASIANPAINT-Q1FY27-T-013",
+    "ASIANPAINT-Q1FY27-T-014",
+    "ASIANPAINT-Q1FY27-T-015",
+    "ASIANPAINT-Q1FY27-T-016",
+    "ASIANPAINT-Q1FY27-T-017",
+    "ASIANPAINT-Q1FY27-T-018",
+    "ASIANPAINT-Q1FY27-T-019",
+    "ASIANPAINT-Q1FY27-T-020",
+    "ASIANPAINT-Q1FY27-T-021",
+    "ASIANPAINT-Q1FY27-T-022",
+    "ASIANPAINT-Q1FY27-T-023",
+    "ASIANPAINT-Q1FY27-T-024",
+    "ASIANPAINT-Q1FY27-T-025",
+    "ASIANPAINT-Q1FY27-T-026",
+    "ASIANPAINT-Q1FY27-T-027",
+    "ASIANPAINT-Q1FY27-T-028",
+    "ASIANPAINT-Q1FY27-T-029",
+    "ASIANPAINT-Q1FY27-T-030",
+    "ASIANPAINT-Q1FY27-T-031",
+    "ASIANPAINT-Q1FY27-T-032",
+    "ASIANPAINT-Q1FY27-T-033",
+    "ASIANPAINT-Q1FY27-T-034",
+    "ASIANPAINT-Q1FY27-T-035",
+    "ASIANPAINT-Q1FY27-T-036",
+    "ASIANPAINT-Q1FY27-T-037",
+    "ASIANPAINT-Q1FY27-T-038",
+    "ASIANPAINT-Q1FY27-T-039",
+    "ASIANPAINT-Q1FY27-T-040",
+    "ASIANPAINT-Q1FY27-T-041",
+    "ASIANPAINT-Q1FY27-T-042",
+    "ASIANPAINT-Q1FY27-T-043",
+    "ASIANPAINT-Q1FY27-T-044",
+    "ASIANPAINT-Q1FY27-T-045",
+    "ASIANPAINT-Q1FY27-T-046",
+    "ASIANPAINT-Q1FY27-T-047",
+    "ASIANPAINT-Q1FY27-T-048",
+    "ASIANPAINT-Q1FY27-T-049",
+    "ASIANPAINT-Q1FY27-T-050",
+    "ASIANPAINT-Q1FY27-T-051",
+    "ASIANPAINT-Q1FY27-T-052",
+    "ASIANPAINT-Q1FY27-T-053",
+    "ASIANPAINT-Q1FY27-T-054",
+    "ASIANPAINT-Q1FY27-T-055",
+    "ASIANPAINT-Q1FY27-T-056",
+    "ASIANPAINT-Q1FY27-T-057",
+    "ASIANPAINT-Q1FY27-T-058",
+    "ASIANPAINT-Q1FY27-T-059",
+    "ASIANPAINT-Q1FY27-T-060",
+    "ASIANPAINT-Q1FY27-T-061",
+    "ASIANPAINT-Q1FY27-T-062",
+    "ASIANPAINT-Q1FY27-T-063",
+    "ASIANPAINT-Q1FY27-T-064",
+    "ASIANPAINT-Q1FY27-T-065",
+    "ASIANPAINT-Q1FY27-T-066",
+    "ASIANPAINT-Q1FY27-T-067",
+    "ASIANPAINT-Q1FY27-T-068",
+    "ASIANPAINT-Q1FY27-T-069",
+    "ASIANPAINT-Q1FY27-T-070",
+    "ASIANPAINT-Q1FY27-T-071",
+    "ASIANPAINT-Q1FY27-T-072",
+    "ASIANPAINT-Q1FY27-T-073",
+    "ASIANPAINT-Q1FY27-T-074",
+    "ASIANPAINT-Q1FY27-T-075",
+    "ASIANPAINT-Q1FY27-T-076",
+    "ASIANPAINT-Q1FY27-T-077",
+    "ASIANPAINT-Q1FY27-T-078",
+    "ASIANPAINT-Q1FY27-T-079",
+    "ASIANPAINT-Q1FY27-T-080",
+    "ASIANPAINT-Q1FY27-T-081",
+    "ASIANPAINT-Q1FY27-T-082",
+    "ASIANPAINT-Q1FY27-T-083",
+    "ASIANPAINT-Q1FY27-R-p01-1",
+    "ASIANPAINT-Q1FY27-R-p01-2",
+    "ASIANPAINT-Q1FY27-R-p02-1",
+    "ASIANPAINT-Q1FY27-R-p03-1",
+    "ASIANPAINT-Q1FY27-R-p03-2",
+    "ASIANPAINT-Q1FY27-R-p03-3",
+    "ASIANPAINT-Q1FY27-R-p03-4",
+    "ASIANPAINT-Q1FY27-R-p04-1",
+    "ASIANPAINT-Q1FY27-R-p04-2",
+    "ASIANPAINT-Q1FY27-R-p04-3",
+    "ASIANPAINT-Q1FY27-R-p05-1",
+    "ASIANPAINT-Q1FY27-R-p05-2",
+    "ASIANPAINT-Q1FY27-R-p06-1",
+    "ASIANPAINT-Q1FY27-R-p06-2",
+    "ASIANPAINT-Q1FY27-R-p07-1",
+    "ASIANPAINT-Q1FY27-R-p07-2",
+    "ASIANPAINT-Q1FY27-R-p07-3",
+    "ASIANPAINT-Q1FY27-R-p08-1",
+    "ASIANPAINT-Q1FY27-R-p08-2",
+    "ASIANPAINT-Q1FY27-R-p08-3",
+    "ASIANPAINT-Q1FY27-R-p09-1",
+    "ASIANPAINT-Q1FY27-R-p10-1",
+    "ASIANPAINT-Q1FY27-R-p10-2",
+    "ASIANPAINT-Q1FY27-R-p11-1",
+    "ASIANPAINT-Q1FY27-R-p12-1",
+    "ASIANPAINT-Q1FY27-R-p12-2",
+    "ASIANPAINT-Q1FY27-R-p13-1",
+    "ASIANPAINT-Q1FY27-R-p13-2",
+    "ASIANPAINT-Q1FY27-R-p13-3"
+  ],
+  "usage": {
+    "calls": 1,
+    "input_tokens": 23634,
+    "output_tokens": 1596,
+    "llm_seconds": 8.1,
+    "list_price_usd": 0.01108
+  },
+  "wall_seconds": 8.1,
+  "model": "gemini-3.5-flash-lite",
+  "agent_version": "v0"
+}
