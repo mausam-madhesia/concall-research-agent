@@ -397,7 +397,22 @@
       "attribution_error": false,
       "issue": "bps decrease misstated (should be 200 bps, not 202)",
       "judged_by": "openai/gpt-oss-120b"
-    }
+    },
+    "relocated": {
+      "label_with_retrieved_sources": "supported",
+      "issue": "",
+      "retrieved": [
+        "ASIANPAINT-Q2FY27-T-027",
+        "ASIANPAINT-Q2FY27-R-p18-1",
+        "ASIANPAINT-Q2FY27-R-p17-2",
+        "ASIANPAINT-Q2FY27-R-p18-2",
+        "ASIANPAINT-Q2FY27-T-025",
+        "ASIANPAINT-Q1FY27-R-p13-1",
+        "ASIANPAINT-Q1FY27-T-022",
+        "ASIANPAINT-Q1FY27-R-p12-1"
+      ]
+    },
+    "error_type": "citation_error"
   },
   {
     "idx": 3,
@@ -586,7 +601,29 @@
     "unlisted_numbers_in_text": [],
     "company": "ASIANPAINT",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "b884fcdc533e50ad",
+      "label": "partially_supported",
+      "attribution_error": false,
+      "issue": "raw material inflation impact not mentioned in source",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    },
+    "relocated": {
+      "label_with_retrieved_sources": "supported",
+      "issue": "",
+      "retrieved": [
+        "ASIANPAINT-Q2FY27-T-036",
+        "ASIANPAINT-Q2FY27-T-028",
+        "ASIANPAINT-Q2FY27-T-055",
+        "ASIANPAINT-Q1FY27-T-023",
+        "ASIANPAINT-Q2FY27-T-027",
+        "ASIANPAINT-Q2FY27-T-060",
+        "ASIANPAINT-Q2FY27-R-p17-3",
+        "ASIANPAINT-Q1FY27-T-022"
+      ]
+    },
+    "error_type": "citation_error"
   },
   {
     "idx": 8,
@@ -600,7 +637,29 @@
     "unlisted_numbers_in_text": [],
     "company": "ASIANPAINT",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "154eafbee368a625",
+      "label": "partially_supported",
+      "attribution_error": false,
+      "issue": "source mentions raw material uncertainty but does not cite geopolitical disruptions",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    },
+    "relocated": {
+      "label_with_retrieved_sources": "supported",
+      "issue": "",
+      "retrieved": [
+        "ASIANPAINT-Q2FY27-R-p17-3",
+        "ASIANPAINT-Q1FY27-T-023",
+        "ASIANPAINT-Q1FY27-R-p12-2",
+        "ASIANPAINT-Q2FY27-R-p17-2",
+        "ASIANPAINT-Q1FY27-T-062",
+        "ASIANPAINT-Q1FY27-T-052",
+        "ASIANPAINT-Q1FY27-T-059",
+        "ASIANPAINT-Q2FY27-R-p04-1"
+      ]
+    },
+    "error_type": "citation_error"
   },
   {
     "idx": 9,
@@ -615,7 +674,14 @@
     "unlisted_numbers_in_text": [],
     "company": "ASIANPAINT",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "58d44a09203e5834",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 0,
@@ -674,7 +740,14 @@
     ],
     "company": "HDFCBANK",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "0fc1e0261d10fad8",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 1,
@@ -752,7 +825,14 @@
     "unlisted_numbers_in_text": [],
     "company": "HDFCBANK",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "c96e1adf30638c4c",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 2,
@@ -818,7 +898,14 @@
     ],
     "company": "HDFCBANK",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "34dedcee649f3399",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 3,
@@ -861,7 +948,14 @@
     ],
     "company": "HDFCBANK",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "f1e6730787231581",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 4,
@@ -887,7 +981,14 @@
     ],
     "company": "HDFCBANK",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "079f724db17f1ad0",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 5,
@@ -920,7 +1021,14 @@
     ],
     "company": "HDFCBANK",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "50b52df0288f9d12",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 6,
@@ -953,7 +1061,14 @@
     ],
     "company": "HDFCBANK",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "588661d420fdb0e3",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 7,
@@ -967,7 +1082,14 @@
     "unlisted_numbers_in_text": [],
     "company": "HDFCBANK",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "0a5a7e1bf954b9aa",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 8,
@@ -983,7 +1105,14 @@
     "unlisted_numbers_in_text": [],
     "company": "HDFCBANK",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "8012120744f50e31",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 0,
@@ -1048,7 +1177,14 @@
     ],
     "company": "HDFCBANK",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "fe2e6000c1b21457",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 1,
@@ -1080,7 +1216,14 @@
     ],
     "company": "HDFCBANK",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "e794e82a12236e1b",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 2,
@@ -1110,7 +1253,14 @@
     "unlisted_numbers_in_text": [],
     "company": "HDFCBANK",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "636ba3a726e66d29",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 3,
@@ -1142,7 +1292,14 @@
     ],
     "company": "HDFCBANK",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "121d514bf10475e9",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 4,
@@ -1190,7 +1347,14 @@
     ],
     "company": "HDFCBANK",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "2e31bc097dfc89ff",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 5,
@@ -1222,7 +1386,14 @@
     ],
     "company": "HDFCBANK",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "a52474f499624334",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 6,
@@ -1256,7 +1427,14 @@
     ],
     "company": "HDFCBANK",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "21bfb6fe2dd87984",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 7,
@@ -1281,7 +1459,14 @@
     ],
     "company": "HDFCBANK",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "aec20c217c60bd0a",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 8,
@@ -1295,7 +1480,14 @@
     "unlisted_numbers_in_text": [],
     "company": "HDFCBANK",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "c513a760317a8e35",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 9,
@@ -1326,7 +1518,14 @@
     "unlisted_numbers_in_text": [],
     "company": "HDFCBANK",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "79724ce9e2975f4e",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 0,
@@ -1430,7 +1629,14 @@
     ],
     "company": "HUL",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "2d4495d7761663f8",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 1,
@@ -1445,7 +1651,14 @@
     "unlisted_numbers_in_text": [],
     "company": "HUL",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "6fbaa122817e0ea4",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 2,
@@ -1484,7 +1697,14 @@
     "unlisted_numbers_in_text": [],
     "company": "HUL",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "80f381aca3eada0d",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 3,
@@ -1517,7 +1737,14 @@
     ],
     "company": "HUL",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "6dfcf14d4fd1b5b4",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 4,
@@ -1550,7 +1777,14 @@
     ],
     "company": "HUL",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "fee6445ec58ab7d2",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 5,
@@ -1565,7 +1799,14 @@
     "unlisted_numbers_in_text": [],
     "company": "HUL",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "8d6f3e26092d6eeb",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 6,
@@ -1580,7 +1821,14 @@
     "unlisted_numbers_in_text": [],
     "company": "HUL",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "8ee4d775a885d833",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 7,
@@ -1596,7 +1844,14 @@
     "unlisted_numbers_in_text": [],
     "company": "HUL",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "6a736c08c55aa1ba",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 0,
@@ -1683,7 +1938,14 @@
     ],
     "company": "HUL",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "f0b7fdd592aa5fe9",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 1,
@@ -1714,7 +1976,14 @@
     "unlisted_numbers_in_text": [],
     "company": "HUL",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "2ed9b02f6db4ccbf",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 2,
@@ -1762,7 +2031,14 @@
     ],
     "company": "HUL",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "b81cbd4ce61347d1",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 3,
@@ -1803,7 +2079,14 @@
     ],
     "company": "HUL",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "6dc5cffc27dc82d7",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 4,
@@ -1870,7 +2153,14 @@
     ],
     "company": "HUL",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "d1788bf0e14ff67b",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 5,
@@ -1948,7 +2238,14 @@
     ],
     "company": "HUL",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "1fd1e5272649b5c0",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 6,
@@ -1963,7 +2260,14 @@
     "unlisted_numbers_in_text": [],
     "company": "HUL",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "442481cf3d431448",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 7,
@@ -1988,7 +2292,14 @@
     "unlisted_numbers_in_text": [],
     "company": "HUL",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "035b2a876ab50add",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 0,
@@ -2115,7 +2426,14 @@
     ],
     "company": "INFY",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "c756fa2b710b11af",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 1,
@@ -2191,7 +2509,14 @@
     "unlisted_numbers_in_text": [],
     "company": "INFY",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "f1f9b260cbbc60af",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 2,
@@ -2226,7 +2551,14 @@
     ],
     "company": "INFY",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "6bd6467b12be63cf",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 3,
@@ -2276,7 +2608,14 @@
     ],
     "company": "INFY",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "757387372a068efe",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 4,
@@ -2291,7 +2630,14 @@
     "unlisted_numbers_in_text": [],
     "company": "INFY",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "3506f5e8e02bdff8",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 5,
@@ -2322,7 +2668,14 @@
     "unlisted_numbers_in_text": [],
     "company": "INFY",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "561b12d1c95a32cb",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 0,
@@ -2471,7 +2824,14 @@
     ],
     "company": "INFY",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "a9f128b0c671fba0",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 1,
@@ -2586,7 +2946,14 @@
     "unlisted_numbers_in_text": [],
     "company": "INFY",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "fb9e9dbe6cf5626b",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 3,
@@ -2625,7 +2992,14 @@
     "unlisted_numbers_in_text": [],
     "company": "INFY",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "1847db962dc7f9ea",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 4,
@@ -2640,7 +3014,14 @@
     "unlisted_numbers_in_text": [],
     "company": "INFY",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "b84c4b5ceb22694b",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 5,
@@ -2747,7 +3128,14 @@
     "unlisted_numbers_in_text": [],
     "company": "INFY",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "eb3210c646c6d6f4",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 0,
@@ -2829,7 +3217,14 @@
     "unlisted_numbers_in_text": [],
     "company": "KOTAKBANK",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "29ea35e756265299",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 2,
@@ -2883,7 +3278,14 @@
     "unlisted_numbers_in_text": [],
     "company": "KOTAKBANK",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "c1a530c19c9b37ab",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 3,
@@ -2916,7 +3318,14 @@
     "unlisted_numbers_in_text": [],
     "company": "KOTAKBANK",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "7df190fd28217f64",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 4,
@@ -2957,7 +3366,14 @@
     ],
     "company": "KOTAKBANK",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "010f7cac4da3cfd7",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 5,
@@ -3004,7 +3420,14 @@
     ],
     "company": "KOTAKBANK",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "14ff318eb48cad31",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 6,
@@ -3029,7 +3452,14 @@
     ],
     "company": "KOTAKBANK",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "47c10fe7ba98a472",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 7,
@@ -3104,7 +3534,14 @@
     ],
     "company": "KOTAKBANK",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "4dec7d61ce97a5d4",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 8,
@@ -3130,7 +3567,14 @@
     ],
     "company": "KOTAKBANK",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "5491a26f26f47a34",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 9,
@@ -3156,7 +3600,14 @@
     ],
     "company": "KOTAKBANK",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "4a76468d890722b9",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 10,
@@ -3181,7 +3632,14 @@
     ],
     "company": "KOTAKBANK",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "8781ad70b43f4258",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 11,
@@ -3195,7 +3653,14 @@
     "unlisted_numbers_in_text": [],
     "company": "KOTAKBANK",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "1365926bc5c6c94e",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 12,
@@ -3243,7 +3708,14 @@
     "unlisted_numbers_in_text": [],
     "company": "KOTAKBANK",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "8ed3d84bc7a47b0a",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 0,
@@ -3327,7 +3799,14 @@
     "unlisted_numbers_in_text": [],
     "company": "KOTAKBANK",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "70600abd8494d640",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 1,
@@ -3342,7 +3821,14 @@
     "unlisted_numbers_in_text": [],
     "company": "KOTAKBANK",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "bac1fafacbc9e9c9",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 2,
@@ -3397,7 +3883,14 @@
     "unlisted_numbers_in_text": [],
     "company": "KOTAKBANK",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "44e347533cc09c43",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 3,
@@ -3461,7 +3954,14 @@
     ],
     "company": "KOTAKBANK",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "218b84f1c8a21c53",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 4,
@@ -3539,7 +4039,14 @@
     "unlisted_numbers_in_text": [],
     "company": "KOTAKBANK",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "145de77b94093783",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 5,
@@ -3608,7 +4115,14 @@
     "unlisted_numbers_in_text": [],
     "company": "KOTAKBANK",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "a7421e583f1f2bf7",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 6,
@@ -3671,7 +4185,14 @@
     "unlisted_numbers_in_text": [],
     "company": "KOTAKBANK",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "9fff6805591e6cd2",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 7,
@@ -3685,7 +4206,14 @@
     "unlisted_numbers_in_text": [],
     "company": "KOTAKBANK",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "ac324c2abf85f0bf",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 8,
@@ -3700,7 +4228,14 @@
     "unlisted_numbers_in_text": [],
     "company": "KOTAKBANK",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "9fa7fc8e4671b467",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 0,
@@ -3790,7 +4325,14 @@
     ],
     "company": "TCS",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "23a0a9571e0feb66",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 1,
@@ -3829,7 +4371,14 @@
     "unlisted_numbers_in_text": [],
     "company": "TCS",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "5acea12b44e8d492",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 2,
@@ -3860,7 +4409,14 @@
     "unlisted_numbers_in_text": [],
     "company": "TCS",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "f53b358b94845b87",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 3,
@@ -3894,7 +4450,14 @@
     ],
     "company": "TCS",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "36c697f38f7d69f2",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 4,
@@ -3908,7 +4471,14 @@
     "unlisted_numbers_in_text": [],
     "company": "TCS",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "06b9c18c340dda2e",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 5,
@@ -3923,7 +4493,14 @@
     "unlisted_numbers_in_text": [],
     "company": "TCS",
     "quarter": "Q1FY27",
-    "judge": null
+    "judge": {
+      "key": "6bbb4357f513ac35",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 0,
@@ -4024,7 +4601,14 @@
     "unlisted_numbers_in_text": [],
     "company": "TCS",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "8090bea0b8084c94",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 1,
@@ -4038,7 +4622,14 @@
     "unlisted_numbers_in_text": [],
     "company": "TCS",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "4efe7c93358a5d56",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 2,
@@ -4077,7 +4668,14 @@
     "unlisted_numbers_in_text": [],
     "company": "TCS",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "83549eb39ee679cf",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 3,
@@ -4123,7 +4721,14 @@
     "unlisted_numbers_in_text": [],
     "company": "TCS",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "9f3ef47e4603e431",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 4,
@@ -4169,7 +4774,14 @@
     "unlisted_numbers_in_text": [],
     "company": "TCS",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "f32411da1b0ebc27",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 5,
@@ -4192,7 +4804,14 @@
     "unlisted_numbers_in_text": [],
     "company": "TCS",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "7befe9b3fc0446c3",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 6,
@@ -4206,7 +4825,14 @@
     "unlisted_numbers_in_text": [],
     "company": "TCS",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "0d9c80cd0857fbab",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   },
   {
     "idx": 7,
@@ -4253,6 +4879,13 @@
     "unlisted_numbers_in_text": [],
     "company": "TCS",
     "quarter": "Q2FY27",
-    "judge": null
+    "judge": {
+      "key": "34dfa71a1a30c3bd",
+      "label": "supported",
+      "attribution_error": false,
+      "issue": "",
+      "judged_by": "openai/gpt-oss-120b",
+      "sources_trimmed": false
+    }
   }
 ]

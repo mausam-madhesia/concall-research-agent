@@ -1,8 +1,44 @@
 {
   "note": "Gold-matcher flags reviewed by hand after the final matcher run. 'label_error' = claim text is correct but the structured metric label is wrong; 'label_ambiguous' = label too vague for the matcher, value correct in context.",
   "v2": [
-    {"company": "HDFCBANK", "quarter": "Q1FY27", "value": 4.2, "verdict": "label_error", "detail": "Text correctly says average CASA deposits grew 4.2% QoQ; structured label says 'CASA ratio' (actual CASA ratio is 32.3%)."},
-    {"company": "HDFCBANK", "quarter": "Q1FY27", "value": 3.4, "verdict": "label_ambiguous", "detail": "Text correctly says 3.40% NIM on interest-earning assets; label just 'NIM', so matcher compared it with NIM on total assets (3.26%)."},
-    {"company": "HDFCBANK", "quarter": "Q1FY27", "value": 2.5, "verdict": "label_ambiguous", "detail": "Text correctly says average advances grew 2.5% QoQ; label 'advances growth' lacks 'QoQ', so matcher compared it with 15.4% YoY gross advances growth."}
-  ]
+    {
+      "company": "HDFCBANK",
+      "quarter": "Q1FY27",
+      "value": 4.2,
+      "verdict": "label_error",
+      "detail": "Text correctly says average CASA deposits grew 4.2% QoQ; structured label says 'CASA ratio' (actual CASA ratio is 32.3%)."
+    },
+    {
+      "company": "HDFCBANK",
+      "quarter": "Q1FY27",
+      "value": 3.4,
+      "verdict": "label_ambiguous",
+      "detail": "Text correctly says 3.40% NIM on interest-earning assets; label just 'NIM', so matcher compared it with NIM on total assets (3.26%)."
+    },
+    {
+      "company": "HDFCBANK",
+      "quarter": "Q1FY27",
+      "value": 2.5,
+      "verdict": "label_ambiguous",
+      "detail": "Text correctly says average advances grew 2.5% QoQ; label 'advances growth' lacks 'QoQ', so matcher compared it with 15.4% YoY gross advances growth."
+    }
+  ],
+  "v2_judge": [
+    {
+      "company": "ASIANPAINT",
+      "quarter": "Q2FY27",
+      "section": "margins",
+      "claim": "Consolidated PBDIT margin stood at 15.6%, down by 202 bps from 17.7% in the same quarter last year.",
+      "judge_label": "partially_supported",
+      "verdict": "judge_error",
+      "detail": "Filing ASIANPAINT_Q2FY27_results p17 prints 'PBDIT margin of 15.6% (-202 bps)'; the judge recomputed 17.7-15.6 from rounded figures. Left counted as an error in the scorecard (no manual override)."
+    }
+  ],
+  "significance": {
+    "test": "Fisher exact, any-error claims",
+    "v0_vs_v2_p": 0.034,
+    "v1_vs_v2_p": 0.213,
+    "v0_vs_v1_p": 0.492,
+    "v2_hallucination_95pct_upper_bound": "3.0% (0 of 99)"
+  }
 }

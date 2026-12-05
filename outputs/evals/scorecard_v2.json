@@ -2,18 +2,20 @@
   "version": "v2",
   "notes": 12,
   "claims": 99,
-  "claims_judged": 15,
-  "claims_pending_judge": 84,
+  "claims_judged": 99,
+  "claims_pending_judge": 0,
   "judge_labels": {
-    "supported": 14,
-    "partially_supported": 1
+    "supported": 96,
+    "partially_supported": 3
   },
   "hallucination_rate": 0.0,
-  "strict_error_rate_incl_partial": 0.0667,
+  "strict_error_rate_incl_partial": 0.0303,
   "attribution_errors": 0,
   "claims_with_citation_issues": 1,
   "claims_citing_a_calculator": 0,
-  "error_types": {},
+  "error_types": {
+    "citation_error": 3
+  },
   "citation_issue_types": {
     "not_retrieved": 1
   },
@@ -32,10 +34,10 @@
   "median_seconds_per_note": 18.7,
   "avg_tokens_per_note": 61170,
   "judge_usage_this_run": {
-    "calls": 1,
-    "input_tokens": 1038,
-    "output_tokens": 95,
-    "llm_seconds": 0.9,
-    "list_price_usd": 0.00021
+    "calls": 41,
+    "input_tokens": 43275,
+    "output_tokens": 4313,
+    "llm_seconds": 31.1,
+    "list_price_usd": 0.00908
   }
 }

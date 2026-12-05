@@ -58,17 +58,19 @@ Three systems are compared on the **same model (Gemini 3.5 Flash-Lite, free tier
 4. **Judge calibration:** 40 claims hand-labelled (all 21 the judge flagged in v0/v1 + 19 random ones it passed):
    **39/40 agreement**. The one disagreement was a judge false alarm (TCS Q1: "strong deal wins" — the cited chunk
    says "a very strong TCV of US$9.5 billion"). No missed errors found among the 19 passed claims (a small sample).
+   In v2 the judge made one more visible mistake: it flagged "down 202 bps" for Asian Paints as wrong, but the filing
+   itself prints "15.6% (-202 bps)". It is counted as an error anyway, so v2's score is, if anything, slightly pessimistic.
 
 ## Results
 
 | Metric | v0 baseline (no tools) | v1 agent | v2 agent (fixed) |
 |---|---|---|---|
 | Claims in 12 notes | 113 | 100 | 99 |
-| Claims fully supported by cited source (judge) | 88.5% | 92.0% | pending |
-| **Hallucination rate** (unsupported + contradicted) | 2.7% | 3.0% | pending |
-| Any error (incl. partially supported) | 11.5% | 8.0% | pending |
-| …real fact, wrong chunk cited | 10 | 5 | pending |
-| …content not found in any document | 3 | 3 | pending |
+| Claims fully supported by cited source (judge) | 88.5% | 92.0% | 97.0% |
+| **Hallucination rate** (unsupported + contradicted) | 2.7% | 3.0% | 0.0% |
+| Any error (incl. partially supported) | 11.5% | 8.0% | 3.0% |
+| …real fact, wrong chunk cited | 10 | 5 | 3 |
+| …content not found in any document | 3 | 3 | 0 |
 | Numbers found in their cited chunk | 96.8% | 99.5% | 100.0% |
 | Numbers checked against gold set | 67 | 67 | 120 |
 | **Numeric accuracy vs gold** | 100.0% | 100.0% | 97.5% |
@@ -78,16 +80,21 @@ Three systems are compared on the **same model (Gemini 3.5 Flash-Lite, free tier
 | Median seconds per note | 7.5 | 15.9 | 18.7 |
 | Tokens per note | 27397 | 33014 | 61170 |
 
+**In one line:** the agent did not make the model invent less on its own (v0 2.7% vs v1 3.0% hallucination); what moved the
+numbers was fixing the specific failures the evals exposed. v2 has **0 of 99 claims unsupported or contradicted** (95% upper
+bound about 3%) and 3.0% partly supported, vs 11.5% for the baseline: that v0 → v2 gap is statistically significant
+(Fisher exact p = 0.034); v1 → v2 (p = 0.21) and v0 → v1 (p = 0.49) are not.
+
 *Cost is at paid list prices (Gemini 3.5 Flash-Lite $0.30 / $2.50 per 1M tokens in/out; ai.google.dev/pricing,
-checked 3 Dec 2026). Actual spend was $0: everything ran on free tiers.* **v2 judge scores are pending**: the Groq free-tier daily token cap was reached on 3 Dec 2026 after judging v0 and v1; the judge must stay the same model for a fair comparison.
+checked 3 Dec 2026). Actual spend was $0: everything ran on free tiers.* 
 
 ## Failure cases the evals caught, and what changed
 
 | # | Failure (real example) | Found by | Fix | After |
 |---|---|---|---|---|
-| 1 | **Right fact, wrong chunk.** v0 Kotak Q1: "Deutsche Bank deal expected to close September 2027" cites `KOTAKBANK-Q1FY27-T-004`; the sentence is in T-005 / T-068. 15 of 21 flagged v0/v1 claims were this type. | judge + second pass | v2 post-write step re-checks every number against its cited chunks and repairs the citation from the evidence | 9 citations repaired in v2; 100% of numbers found in their cited chunk |
+| 1 | **Right fact, wrong chunk.** v0 Kotak Q1: "Deutsche Bank deal expected to close September 2027" cites `KOTAKBANK-Q1FY27-T-004`; the sentence is in T-005 / T-068. 15 of 21 flagged v0/v1 claims were this type. | judge + second pass | v2 post-write step re-checks every number against its cited chunks and repairs the citation from the evidence | 9 citations repaired in v2; 100% of numbers found in their cited chunk; v2's 3 remaining flags are all real facts with a weaker citation |
 | 2 | **Citing the calculator.** v1 Asian Paints Q2: "Consolidated net sales fell 5.39% QoQ" cites only `calc:…`, no document (4 v1 claims). | citation check | `compare_quarters` now records the chunk IDs of both inputs; `calc:` citations are replaced by them | 0 calculator-only citations; the same v2 claim cites Q1 and Q2 filings |
-| 3 | **Tone embellishment.** 12 of 21 flagged claims were tone summaries adding themes the source never says (e.g. "near-term margin headwinds" for TCS Q2). | judge | tone must list verbatim management quotes, verified in code; rationale may only use them | quotes shown under each tone; 1 unverifiable quote dropped |
+| 3 | **Tone embellishment.** 12 of 21 flagged claims were tone summaries adding themes the source never says (e.g. "near-term margin headwinds" for TCS Q2). | judge | tone must list verbatim management quotes, verified in code; rationale may only use them | flagged tone claims: 7 of 12 (v0), 5 of 12 (v1) → **0 of 12 (v2)** |
 | 4 | **Low coverage.** Notes were accurate but mentioned only 54% of the 96 key numbers (e.g. Infosys note missed the CFO's H2 margin warning). | gold coverage | sector KPI checklist; the harness retrieves each KPI from the filings before writing | coverage 54% → 84% |
 | 5 | **Split numbers in PDFs.** "8 ,453.83" in Asian Paints tables made a real number look invented. | number grounding | number repair at corpus load (chunk IDs unchanged) | the flagged numbers resolve to their source |
 
@@ -109,8 +116,8 @@ checked 3 Dec 2026). Actual spend was $0: everything ran on free tiers.* **v2 ju
 
 ## Limitations
 
-- **Small sample:** 12 notes per system, ~100 claims each. v1 vs v0 differences (8.0% vs 11.5% any-error) are
-  suggestive, not statistically significant.
+- **Small sample:** 12 notes per system, ~100 claims each. Only the v0 → v2 error gap is statistically significant
+  (p = 0.034); v0 → v1 and v1 → v2 are not.
 - **One agent model.** Free-tier capacity limited this to Gemini 3.5 Flash-Lite; bigger models may behave differently.
 - **The judge is an LLM.** Calibrated on 40 hand labels (by the author), not a large human-labelled set.
 - **The gold set covers headline KPIs only**, not every qualitative claim; qualitative claims rely on the judge.

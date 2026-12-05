@@ -55,7 +55,7 @@ def main():
                            ("VALIGN", (0, 0), (-1, -1), "MIDDLE"), ("TOPPADDING", (0, 0), (-1, -1), 2), ("BOTTOMPADDING", (0, 0), (-1, -1), 2)]))
     s.append(t)
     note = ("Judge = Groq gpt-oss-120b (different model family from the Gemini agent); 39/40 agreement with hand labels. "
-            "Actual spend $0 (free tiers).")
+            "the v0-vs-v2 error gap is significant (Fisher p = 0.034); v0-vs-v1 and v1-vs-v2 are not. Actual spend $0 (free tiers).")
     if R["v2"]["hallucination_pct"] is None:
         note += " *v2 judge scores pending: free-tier daily token cap reached on 3 Dec 2026."
     s.append(Paragraph(note, SUB))
@@ -65,7 +65,7 @@ def main():
         "neighbouring chunk (e.g. Kotak's 'deal closes September 2027'). Fix: code re-checks every number against its cited "
         "text and repairs the citation → 100% of v2 numbers found in their cited chunk.",
         "<b>Summaries drift, numbers don't:</b> 12 of 21 flagged claims were 'management tone' summaries adding themes the source "
-        "never says. Fix: tone must rest on verbatim management quotes, verified in code.",
+        "never says. Fix: tone must rest on verbatim management quotes, verified in code → flagged tone claims 12 of 24 (v0+v1) → 0 of 12 (v2).",
         "<b>Accurate but incomplete:</b> notes covered only 54% of the key KPIs. Fix: sector KPI checklist retrieved by the harness "
         "→ 84% (partly by design: the checklist and gold set share standard KPIs). Trade-off: ~2× tokens per note.",
         "<b>The eval had bugs too:</b> the first gold matcher flagged 26 correct numbers as wrong; a PDF table split '8 ,453.83'; "
@@ -74,7 +74,7 @@ def main():
         s.append(Paragraph("• " + txt, B))
         s.append(Spacer(1, 1.5))
     s.append(Paragraph("Limitations", SEC))
-    s.append(Paragraph("12 notes per system (~100 claims each), so v0→v1 gaps are suggestive, not significant; one free-tier agent "
+    s.append(Paragraph("12 notes per system (~100 claims each): only the v0-vs-v2 gap is significant; one free-tier agent "
                        "model; LLM judge calibrated on 40 hand labels; gold set covers headline KPIs only. "
                        "Stack: Python, Gemini API (function calling, JSON schema), Groq, BM25, Pydantic, PyMuPDF, Streamlit.", B))
     doc.build(s)
